@@ -1,0 +1,779 @@
+City,Name,Address,ZIP Code,Phone,Place ID,User Rating,Website
+Sofia,CR Service,"Ivan Vazov, bul. ""Vitosha"" 127, 1408 Sofia, Bulgaria",1408,+359889143650,ChIJIfryB26FqkARhJoC8qbXuMI,4.9,https://www.facebook.com/CellReFresh/
+Sofia,Hitmobile GSM сервиз и аксесоари,"Poduyane, ulitsa Todorini kukli 1, 1505 Sofia, Bulgaria",1505,+359895332177,ChIJg1dUQ4eFqkARTYP00d4JhTU,4.2,http://hitmobile.bg/
+Sofia,"Gsm-Service.bg - GSM сервиз, iPhone сервиз","Old City Center, ul. ""Graf Ignatiev"" 13, 1000 Sofia, Bulgaria",1000,+359877772077,ChIJSUoCfW2FqkAR8u8Vm2ZWGE4,3.8,http://gsm-service.bg/
+Sofia,К&К Сервиз Samsung,"ж.к. Христо Смирненски, ul. ""Kosta Lulchev"" 58а, 1111 Sofia, Bulgaria",1111,+35928848927,ChIJRzmj8sKFqkARtjeycWWwj24,3.6,http://sservice.bg/
+Sofia,Up Phones,"ж.к. Младост 1АMladost, ul. ""Krastyu Rakovski"" 20, 1729 Sofia, Bulgaria",1729,+359888706331,ChIJ02lvN5KGqkARTVJwHchSsPU,4.8,https://www.facebook.com/UpPhones/?ref=aymt_homepage_panel&eid=ARC-tYrN7tQuewtNB_5uWsUo6v3_MjG5n_lcHJ6BMWEERKV_hqiK3ZrSZd9aR9QNGOi_zxKRqeQA92yV
+Sofia,GТ-Mobile GSM Сервиз,"гр. София, Студентски град, Зимен дворец, с/у бл.58 вх.В, Studentski Kompleks, 1734 Sofia, Bulgaria",1734,+359888205303,ChIJbdwnMBqEqkARN4ZJtkPP_ps,4.5,http://gt-mobile.com/
+Sofia,MLgroup - Магазин / сервиз за мобилни телефони и аксесоари,"Pette Kyosheta, bul. ""General Mihail D. Skobelev"" 56, 1606 Sofia, Bulgaria",1606,+359876987676,ChIJO-2qEnKFqkARpoCozeIoHT4,4.4,http://www.mlgroup.bg/
+Sofia,Сейв Компютърс,"ж.к. Надежда 2, ul. ""Aprilsko Vastanie"" 3, 1220 Sofia, Bulgaria",1220,+359878965920,ChIJMzVS5BmQqkARx2f3p15Gz9g,4.8,http://www.savecomputers.net/
+Sofia,Restore,"Geo Milev, Boulevard ""Shipchenski Prohod"" 21А, 1113 Sofia, Bulgaria",1113,+35924160077,ChIJl_Ow38OFqkAR0LaCz9lYBuY,4.2,http://restore.bg/
+Sofia,MLgroup / Сервиз / Аксесоари,"Studentski Kompleks, ул. „Йордан Йосифов“, 1700 Sofia, Bulgaria",1700,+359898488188,ChIJ6zk6KCOEqkARM_dtcdEYGyI,4.5,http://www.mlgroup.bg/
+Sofia,Apple Service,"g.k. Lozenets, ul. ""Gorski patnik"" 55, 1407 Sofia, Bulgaria",1407,+359988827753,ChIJGb5zlh2FqkARlaICFW3fmY0,4.9,https://itrouble.eu/
+Sofia,Danieli Computers,"Tsentar, ul. ""Georgi S. Rakovski"" 6, 2306 Pernik, Bulgaria",2306,+359885849400,ChIJX-4OXtrKqhQR7jXqldYXPbM,4.6,https://danielibg.com/
+Sofia,Стантек ЕООД,"zh.k. Lyulin 2, ul. ""Itzkah Gratsiani"" 37, 1343 Sofia, Bulgaria",1343,+35929266969,ChIJq7wfXkmFqkARzqiizpH_jDU,4.5,https://stantek.com/
+Sofia,AdminBG,"магазин 2, Партер, Карпузица, bul. ""Tsar Boris III"" 262, 1619 Sofia, Bulgaria",1619,+359876696367,ChIJ7_1OWdeEqkARpIVfOvbtz0E,4.4,http://adminbg.net/
+Sofia,MLgroup - Магазин / Сервиз / Аксесоари,"Автогара, Tsentralna, bul. ""Knyaginya Maria Luiza"" 102, 1202 Sofia, Bulgaria",1202,+359898788188,ChIJQ9A1dvWPqkARt5fhGEnFRJ4,4.4,http://www.mlgroup.bg/
+Sofia,Kassaba Systems Ltd,"ж.к. Разсадника - Коньовица, ul. ""Konyovitsa"" 4, 1309 Sofia, Bulgaria",1309,+35928202610,ChIJ__NA3EuFqkAR5A7GQ90GuCQ,4.7,http://www.kassabasystems.com/
+Sofia,Brand Computers,"zh.k. Lyulin 8, ul. ""General Asen Nikolov"" 24, 1324 Sofia, Bulgaria",1324,+359899909865,ChIJsxXO3pyaqkARDbL76HVO7eI,4.4,http://globalartprint.com/?p=9
+Sofia,Powercomp,"Tsentar, бул. „3-ти Март“ 81Б, 2140 Botevgrad, Bulgaria",2140,+359879988770,ChIJZQ5ANV9XqkAReudQVsqq9QI,5,http://powercomp.bg/
+Sofia,JAR Computers,"g.k. Serdika, ul. ""Gyueshevo"" 83, 1330 Sofia, Bulgaria",1330,+35928221000,ChIJ3fb8nTCFqkARpaCthLlEb1M,4.5,https://www.jarcomputers.com/
+Sofia,iZone,"ж.к. Дианабад, ul. ""Krum Kyulyavkov"" 15, 1172 Sofia, Bulgaria",1172,+35970031023,ChIJz2d-c2OFqkARHZ5UqjCZw2o,5,https://izone.bg/
+Sofia,ЛМГ Компютри,"Old City Center, bul. ""Patriarh Evtimiy"" № 98, 1463 Sofia, Bulgaria",1463,+359897413241,ChIJySASsoeFqkAR8sm11KFEp8g,4.7,https://lmg-bg.com/
+Sofia,Dice.bg,"ж.к. Младост 4Mladost, ж.к Младост 4 426А, 1000 Sofia, Bulgaria",1000,+359879437742,ChIJQ-K4DHCFqkARdBemwQoXoOo,4.6,http://dice.bg/
+Sofia,Жиланови ООД,"Търговски център, g.k. Levski G, 2В, 1836 Sofia, Bulgaria",1836,+359888283711,ChIJG224TmmPqkARJEVAnXXSRTc,4.9,http://www.jilanov.com/
+Sofia,Скай Къмпъни ЕООД,"Geo Milev, ul. ""Kosta Lulchev"" 21A, 1113 Sofia, Bulgaria",1113,+35929733447,ChIJecejN8SFqkARWQJ1fuBR3cs,4.7,http://sky.bg/
+Sofia,ПИК компютър ООД София - Pic.bg,"Hladilnika, Blvd. ""Cherni vrah"" 66, 1000 Sofia, Bulgaria",1000,+359899880539,ChIJK1DuS2WFqkARxnxJtfzJVpo,4.6,https://www.pic.bg/
+Sofia,HardwareBG,"ж.к. Стрелбище, ул. „Бадемова гора“ 9, 1404 Sofia, Bulgaria",1404,+35928667070,ChIJyaU0a-WEqkARAjqsXniuMiI,4.8,http://hardwarebg.com/
+Sofia,"Дисплей за Iphone , Кейсове, Кабели за зареждане - iCellParts","Pette Kyosheta, ul. ""Pirotska"" 66, 1303 Sofia, Bulgaria",1303,+359887434626,ChIJd0EXmX-FqkAR49Jl_kXBRnI,4.7,https://icellparts.eu/
+Sofia,Smart Systems,"ж-к Дианабад ул. Васил Калчев, между бл.58 и бл.59, ж.к. Дианабад, 1172 Sofia, Bulgaria",1172,+359899907937,ChIJh62PiTyEqkAR8EGSAHeCnlQ,4.7,http://www.sms.bg/
+Sofia,Digital Republic,"Mladost 4Mladost, ul. ""Prof. Aleksandar Tanev"" 460, 1715 Sofia, Bulgaria",1715,+359879049941,ChIJsT3QCsqHqkARYblrZZRqzwg,4.7,http://www.digitalrepublic.bg/
+Sofia,Proton - MS,"Reduta, ul. ""Georgi Minchev"" 11-13, 1505 Sofia, Bulgaria",1505,+359876290990,ChIJU4lHqJOFqkARwDwx6LX6HvI,4.2,https://proton-ms.com/
+Sofia,TechnoJet,"Old City Center, ul. ""Tsar Samuil"" 50А, 1000 Sofia, Bulgaria",1000,+35929819121,ChIJQ5tuYWmFqkARijilCvDFBMs,4.9,http://technojet.net/
+Sofia,eZona.net - магазин за компютри и периферия,"Mladost 1Mladost, ж.к. Младост 1 30, вх.В, 1750 Sofia, Bulgaria",1750,+359896800622,ChIJc3Emhh6HqkAR8C_YAnIOeDI,4.3,http://www.ezona.net/
+Sofia,Митиел ООД / Mitiel Ltd.,"бл. 154а, g.k. Iztok, ul. ""Mayor Yuriy Gagarin"" 22, ет.2, ап.6, 1113 Sofia, Bulgaria",1113,+35928700087,ChIJR9ARGc-FqkAR4cshihVqzs8,4.9,http://mitiel.com/
+Sofia,SmartX.bg,"Manastirski Livadi, ul. ""Pirin"" 73, 1680 Sofia, Bulgaria",1680,+359883949555,ChIJ1cMBj1GFqkARoirxhRE9I88,4.5,https://www.smartx.bg/
+Sofia,Most Computers,"Geo Milev, Boulevard ""Shipchenski Prohod"", 1111 Sofia, Bulgaria",1111,+359291823,ChIJtclzIMGFqkARnUumCBUEAZk,4.2,http://mostcomputers.bg/
+Sofia,Qmobile.bg,"магазин 4, Mladost 4Mladost, ul. „D-r Atanas Moskov“ бл. 458, 1729 Sofia, Bulgaria",1729,+359883482726,ChIJuyRmb2yHqkARfsk5vURckRw,4.8,https://qmobile.bg/
+Sofia,МАРМАКС КОМПЮТРИ,"g.k. Iztok, ul. ""Anton P. Chehov"" 31, 1113 Sofia, Bulgaria",1113,+359887239872,ChIJUYQvX86FqkARhHjT7tXaork,4.3,http://marmaxcomputers.com/
+Sofia,РАСАНИ КОМПЮТЪРС ЕООД,"и ул. „Любата, Ъгъла на, g.k. Lozenets, Blvd. ""Cherni vrah"" 32г, 1407 Sofia, Bulgaria",1407,+359888370130,ChIJe5ValFWEqkARFsk7bbUKoNY,4.8,https://rasanipc.com/
+Sofia,Multi Computers - Computer shop and repair,"ж.к. Христо Смирненски, ul. ""Temenuga"" 1, 1574 Sofia, Bulgaria",1574,Notavailable,ChIJ21Q5jueFqkARMbrOUVzvZUg,4.5,https://www.multi-computers.com/
+Sofia,"GT Computers - Магазин за компютри, лаптопи и аксесоари","Old City Center, ulitsa „Georgi S. Rakovski“ 91, 1000 Sofia, Bulgaria",1000,+359878798080,ChIJq6kKg9aFqkARHYTOfWSfr14,4.3,https://gtcomputers.bg/
+Sofia,DataPro Ltd.,"Shop M7B, ж.к. Младост 3Mladost, Aleksandar Malinov Boulevard 51b, 1st floor, 1712 Sofia, Bulgaria",1712,+359894340348,ChIJIxSVSXuHqkARSLnsF5Siczk,4.4,http://pro-bg.com/
+Sofia,MTrade,"Oborishte, ul. ""Bogdan"" 13-15, 1505 Sofia, Bulgaria",1505,+359896743844,ChIJQ2Kf0JyFqkARSaPTJFxzO9o,5,https://mtradebg.com/
+Sofia,Nova Komputri,"ж.к. Разсадника - Коньовица, ""Aleksandar Stamboliyski"" Blvd 205, 1309 Sofia, Bulgaria",1309,+35929200855,ChIJq7wfXkmFqkARw1Yj2FCxjeU,4.5,https://nova-computers.com/
+Sofia,Smartshop Ltd.,"НПЗ Дианабад, ul. ""Tintyava"" 15-17, 1113 Sofia, Bulgaria",1113,+359899991219,ChIJF3hyrMyFqkARWKDzGkYfbdA,4.2,http://www.smartshop.bg/
+Sofia,iAbalka,"булевард „Арсеналски“ 2 Park Center Sofia, партер, g.k. Lozenets, 1421 Sofia, Bulgaria",1421,+359879195577,ChIJi9koYuGFqkARmwLLNGPDCs0,2.9,https://iabalka.eu/
+Sofia,Gecata,"Tsentar, ул. Войнишко въстание 5, 2400 Radomir, Bulgaria",2400,+359899659997,ChIJAW9y22e2qhQRN_9_rnx7AKw,5,http://gecata.eu/
+Sofia,iStyle The Mall,"м. Къро, Boulevard ""Tsarigradsko shose"" 115, 1784 Sofia, Bulgaria",1784,+359887983783,ChIJQW-CkGKGqkARzSt1x725Hd8,4.1,https://istyle.bg/
+Sofia,Mobster Computers,"ж.к. Надежда 4, ul. ""Dnepar"" 5, 1231 Sofia, Bulgaria",1231,+359888017370,ChIJz4gwFBaQqkARGQlLaA9-KAw,5,Not available
+Sofia,www.tehnologichno.bg София,"Studentski Kompleks, ул. ""проф. Христо Вакарелски"" 5А, А, 1700 Sofia, Bulgaria",1700,+35970014680,ChIJE7eSpryFqkARCKYX9D2lBTI,5,https://tehnologichno.bg/
+Sofia,Computers Krasna Polyana,"ж.к. Красна поляна 1, ul. ""Bulina Livada"", 1373 Sofia, Bulgaria",1373,+359878443631,ChIJLS-F3DSFqkARvFlN_-rku2I,4.1,Not available
+Sofia,Cool PC,"ж.к. Младост 1, ул. Методи Андонов бл. 88А, вх. А, 1797 Sofia, Bulgaria",1797,+359885584988,ChIJ7wLtmNSFqkAR0MOLZ7w3gko,4.8,Not available
+Sofia,masterplan,"ж.к. Младост 4Mladost, Aleksandar Malinov Boulevard 89, ет. 8, 1715 Sofia, Bulgaria",1715,+359888366382,ChIJ0RGacuiEqkARafokbcHLnhw,4.5,http://www.masterplan.bg/
+Sofia,xtreme.bg,"магазин 2, ж.к. Дианабад, bul. ""Dragan Tsankov"" 59, вход Г, 1172 Sofia, Bulgaria",1172,+359886177222,ChIJDUO9heqEqkAR013hkHWoro0,4.6,http://xtreme.bg/
+Sofia,Примавокс Primavox,"Krastova vada, Blvd. ""Cherni vrah"" 65B, 1407 Sofia, Bulgaria",1407,+35928624717,ChIJQbgGqGiEqkARsC6CBT63gog,4.3,http://caraudio.bg/
+Sofia,Мултификс ЕООД,"бл. 208 К, ж.к. Красно село, ж.к Красно Село 208К, 1618 Sofia, Bulgaria",1618,+359878377651,ChIJ799muMWEqkARdzDJPteY5q8,4.1,http://multifix.bg/
+Sofia,GamingPC.PRO,"Old City Center, ul. ""Sveta Sofia"", 1000 Sofia, Bulgaria",1000,+359885834742,ChIJY9lMRlCFqkAR3KA1Naw9nQM,0,https://gamingpc.pro/
+Sofia,JMTechnologies магазин за компютри и лаптопи,"ж.к. Дианабад, bul. ""Dragan Tsankov"" 46-А, 1172 Sofia, Bulgaria",1172,+35929658989,ChIJp3HChDKEqkARip1wWW_-g9w,4.8,http://www.jmt.bg/
+Sofia,НОКСЕС ЕООД - NOXES LTD,"ж.к. Надежда 2, ul. ""Chudomir"" 23, 1220 Sofia, Bulgaria",1220,+35929348667,ChIJEcs-2xeQqkARtAsGE1XNcJU,4.8,http://www.noxes.org/
+Sofia,Auto 1,"Krastova vada, Blvd. ""Cherni vrah"" 158, 1415 Sofia, Bulgaria",1415,+359884680046,ChIJe7WmSC-FqkARFPZzvNnVVrU,4.6,http://auto1.bg/
+Sofia,УНИТРЕЙД ЕЛЕКТРОНИКС,"g.k. Lozenets, ul. ""Milin Kamak"" 7, 1164 Sofia, Bulgaria",1164,+359897955606,ChIJv-tPsgmFqkAR98E_mE4jxEI,4.6,http://hardware.bg/%20;https://avaskomp.com/
+Plovdiv,iPhone Rehab Center,"Плаза МОЛ, KazarmiIztochen, ул. „Д-р Георги Странски“ 3, ет.2, 4017, 4019 Plovdiv, Bulgaria",4017,+359879138883,ChIJg3Pk3LbRrBQRONfOAj8RHDQ,4.7,https://iphone-rehab.com/
+Plovdiv,MAXCENTER - parts and repair for your iPhone,"Търговски и административен център Гранд, Kamenitsa 1Plovdiv Center, ul. ""Kapitan Raycho Nikolov"" 56, Етаж 1, 4000 Plovdiv, Bulgaria",4000,+359889438070,ChIJZZLWe6bRrBQRPJimjBj6ys0,3.9,https://www.maxcenter.eu/
+Plovdiv,ПС Лайф ООД,"Northern Industrial ZoneSeveren, ул. „Георги Трингов“ 1, 4002 Plovdiv, Bulgaria",4002,+359887624895,ChIJa9czR7fRrBQRXfyHkI_QaVc,4.8,https://www.pclife.bg/
+Plovdiv,JAR Computers,"1, Center, ul. ""Kocho Chestimenski"", 4400 Pazardzhik, Bulgaria",4400,+359890000002,ChIJVTGVhPyvrBQRxp7tuNAJvkk,4.9,http://www.jarcomputers.com/
+Plovdiv,Total Computers,"TsentarPlovdiv Center, ul. ""Hristo Chernopeev"" 20Б, 4002 Plovdiv, Bulgaria",4002,+359898213918,ChIJlWNZmMXRrBQRSrrxFKp4jW4,5,http://www.total-bg.com/
+Plovdiv,GTS Computers,"GagarinSeveren, bul. ""Tsar Boris III Obedinitel"" 31Б, 4018 Plovdiv, Bulgaria",4018,+359895656074,ChIJTUjBEJDRrBQRdp8nRxuYpqU,4.5,http://www.gts.bg/
+Plovdiv,PIXEL Zone,"ul. ""Tsar Ivan Asen II"" 1, 4220 Krichim, Bulgaria",4220,+359898377844,ChIJ786Quvm-rBQREyYGwkKO9uY,4.3,Not available
+Plovdiv,"""Computers"" SHOP - SERVICE; Skype: kompiutrite","Pazardzhik Center, ul. ""Plovdivska"" 42, 4400 Pazardzhik, Bulgaria",4400,+359886028245,ChIJzU0LRPevrBQRobnoy0JPSIw,3.9,http://www.facebook.com/komputrite
+Plovdiv,Izot Computers,"Kamenitsa 1Plovdiv Center, boulevard ""Knyaginya Maria Luiza"" 34-А, 4000 Plovdiv, Bulgaria",4000,+35980018198,ChIJbXXejeTRrBQR925jKH1spHc,4.7,https://www.izotcomputers.com/
+Plovdiv,VSV Computers,"General Niklaevo, бул.""Г.С.Раковски 21а, 4150 Rakovski, Bulgaria",4150,+359897896063,ChIJab2wcEjTqUARBRzD12GjICM,4.1,Not available
+Plovdiv,Pic Computer,"KazarmiIztochen, ul. ""Bogomil"" 91, 4000 Plovdiv, Bulgaria",4000,+359899880554,ChIJSX96Bg7RrBQRrOuZSUaR_oo,4.5,https://www.pic.bg/
+Plovdiv,"Apple Сервиз - Продажба и ремонт на MacBook, iPhone, iMac, iPad","TsentarPlovdiv Center, bul. Ruski 20, 4020 Plovdiv, Bulgaria",4020,+359878224299,ChIJr4pd-RvRrBQRgxieedUca60,4.3,https://appleservice-bg.com/
+Plovdiv,Ardes.bg - Plovdiv,"TsentarPlovdiv Center, boulevard ""Knyaginya Maria Luiza"" 35, 4000 Plovdiv, Bulgaria",4000,+359878150600,ChIJZYPanm3RrBQRkOWAE3TSwI0,4.8,https://ardes.bg/magazini-i-servizi
+Plovdiv,Comshop,"TsentarPlovdiv Center, bul. Ruski 5, 4000 Plovdiv, Bulgaria",4000,+359896129644,ChIJbe_Zmb_RrBQR3D67-LAE2GI,4.7,http://www.comshop.bg/
+Plovdiv,"""АЙ ДЖИ КОМПЮТЪРС"" ЕООД","Tsentar, ул. Средна гора 1, 4199 Trud, Bulgaria",4199,+359876456798,ChIJTUMopVPTrBQRukumy7DuK1U,5,http://igcomputers.bg/
+Plovdiv,Technomarket Plovdiv 2,"KazarmiIztochen, ул. „Недко Каблешков“ 10-12, 4000 Plovdiv, Bulgaria",4000,+35932207470,ChIJLwWZzhTRrBQRlwXVuAe8ABY,4.2,http://technomarket.bg/
+Plovdiv,MegaComp,"g.k. Hristo Botev-NorthYuzhen, ul. ""Skopie"" 1А, 4030 Plovdiv, Bulgaria",4030,+359887834699,ChIJSXt9ZRvRrBQRLTUusvKIF5k,4.9,http://www.megacomp.bg/
+Plovdiv,PCTech.bg,"Червената кооперация, g.k. Hristo Botev-NorthYuzhen, ul. ""Bratya Buxton"" 10, 4013 Plovdiv, Bulgaria",4013,+359897437073,ChIJf7nIDwgbSEIRDrH_GNbwCIA,4.7,https://www.pctech.bg/
+Plovdiv,Com Computer / Comshop.bg,"MarashaPlovdiv Center, ul. ""Jean Jaures"" 45, 4000 Plovdiv, Bulgaria",4000,+35932620123,ChIJQUSUQcHRrBQRX-rkLytTHig,4.6,http://www.comshop.bg/
+Plovdiv,Elkomp - 68,"Pazardzhik Center, ul. ""Tsar Samuil"" 6, 4400 Pazardzhik, Bulgaria",4400,+35934442288,ChIJn5RZpf-vrBQRd9Nqj6iCazM,4.7,http://www.elcomp68.com/
+Plovdiv,Technomarket Plovdiv,"4000 до 4 км, булевард „България“, Severen, 4021 Plovdiv, Bulgaria",4000,+35932905060,ChIJ-_kyEyTOrBQRCaCA5BSRoho,4.2,http://www.technomarket.bg/plovdiv/tehnomarket-plovdiv
+Plovdiv,Техномаркет,"Срещу „ФинТехМаш, Southern Industrial ZoneYuzhenYuzhen, 4004 Plovdiv, Bulgaria",4004,Notavailable,ChIJOeZVHgDRrBQRdNsC0ceKAog,4.3,Not available
+Plovdiv,PlayPro.bg - Истински мощни гейминг ригове,"g.k. OstromilaYuzhen, ul. ""Komatevsko Shose"" 61, 4004 Plovdiv, Bulgaria",4004,+359885580658,ChIJp84B-7rRrBQRYanKcfyrzFY,0,https://playpro.bg/
+Plovdiv,Vali Computers,"MarashaPlovdiv Center, ul. ""Yanko Sakazov"" 9, 4020 Plovdiv, Bulgaria",4020,+35932649802,ChIJnbpIg8DRrBQRUyBdmnd11fk,4.4,http://www.vali.bg/
+Plovdiv,Магазин Деком - Digital World,"Kamenitsa 1Plovdiv Center, boulevard ""Knyaginya Maria Luiza"" 14, 4000 Plovdiv, Bulgaria",4000,+359887702220,ChIJq6qqqqbRrBQR9XWe2q6JH4M,4.9,http://www.dekom.bg/
+Plovdiv,Gplay Station Plovdiv,"MarashaPlovdiv Center, ul. ""Vasil Sokolov"" 1, 4002 Plovdiv, Bulgaria",4002,+35932509359,ChIJoU1juVnRrBQRaKa4vs7NmjA,4.8,http://www.gplay.bg/
+Plovdiv,Магазин за техника AlfaTechnology,"TsentarPlovdiv Center, ul. ""Filip Makedonski"" 50, 4000 Plovdiv, Bulgaria",4000,+359888891879,ChIJa8Hfw1bRrBQRatiLveXmLbM,5,http://www.alfaitems.com/
+Plovdiv,Магазин за компютри СИТИКОМП,"TrakiyaTrakia, ul. ""Grigor Bozhkov"" №6, 4023 Plovdiv, Bulgaria",4023,+359878940562,ChIJiX351vDRrBQRtzpvYxPJ7lQ,4.9,Not available
+Plovdiv,Изотсервиз Пловдив,"Trakia Economic ZoneTrakia, ul. ""Nestor Abadzhiev"" 43-А, 4023 Plovdiv, Bulgaria",4023,+35932638094,ChIJw6kaBOTQrBQRFnjoUBk4J0s,4.6,http://www.izotservice.com/
+Plovdiv,City Computer - Alex,"KarshiakaSeveren, pl. ""Anton Chehov"" 8, 4003 Plovdiv, Bulgaria",4003,+35932966770,ChIJ7bGww5TRrBQRIKFuHD9dmos,5,http://citycomputers.bg/
+Plovdiv,Technomarket,"bul. ""Bulgaria"" 68, 4230 Asenovgrad, Bulgaria",4230,+35933162785,ChIJrXJwIOTYrBQRFWas1OSwiRI,4.1,http://www.technomarket.bg/asenovgrad/tehnomarket-asenovgrad
+Plovdiv,Technopolis,"бул. „Стефан Стамболов“, 4400 Pazardzhik, Bulgaria",4400,+35934406840,ChIJn5vHB6a6rBQRFKewKllXtcc,4.4,http://www.technopolis.bg/
+Plovdiv,Technomarket Parvomai,"ул. ""Княз Борис I-ви 51 В, 4270 Parvomay, Bulgaria",4270,+359896691364,ChIJZbNIdGg0rRQRV5ETnTXm34k,4.4,http://www.technomarket.bg/pyrvomaj/tehnomarket-pyrvomaj
+Plovdiv,Импакто ЕООД,"g.k. Hristo SmirnenskiZapaden, ul. ""Lerin"" 16Г, 4000 Plovdiv, Bulgaria",4000,Notavailable,ChIJudIhkrTRrBQRZDgdrxPEhpw,4.4,http://www.impacto.bg/
+Plovdiv,"""ПУЛСАР""ЕООД","Tsentar, ul. ""Tsar Ivan Asen II"" 34, 4230 Asenovgrad, Bulgaria",4230,Notavailable,ChIJVUnDU07ZrBQRM1yav_Am1XY,4.7,http://www.pulsarbg.com/
+Plovdiv,Computer Dreams,"ул. Знаме 4 Секция Ф, TsentarZapaden, Офис Ф, 4000 Plovdiv, Bulgaria",4000,+359878443585,ChIJr50CQ8nRrBQRsmHo2PbSjJ4,4.5,https://dreams-bg.com/
+Plovdiv,Техномаркет,"TsentarPlovdiv Center, bul. Ruski 54, 4002 Plovdiv, Bulgaria",4002,+35932203320,ChIJzUnvf5PRrBQR9P6cTbwXmi0,3.9,https://www.technomarket.bg/
+Plovdiv,Technopolis,"бул. Санкт Петербург 133, (до “Метро”), KazarmiIztochen, 4000 Plovdiv, Bulgaria",4000,+35932683313,ChIJtyal6xTRrBQRzi1qnm47UIk,4.3,http://www.technopolis.bg/
+Plovdiv,Era 2000,"MarashaPlovdiv Center, ul. ""Yanko Sakazov"" 19, 4002 Plovdiv, Bulgaria",4002,+359879987676,ChIJNdYy7sDRrBQRJSnBQ_gUuL4,4.6,https://erabg.com/
+Plovdiv,TechMart,"KazarmiIztochen, bul. ""Sankt Peterburg"" 133, 4017 Plovdiv, Bulgaria",4017,+35932307142,ChIJERUUzBTRrBQRpIStFblLLnM,3.7,http://www.techmart.bg/
+Plovdiv,RuWatch - продажба и ремонт на часовници,"TsentarPlovdiv Center, ul. ""Rayko Daskalov"" 45, 4000 Plovdiv, Bulgaria",4000,+359894471911,ChIJPQJdE7vRrBQRrcNXc1ecZuA,4.9,https://ruwatch.bg/
+Plovdiv,Computers - Leni,"Pazardzhik Center, ul. ""Kocho Chestimenski"" 50, 4400 Pazardzhik, Bulgaria",4400,+359887206955,ChIJ9XEIoxywrBQRivSpqQ3Dxcs,4.8,Not available
+Plovdiv,Benstar Computers - Microinvest Бенстар Компютърс - Микроинвест,"KarshiakaSeveren, ul. Stefan Botev №1, 4003 Plovdiv, Bulgaria",4003,+35932207191,ChIJBx6aMofRrBQRYUZXNvz_CCQ,4.7,http://benstar.bg/
+Plovdiv,еХсом,"Tsentar, ul. Ilinden, 4230 Asenovgrad, Bulgaria",4230,+35933163000,ChIJc9JIycLYrBQRQT6D_P_BSnQ,4.7,http://www.excom.bg/
+Plovdiv,Timsoft,"Tsentar, пл. България 1, 4550 Peshtera, Bulgaria",4550,+359899225665,ChIJufHQAGmYrBQRUaUIl_pbGpA,5,http://timsoft.bg/
+Plovdiv,"IBS COMPUTERS - ""KREZ""","ul. ""Hristo Kasabvelev"" 1, 4400 Pazardzhik, Bulgaria",4400,+359878596554,ChIJvY4Px0SlrBQR5apY28USHC0,4.5,Not available
+Plovdiv,iAbalka,"Mall Plovdiv, g.k. Mladezhki halmZapaden, ul. ""Perushtitsa"" 8, 4002 Plovdiv, Bulgaria",4002,+359878278039,ChIJ--2fUp3RrBQRVxAzqRPAuMw,2.3,https://iabalka.eu/
+Plovdiv,БМАКС ООД,"Northern Industrial ZoneSeveren, ul. ""Polet"" 1, 4003 Plovdiv, Bulgaria",4003,+359887909346,ChIJEyNmyrPRrBQRLgKplWKD1Xg,5,https://www.bmax.bg/
+Plovdiv,Adroit Electronics,"Kamenitsa 1Plovdiv Center, ul. ""Graf Ignatiev"" 5, 4000 Plovdiv, Bulgaria",4000,+35932637963,ChIJ41b2da_RrBQRssikkL0ZSUU,4.6,http://www.adroit.bg/
+Plovdiv,Акумулаторен Център Розали 95 MONBAT | Монтаж и Демонтаж на акумулатори | Крушки | Масла,"Бул. Освобождение, TrakiyaTrakia, 61 169 до, вх. В, 4023 Plovdiv, Bulgaria",4023,+359887809982,ChIJZ2SwWn3RrBQRYQziJbp54oM,5,Not available
+Plovdiv,Ariel-99,"GagarinSeveren, bul. ""Dunav"" 110, 4018 Plovdiv, Bulgaria",4018,+359879881889,ChIJ5a0ceo_RrBQRwy_dqY13wig,4.7,Not available
+Plovdiv,Мaйнинг Експерт БГ,"бл. 169, TrakiyaTrakia, bul. ""Osvobozhdenie"" №61, вх a, 4023 Plovdiv, Bulgaria",4023,+359877882015,ChIJ96MhtprRrBQRiWknIw2muYc,4.9,http://miningexpert.bg/
+Plovdiv,iStyle Plovdiv Plaza,"KazarmiIztochen, ул. „Д-р Георги Странски“ 3, 4006 Plovdiv, Bulgaria",4006,+359884107435,ChIJ5_8p3y_RrBQR12Cs8CPeDkw,4.5,https://istyle.bg/
+Plovdiv,Златев Електроникс - Магазин и сервиз за компютри и лаптопи,"SadiyskiPlovdiv Center, ul. ""Han Asparuh"" 120, 4000 Plovdiv, Bulgaria",4000,+359883316255,ChIJUZvsAgDRrBQR2NXFfQ2GwCY,5,https://m.facebook.com/profile.php/?id=100048543775216
+Plovdiv,Джимакс Технолоджис ООД,"ЦентърПловдив ЦентърPlovdiv Center, ul. ""Hristo Chernopeev"" 15, 4002 Plovdiv, Bulgaria",4002,+359899987651,ChIJwf5dyujRrBQRkIWKUQDoCgM,0,https://gmaxtech.bg/
+Plovdiv,Dekom,"Kamenitsa 2Iztochen, бул. „Източен“ 22, 4000 Plovdiv, Bulgaria",4000,+35932628292,ChIJrSQQ9QnRrBQRKRyJDuFh5qU,4.3,http://www.dekom.bg/
+Plovdiv,ТЕХНО СТИЛ - Магазин за бяла техника,"Kamenitsa 2Iztochen, boulevard ""Knyaginya Maria Luiza"" 64, 4000 Plovdiv, Bulgaria",4000,+35932650556,ChIJrbmdJQvRrBQRBUmV-SltWX4,4.7,https://technostyle.bg/
+Plovdiv,Акумулатори Гегови,"пл. „Събота пазар, g.k. Hristo Botev-NorthYuzhen, ul. ""Filip Totyu"" 30, 4013 Plovdiv, Bulgaria",4013,+359988790670,ChIJ-UO4PbbRrBQRUWrKTHJZ7Hc,4.8,https://www.facebook.com/akumulatorigegovi
+Plovdiv,Khala,"Tsentar, ul. ""Tsar Osvoboditel"" 13, 4230 Asenovgrad, Bulgaria",4230,+35933122447,ChIJe7YbEwDZrBQRD9uHViR-R4o,0,https://sites.google.com/view/hala63/
+Plovdiv,Audio Market,"Бул, Severna Promishlena ZonaSeveren, Str. ""Pazardzhik shose"" №120, 4000 Plovdiv, Bulgaria",4000,+359887110549,ChIJzWWR-VnPrBQR2sHp7KSQjVo,0,Not available
+Varna,Tech Place,"Varna CenterPrimorski, ul. ""Vasil Drumev"" 3, 9002 Varna, Bulgaria",9002,+359883523951,ChIJ-Z5vLsxVpEARUkD4yBCjayY,4.8,https://www.facebook.com/techplacevarna
+Varna,Finbul,"вход откъм Генерал Колев, оторизиран сервиз на Самсунг сервиз, Varna CenterPrimorski, bul. ""Chataldzha"" 20, 9000 Varna, Bulgaria",9000,+359899863845,ChIJ4bCe3QdVpEARhqqsvW3hDNU,4.4,Not available
+Varna,iPhone Rehab Center,"ул. Андрей Сахаров 2 Гранд Мол Варна, ет. 2, до изхода за iMAX, Младост, 9000 Варна, Bulgaria",9000,+359879138880,ChIJbW_BJmpUpEARKPddPWZdK2A,3.8,http://www.iphone-rehab.com/
+Varna,Varteks.bg Ltd.,"Tsveten kvartalPrimorski, ul. ""Lyulyak"" 21, 9010 Varna, Bulgaria",9010,+359878960694,ChIJjRb3t2hUpEARjQJkIAR3Vyk,4.6,https://vstore.bg/
+Varna,Магазин и сервиз за компютърна техника,"жк. Балик. 18, ж.к. Балик, 9601 Балчик, Bulgaria",9601,+359888837314,ChIJv5zhnovjpEARjAMC0gqrWMs,5,https://vsvsystem.com/
+Varna,MOBILE SHOP,"Unnamed Road, 9000 ул. „Баба Тонка 4, Varna CenterOdesos, бул. „Владислав Варненчик“ 19, 9000 Varna, Bulgaria",9000,+359876690699,ChIJa-BOSuRVpEARKsQFT9l7S90,5,http://www.mobileshopbg.net/
+Varna,Железария FIX IT,"g.k. BrizPrimorski, ul. ""Dr. Lyuben Popov"" 16, 9010 Varna, Bulgaria",9010,+359899872763,ChIJ0_RBWdpXpEAR5ASPe5UuG3U,4.9,Not available
+Varna,SPEED COMPUTERS,"Northern Industrial ZoneMladost, bul. ""Slivnitsa"" 166A, 9000 Varna, Bulgaria",9000,+359878448073,ChIJy59SgvVTpEARv9XL9hwbFoI,4.6,https://www.speedcomputers.biz/
+Varna,aks.bg Вашият компютърен специалист Сервиз и магазин 3,"Varna CenterOdesos, бул. „8-ми Приморски полк“ 76, 9002 Varna, Bulgaria",9002,+359899867678,ChIJOVcZ9YRVpEARlYDCF4EnVzU,4.9,https://www.aks.bg/
+Varna,Globul Net,"Varna CenterOdesos, bul. ""Levski"" 31-33, 9000 Varna, Bulgaria",9000,+35952988988,ChIJ4yNdNGVUpEARGz3IQyjNquM,4.9,http://www.globulnet.com/
+Varna,TS-Computers,"Hristo BotevOdesos, бул. „Владислав Варненчик“ 77, 9000 Varna, Bulgaria",9000,+359898999417,ChIJ8xXvrIpTpEARUXhLlqSEedg,4.7,https://ts-computers.bg/
+Varna,Техномаркет Гранд мол Варна,"ГРАНД МОЛ, Mladost, ul. ""Akademik Andrei Saharov"" 2, ниво -2, 9000 Varna, Bulgaria",9000,+35970010800,ChIJH1kU7nxUpEAR4mOERs41lPI,4.1,http://www.technomarket.bg/
+Varna,TechnoDream,"Varna CenterOdesos, ul. ""Doctor Piskyuliev"" 96, 9000 Varna, Bulgaria",9000,+359899839482,ChIJ0cmxC3dUpEARHfgNr2B70ks,4.9,https://technodream.bg/
+Varna,Fly System Ltd,"LevskiPrimorski, ul. ""Kaymakchalan"" 10а, 9010 Varna, Bulgaria",9010,+35952321321,ChIJXUYVVhRUpEAR659DstMOItw,4.9,http://www.flysystem.org/
+Varna,МВП Компютърс ООД,"Tsentar, ul. ""Nezavisimost"" 2, 9300 Dobrich, Bulgaria",9300,+359878989660,ChIJ32tvJ4MWpUARnTAWOjGmTJ8,4.4,Not available
+Varna,Ardes.bg - Varna,"Varna CenterOdesos, bul. ""Slivnitsa"" 120, 9000 Varna, Bulgaria",9000,+35970015060,ChIJGx-7uHNUpEAR8cfRLpixWok,4.5,https://ardes.bg/
+Varna,Polihronov Komputers,"Varna CenterPrimorski, ul. ""Todor Dimov"" 30, 9002 Varna, Bulgaria",9002,+35952600041,ChIJcyXyIWxUpEARLrTlSYutWVI,5,http://www.polyhronoff.com/
+Varna,Technomarket Varna,"Planova Industrial ZoneVladislav Varnenchik, ulica Koevo 2, 9027 Varna, Bulgaria",9027,+35952574191,ChIJGXjGs7tUpEARLYkESyQAKzw,4.1,http://technomarket.bg/
+Varna,Digital Trading Service,"Varna CenterOdesos, ul. ""Stara Planina"" 7, 9000 Varna, Bulgaria",9000,+359887713012,ChIJf5HtNXpTpEARYXEuTNKudk4,4.5,Not available
+Varna,Автосервиз Варна Prime Gear,"GledkaPrimorski, bul. ""Hristo Smirnenski"" 159, 9010 Varna, Bulgaria",9010,+359876956963,ChIJwf4j199VpEAR3TynxYR2lrQ,4.5,https://instagram.com/primegear.club
+Varna,dezon.bg,"Varna CenterPrimorski, ul. ""William Gladstone"" 10, 9000 Varna, Bulgaria",9000,+35952833999,ChIJM5Kefg5UpEARu423Qi7iK3M,4.7,Not available
+Varna,Techmart,"VladislavovoVladislav Varnenchik, bul. ""Tsar Osvoboditel"" 263А, ет.2, 9020 Varna, Bulgaria",9020,+359882031786,ChIJox6V-oZUpEARVsDyOu-M8Xc,4,http://www.techmart.bg/
+Varna,Вали Компютьрс,"Kamenarski DolPrimorski, bul. ""Hristo Smirnenski"" 239, 9010 Varna, Bulgaria",9010,+35952306772,ChIJIxmsszhUpEARUn2iqOtfTfg,4.5,http://vali.bg/
+Varna,Techmart,"Southern Industrial Zone, 9302 Dobrich, Bulgaria",9302,+35958587001,ChIJqWXCnbgWpUARODWfILV0M20,4.2,http://www.techmart.bg/
+Varna,Vali Computers,"Tsentar, ul. ""Bulgaria"" 15, 9300 Dobrich, Bulgaria",9300,+35958603682,ChIJw0w2l80VpUARWYcGT7-pETI,4.7,http://www.vali.bg/
+Varna,Plasico IT Superstore Varna,"g.k. TroshevoMladost, ul. ""Radost"" 8, 9000 Varna, Bulgaria",9000,+35970020810,ChIJ0ZtTkJpUpEARgjCflfqlA80,4.4,https://plasico.bg/
+Varna,Вамиелектрик ЕООД (Vamielectric LTD),"Varna CenterOdesos, ul. ""Stara Planina"" 3, 9000 Varna, Bulgaria",9000,+35952602564,ChIJxUncLYhTpEARIKIgZB3g8oc,4.1,http://www.vami.bg/
+Varna,IT Magic Ltd,"Dobrich Center, ul. ""Hristo Botev"" 55, 9300 Dobrich, Bulgaria",9300,+359897083447,ChIJUZvEJ4cWpUARDeT060Zfmz8,5,Not available
+Varna,GamingGear.bg,"Varna CenterOdesos, bul. ""Slivnitsa"" 142, 9000 Varna, Bulgaria",9000,+359888613196,ChIJp4uiuv6EqkARs6e4QH1NHCI,4.6,https://gaminggear.bg/
+Varna,Vizicomp,"Varna CenterOdesos, bul. ""Slivnitsa"" 147, 9000 Varna, Bulgaria",9000,+35952600380,ChIJVyTxVXpUpEARqZ7eD7rLZ3g,4.9,http://www.vizicomp.com/
+Varna,"Технополис Варна 2, Technopolis Varna 2","Planova Industrial ZoneVladislav Varnenchik, bul. ""Tsar Osvoboditel"" 267, 9004 Varna, Bulgaria",9004,+35952822333,ChIJnSMDTrlUpEARl1i5UdDAsLY,4.4,http://www.technopolis.bg/
+Varna,Sels Pi SI - Computers and Service,"ул. Васил Левски 54, (между църква Света Троица и къща музей на Адриана Будевска), Tsentar, 9300 Dobrich, Bulgaria",9300,+359899833766,ChIJ0eCYLp0WpUAROUU1-mac_Xo,4.7,http://shop.salespc.net/
+Varna,Lotos Computers,"Varna CenterOdesos, ul. ""Georgi Zhivkov"" 13, 9000 Varna, Bulgaria",9000,+359887222059,ChIJdcxKVIpTpEARFiTed0SL94I,5,http://lotuscomp.com/
+Varna,PC GEAR,"Varna CenterPrimorski, ul. ""Vasil Drumev"" 1, 9002 Varna, Bulgaria",9002,+35952621334,ChIJZ2m5mw5UpEAReLMHJl-6Xu4,4.3,http://pcgear.bg/
+Varna,Симтех БГ,"Varna CenterOdesos, ul. ""Ivaylo"" 59, 9000 Varna, Bulgaria",9000,+359897878052,ChIJeU209WtUpEARq0cBp4_Qt3U,4.8,https://www.simtech.bg/
+Varna,AutoBOX Ltd.,"AkchelarPrimorski, bul. ""8-mi Primorski Polk"" 223, 9010 Varna, Bulgaria",9010,+359895614702,ChIJHSSq8y9UpEARIwUHaf0lOqk,4.8,http://www.autopowerltd.alle.bg/
+Varna,"""ПСИТ Добрич"" ЕООД Компютри и касови апарати","Dobrich Center, ul. ""Otets Paisiy"" 15, 9300 Dobrich, Bulgaria",9300,+359888918004,ChIJDz3G9nkXpUARxKhZfNdlPYs,5,Not available
+Varna,ДС Варна Ауто | Автоморга Варна | Авочасти втора употреба | Оригинални автомобилни части | Коли на части,"Franga DerePrimorski, ul. ""Prilep"" 70, 9020 Varna, Bulgaria",9020,+359896898856,ChIJR4t0WoxVpEARuc8f-EGr4-w,5,https://dsvarnaauto.mobile.bg/
+Varna,ДЖОРДИ 22 - ВАРНА 2,"Northern Industrial ZoneMladost, ul. ""Petko Staynov"" 1А, 9009 Varna, Bulgaria",9009,+35952607231,ChIJEyQtr4lUpEARxjmEgqK_E2w,4.7,https://www.jordy22.com/
+Varna,Duksoft,"Tsentar, ul. ""Stratsin"" 14, 9300 Dobrich, Bulgaria",9300,+35958602066,ChIJgaZfpoIWpUARZ6lZov1oWyY,4.2,http://www.duksoft.com/
+Varna,ПИСИШОП 91 ЕООД,"Tsentar, ul. ""Vasil Levski"" 19, 9300 Dobrich, Bulgaria",9300,+359890966909,ChIJv74GyQgVpUARtNp6Bnekzwc,3.9,http://e-pcshop.eu/
+Varna,Technopolis,"жк.Добротица ул. Околовръстен път 54, Southern Industrial Zone, 9300 Dobrich, Bulgaria",9300,+35958653131,ChIJjXmBnbgWpUARpXOCDiJ-_nE,4.4,http://www.technopolis.bg/
+Varna,Toptekh,"Varna CenterOdesos, ul. ""Baba Tonka"" 12, 9000 Varna, Bulgaria",9000,+359877613303,ChIJn5BLx4BVpEARwVPYkBwCBUY,4.6,https://toptech.bg/
+Varna,Varsis Ltd.,"Varna CenterOdesos, ul. ""Pencho Slaveykov"" 16, 9000 Varna, Bulgaria",9000,+35952600446,ChIJy5HlbXBUpEARDH6aaEUM910,4.7,http://www.zamenipc.com/
+Varna,Technomarket Dobrich,"Rusia 1, ul. ""Dunav"" 53, 9300 Dobrich, Bulgaria",9300,+359896691349,ChIJ6awIwCcXpUARb--_RMpqgiY,3.9,Not available
+Varna,Konstant.bg,"Varna CenterOdesos, ul. ""Dame Gruev"" № 16-18, 9000 Varna, Bulgaria",9000,+35952699538,ChIJq5_IH3pUpEARfpXgScxOjZs,4.7,http://www.konstant.bg/
+Varna,Спести пари със ZameniPC,"Varna CenterOdesos, ul. ""Pencho Slaveykov"", 9000 Varna, Bulgaria",9000,+35952618430,ChIJQbrJjHpUpEAR04L9_N4kG4Q,0,http://www.zamenipc.com/?show=objects
+Varna,JORDY-22 Ltd.,"ZapadMladost, boulevard ""Republika"" 24, 9009 Varna, Bulgaria",9009,+35952730833,ChIJLzGMt2FTpEARHY9QVN5mHiQ,4.6,https://jordy22.com/
+Varna,Technopolis Varna,"ZapadMladost, бул. „Владислав Варненчик“ 277, 9000 Varna, Bulgaria",9000,+35952509060,ChIJlVpwEZxUpEARKXZBGaiEdT4,4.3,http://www.technopolis.bg/
+Varna,Risk Electronic,"Varna, Blvd Vasil Levski, Bivsh Bitov Kombinat, LevskiPrimorski, bul. ""Vasil Levski"" 10, ет.2, 9010 Varna, Bulgaria",9010,+35952320959,ChIJ2eVmvx9UpEARwxhIhsTXDk4,3.9,https://www.risk.bg/bg/
+Varna,Photosynthesis,"Varna CenterOdesos, bul. ""Knyaz Boris I"" 64, 9000 Varna, Bulgaria",9000,+359885702760,ChIJNSEaO4dUpEAR6qzhPH1sPto,4.4,http://magazin.photosynthesis.bg/
+Varna,Акумулаторен център СТАРТ,"Northern Industrial ZoneMladost, ul. ""Todor Radev Penev"" №3, 9000 Varna, Bulgaria",9000,+359876553453,ChIJN3BnF3FVpEAR0lAdWyN5cVc,5,https://24power.bg/
+Varna,Bergon Computers,"Dobrich, 25-ti septemvri St 44, Rusia 1, pl. ""Vazrazhdane"", 9300 Dobrich, Bulgaria",9300,+359882287066,ChIJAdlPWJsWpUAR7GrTwQTdudE,4.4,http://bergoncomputers.com/
+Varna,AUTOSTOP Service,"ZapadMladost, ul. ""Atanas Moskov"" 34, 9009 Varna, Bulgaria",9009,+359895558889,ChIJ1UBbFIFUpEAROIzTnTzYI6U,4.5,http://www.autostop.bg/
+Varna,Texno Max,"ZapadMladost, бул. „Владислав Варненчик“ 257-267, 9009 Varna, Bulgaria",9009,+359885969029,ChIJEamAYYNUpEARHGQDzAee_OE,4.2,https://texnomax.com/
+Varna,Ramsoft Ltd.,"Dobrich Center, ul. ""Bulgaria"" 5, 9300 Dobrich, Bulgaria",9300,+359898725551,ChIJHx1uOoMWpUARGfpddz4AMHM,2.8,Not available
+Varna,МиД Aвто ЕООД,"ZapadMladost, ul. ""Usta Kolyu Ficheto"" 3, 9009 Varna, Bulgaria",9009,+359897200606,ChIJJVsJEZ1UpEARym0pT2o0awg,4.3,http://www.midavto.com/
+Varna,Mr. Bricolage,"Околовръстен път „Добротица, Southern Industrial Zone, изхода за Албена 56, 9302 Dobrich, Bulgaria",9302,+359882363137,ChIJuVw_eccWpUARmfeuLs6CXx8,4.3,https://www.mr-bricolage.bg/
+Varna,Авточасти от autoskladonline.com,"ж.к. Балик, ul. ""Varnenska"" 1, 9300 Добрич, Bulgaria",9300,+359885811346,ChIJn9eHZKJnpkARFJdM_eZ1q00,5,http://autoskladonline.com/
+Varna,Leo Parts - Лео Партс,"g.k. Balik, ul. ""Hristo Botev"" 42, 9303 Dobrich, Bulgaria",9303,+359892021350,ChIJRY5ooBMXpUAR4_0c5H00-vo,4.6,http://www.leoparts.bg/
+Burgas,GSM SERVICE IZGRADI,"Burgas Center, ul. ""Hristo Botev"" 99, 8000 Burgas, Bulgaria",8000,+359883372020,ChIJGdAMJcSUpkAR4Q2FTeR2mt4,4.7,https://shop.izgradi.net/
+Burgas,Mediabox,"g.k. Vazrazhdane, ul. ""Ferdinandova"" 34, 8000 Burgas, Bulgaria",8000,+35970020905,ChIJ89NGYseUpkARt0A7LYHx5dE,4.7,https://mediabox-bg.com/
+Burgas,iCenter - Apple Authorized Reseller,"ул. „Янко Комитов“ 6 Mall Galleria Burgas - партер магазин iCenter Apple Authorized Reseller, Northern Industrial Zone, 8001 Burgas, Bulgaria",8001,+359897978482,ChIJbeDeMmOTpkARsCwyJ7bQzrc,4.3,http://icenter.bg/
+Burgas,Optimal computers,"27а, Tsentar, ul. ""Otets Paisiy"", 8238 Nessebur, Bulgaria",8238,+359886440570,ChIJhyAG2kKfpkARB9QiIMALI3k,4.3,http://optimal-computers.bg/
+Burgas,VeliMag,"g.k. Vazrazhdane, ul. ""Tsar Asen I"" 541, 8000 Burgas, Bulgaria",8000,+359897936836,ChIJX9Q5ZbiUpkARBRs1vlyrJhI,5,Not available
+Burgas,Сервиз за компютри Бургас Профешънълс,"g.k. Vazrazhdane, ul. ""Aleksander Stamboliyski"" 70, 8000 Burgas, Bulgaria",8000,+359888758674,ChIJ5eNqLHmVpkAR2iLbeMj1HcI,5,https://pcservice.burgas.pro/
+Burgas,PLANIKS,"g.k. Lazur, ul. ""Konstantin Velichkov"" 65A, 8001 Burgas, Bulgaria",8001,+35956821621,ChIJXRh4woyVpkARmJoEvSYFDig,4.6,http://www.planiks.com/
+Burgas,"Repair and shop of computers, monitors, second hand laptops, Burgas Meden Rudnik","Бл, 71, zh.k. Meden rudnik 71, 8011 Меден Рудник, Bulgaria",8011,+35956980280,ChIJ9ctu1H7rpkAR745xvrgzASs,4.2,http://www.terpotech.com/
+Burgas,Ardes.bg,"g.k. Bratya Miladinovi, ж.к. Братя Миладинови 91, вх.3, 8001 Burgas, Bulgaria",8001,+359878150600,ChIJc8phVteVpkARI4MCaGH5cSA,4.8,https://ardes.bg/magazini-i-servizi/burgas/magazin-laptopi-tableti-burgas
+Burgas,Leader Technologies,"бл.117, g.k. Bratya Miladinovi, вх.1, 8001 Burgas, Bulgaria",8001,+35956821300,ChIJdbzzf5OUpkARzTXGf7wW_Pg,4.7,https://www.leadertechnologies.bg/
+Burgas,Панда Електроникс,"Burgas Center, ul. ""Tsar Simeon I"" 131, 8001 Burgas, Bulgaria",8001,+35956811441,ChIJC80edsOUpkARrS4v_8XK_IQ,4.4,https://www.panda-bg.com/
+Burgas,PIC computer Burgas - PIC computer ltd.,"g.k. Izgrev, ж.к. Изгрев 53, 8000 Burgas, Bulgaria",8000,+35956800376,ChIJs-7MgJaUpkAR0mo7tycyVHQ,4.8,http://www.pic.bg/
+Burgas,Гийк ЕООД,"ulitsa ""Sv. Sveti Kiril i Metodij"" 30, 8256 Sveti Vlas, Bulgaria",8256,+359876800600,ChIJW98Me3QgpEAR3FaR1cteYJA,2.8,http://geek-bg.com/
+Burgas,Prim Kompyutars,"Tsentar, ul. ""Ropotamo"" 54А, 8180 Primorsko, Bulgaria",8180,+359887305463,ChIJOx1lFE_OpkARslBcIzxfDSk,4.5,Not available
+Burgas,Gplay Station Burgas,"g.k. Petko R. Slaveykov, zh.k. Slaveykov 160, 8005 Burgas, Bulgaria",8005,+35956940546,ChIJUcsfRwCTpkARKrRrE74LvWc,5,http://www.gplay.bg/
+Burgas,Pix-L,"Nov Grad, ul. ""Han Krum"" 34, 8230 Nessebur, Bulgaria",8230,+359878660760,ChIJJY3pHGqfpkARMTbZ3iMrVhE,4,http://www.pix-l.biz/
+Burgas,COMPUTER OFFICE COMMUNICATION,"Tsentar, ул. Тодор Каблешков 2, 8400 Karnobat, Bulgaria",8400,+35955924974,ChIJHzVN2INopkARkWC1FmYlEaE,4.2,Not available
+Burgas,Бекъп Солюшънс,"Burgas Center, ul. ""Mihail Gerdzhikov"" 11, 8000 Burgas, Bulgaria",8000,+359878729829,ChIJXWj42eqUpkAR-EH3Tw7nIoI,5,Not available
+Burgas,"""Комплекс 2000"" - Слънчев Бряг","Sunny Beach, к-с “Golden Fort”, Slanchev Bryag, 8240 Sunny Beach, Bulgaria",8240,+359887410788,ChIJca8-TVOepkAR__HBEYIvLao,4.8,http://www.komplex2000.com/
+Burgas,Фраг ЕООД,"g.k. Zornitsa, ж.к. Зорница 47, тяло Б, партер, 8018 Burgas, Bulgaria",8018,+359876012341,ChIJU2MduoGUpkARBG7Z3v7AsaM,4.8,http://www.frag.bg/
+Burgas,MASTERHAUS - Строителен Хипермаркет,"м.Могилата, 8500 Aytos, Bulgaria",8500,+35970010321,ChIJPfTNNhd9pkARAyHRdRy5lbI,4.4,http://www.masterhaus.bg/
+Burgas,Jar Computers,"g.k. Bratya Miladinovi, ul. ""Vardar"" 26, 8000 Burgas, Bulgaria",8000,+359887955855,ChIJt5BbppCUpkARlADTiqol-jY,4.4,https://www.jarcomputers.com/stores/%D0%91%D1%83%D1%80%D0%B3%D0%B0%D1%81
+Burgas,Technomarket,"Southern Industrial Zone, bul. ""Zahari Stoianov"" 1000, 8011 Burgas, Bulgaria",1000,+35956598200,ChIJ3-FTNF3rpkAR7P_YGFjW-68,4.1,http://www.technomarket.bg/burgas/tehnomarket-burgas-3
+Burgas,Tekhnomarket,"Northern Industrial Zone, бул. „Транспортна“ 29, 8008 Burgas, Bulgaria",8008,+35956860700,ChIJLYD1bX-TpkARk1R6e5J84ZY,4.1,https://www.facebook.com/tmburgas1
+Burgas,Service for computers in Burgas,"g.k. Vazrazhdane, ul. ""Sheynovo"" 80, 8000 Burgas, Bulgaria",8000,+359879688667,ChIJu3aKko-UpkAR3WkXwevnTHg,4.2,http://www.fix-burgas.com/
+Burgas,Aristidov Computers - Computer shop and service,"Tsentar, ul. ""Solna"", 8200 Pomorie, Bulgaria",8200,+359894745570,ChIJhSm062K9pkARWhU0ZjZNAXk,4,http://www.aristidov.com/it
+Burgas,ITR Bulgaria,"Northern Industrial Zone, bul. “Yanko Komitov” 18, 8001 Burgas, Bulgaria",8001,+35970015666,ChIJs5fGJceUpkARaDRslzpU4Yk,4.7,http://www.itr.bg/
+Burgas,AMG Computers,"к-с ''Славейков'', Northern Industrial Zone, бул. ,,Даме Груев 1, 8001 Burgas, Bulgaria",8001,+35956824777,ChIJr92wW52TpkAR4QkkynWXyUA,4.6,Not available
+Burgas,Борса Плазма Бургас,"g.k. Vazrazhdane, ul. ""Ferdinandova"" 56, 8000 Burgas, Bulgaria",8000,+359898562472,ChIJKeR-sIGVpkARHP3omcL-iNs,0,Not available
+Burgas,MASTERHAUS - Construction Hypermarket,"Приморско, м. Шопака, 8180, Bulgaria",8180,+35970010321,ChIJu0h08oPNpkARTndxyiEuFro,4.5,https://www.masterhaus.bg/
+Burgas,Infostar LTD,"Burgas Center, ul. ""Tsar Samuil"" 12a, 8001 Burgas, Bulgaria",8001,+35956803065,ChIJ960gfZaUpkARpZK03eNFcZU,4.7,http://www.infostarbg.com/
+Burgas,Tekhnomarket,"8238 Ravda, Bulgaria",8238,+359896691202,ChIJ660a4PWZpkARWVXVS43NdUc,3.7,https://www.technomarket.bg/
+Burgas,Technopolis Burgas 2,"булевард „Транспортна“ 53, Northern Industrial Zone, 8001 Burgas, Bulgaria",8001,+35956598111,ChIJcc3o7ZiUpkAR1jQeFMIo9Z4,4.4,http://www.technopolis.bg/
+Burgas,Уейв Нет ЕООД,"8000, g.k. Vazrazhdane, ul. ""William Gladstone"" 58, 8000 Burgas, Bulgaria",8000,+359878453620,ChIJt_f0S7mUpkARmSs5YeeInvU,4.8,http://www.wnetbg.com/
+Burgas,Bulcomp,"Burgas Center, ul. ""Petko Karavelov"" 14, 8000 Burgas, Bulgaria",8000,+35956845250,ChIJY4V4oMGUpkARdrwMFZ_pk_I,4.2,https://bulcomp-eng.com/
+Burgas,MarTobike - Nessebar,"82в 8230, Черно море, 1 Nessebur, Bulgaria",8230,+359897882979,ChIJv8tQXzefpkAR3B3oVa0eS4w,4.8,http://martobike.bg/
+Burgas,Реню.БГ,"Northern Industrial Zone, bul. “Yanko Komitov” 1, 8005 Burgas, Bulgaria",8005,+359876026726,ChIJXQJSVnOTpkARH5ERlznMuyk,4.7,https://renew.bg/
+Burgas,Riva,"g.k. Petko R. Slaveykov, zh.k. Slaveykov 72, 8010 Burgas, Bulgaria",8010,+35956842323,ChIJxeDXc8GUpkARDVCqTrVnuGI,4.6,http://www.riva.bg/
+Burgas,Комплекс 2000,"Burgas Center, ul. ""Kont Androvanti"" 4, 8000 Burgas, Bulgaria",8000,+35956840434,ChIJr5YbGseUpkARDmXOIPjfkwA,1,http://www.komplex2000.com/контакти/
+Burgas,Technopolis Burgas 1,"к-с “Славейков” 94, 8000 Бургас, Bulgaria",8000,+35956880270,ChIJbZMF7ZiUpkARwGzMe6OC3m8,4.3,http://www.technopolis.bg/
+Burgas,MASTERHAUS - Construction Hypermarket,"Местност ""Чатал Тепе"", магазин MASTERHAUS,, 8221 Nessebur, Bulgaria",8221,+35970010321,ChIJvyVp8NSYpkARKxRSfh2jot8,4.5,https://www.masterhaus.bg/
+Burgas,Deplan,"Southern Industrial Zone, ul. ""Chataldzha"" 28, 8002 Burgas, Bulgaria",8002,+359895578797,ChIJ42-YW0XrpkARwquSnZUfik4,4.5,https://www.deplan.bg/
+Burgas,Р КОМПЮТЪРС | RCOMPUTERS.BG,"g.k. Bratya Miladinovi, bul. ""Stefan Stambolov"" 51, 8000 Burgas, Bulgaria",8000,+359876875333,ChIJGUI0bZGUpkARbpwC7XbhDJc,4.5,http://rcomputers.bg/
+Burgas,Рива ООД - Компютри и офис техника,"Burgas Center, ul. ""Mihail Lermontov"" 52, 8000 Burgas, Bulgaria",8000,+35956842466,ChIJWeFcXsCUpkARcbIrfBYE_DA,4.8,http://www.riva.bg/
+Burgas,Konstant.bg - Бургас,"g.k. Lazur, ul. ""Adam Mickiewicz"" 1б, 8001 Burgas, Bulgaria",8001,+359876665507,ChIJ70jsQvqVpkARgDUifKjFa2Y,5,http://www.konstant.bg/
+Burgas,Kомпютърен Център Бургас,"Burgas Center, bul. ""Demokratsia"" 78, 8000 Burgas, Bulgaria",8000,+35956820157,ChIJfZDnemSVpkARQRXyAQ1r_5U,4.8,http://www.ccb-bg.com/
+Burgas,MAXCAR.BG - Бургас - Акумулатори и моторни масла,"Northern Industrial Zone, bul. “Yanko Komitov” №16, 8001 Burgas, Bulgaria",8001,+359894774060,ChIJWW-BVrGTpkARraSj6I56fAw,4.6,http://maxcar.bg/
+Burgas,Vromos,"склад Сарафово, 8000 Burgas, Bulgaria",8000,+359897832444,ChIJd5ic58OUpkARwHF0e9NlkxI,4.4,http://www.vromos.com/
+Burgas,СФК ТРАК - Бургас,"Northern Industrial Zone, ul. ""Krayezerna"" №53, 8000 Burgas, Bulgaria",8000,+359882029976,ChIJcfvjKPeTpkARnQrm07ikjFQ,4.3,http://sfk-truck.com/
+Burgas,Желязков Ауто,"6, 8127 Burgas, Bulgaria",8127,+359898861008,ChIJV69PwZePpkARc-2NF61sKb0,3.7,https://jeliazkovauto.mobile.bg/
+Burgas,Penev Autos OOD,"Northern Industrial Zone, bul. “Yanko Komitov” 28, 8000 Burgas, Bulgaria",8000,+359895506255,ChIJk9pqHXuTpkAR9o4fCli0fQg,4.6,Not available
+Burgas,Мото Айтос,"Tsentar, ul. ""Angel Kanchev"" 16, 8500 Aytos, Bulgaria",8500,+359897553525,ChIJOYqI3xd9pkARzGi8bAl-_78,4.3,http://www.motoaytos.bg/
+Burgas,Franz Auto Parts,"ПЗ, Northern Industrial Zone, 8001 Burgas, Bulgaria",8001,+359886737842,ChIJgwFDqguTpkARimRmpsPa1dw,4.3,http://www.autopartsfranz.com/
+Burgas,Рутер БГ,"Burgas Center, pl. ""Tsaritsa Yoanna"", 8000 Burgas, Bulgaria",8000,+35970020002,ChIJzV5ohcaUpkARNCvc3j_FS5s,0,https://www.router.bg/about-us
+Burgas,Juliany Galleria,"Northern Industrial Zone, bul. “Yanko Komitov” 6, Level 0, 8001 Burgas, Bulgaria",8001,+359896608509,ChIJOUf0pNuTpkARmqgc-uul8xQ,3.5,https://www.julliany.com/
+Ruse,PCDoctor.bg Компютри и Сервиз,"Eastern Industrial Zone, ul. ""Potsdam"" 4, 7000 Ruse, Bulgaria",7000,+359878181480,ChIJxweHrs9grkAR-J-NcrANae8,4.4,https://pcdoctor.bg/
+Ruse,Smart serv Ltd.,"Vezhdata, ul. ""Stefan Stambolov"" 43, 7001 Ruse, Bulgaria",7001,+35982521001,ChIJ-QTdqpRgrkARC8Qg4fB9Q9I,0,Not available
+Ruse,www.tehnologichno.bg Русе,"Ruse Center, ul. ""Mutkurova"" 11, 7000 Ruse, Bulgaria",7000,+35970014680,ChIJNdhp28hgrkARmBbUNe7iI1s,4.9,http://www.tehnologichno.bg/
+Ruse,ComputerZ - computer service and shop,"Razgrad Center, bul. ""Aprilsko Vastanie"" 17, офис 2, 7200 Razgrad, Bulgaria",7200,+359886287171,ChIJgfl7M9UNr0ARebgf15QgT_M,4.5,Not available
+Ruse,Flanco,"Complex Kaufland, Bulevardul București 156, Giurgiu 080047, Romania",Not available,+40246210066,ChIJDyEsTj9mrkARlYjDKulKLuo,4.2,https://www.flanco.ro/
+Ruse,Technomarket,"жк. Химик, ul. ""Petyr Angelov"" 28, 5250 Svishtov, Bulgaria",5250,+35963164003,ChIJz2zYzdShrkARRSqi0y7jWUg,4.2,http://www.technomarket.bg/svishtov/tehnomarket-svishtov
+Ruse,X Computers- ГХ Трейд ЕООД- Магазин и сервиз за компютърна техника,"Razgrad Center, bul. ""Bulgaria"" 1, 7200 Razgrad, Bulgaria",7200,+359894716513,ChIJnVYmgj8Pr0AR3y1o1tks-Rg,0,Not available
+Ruse,"NoveCom ""ET Andrey Andreev 91""","Tsentar, 52, 5250 Svishtov, Bulgaria",5250,+35963164299,ChIJqXRQQn6frkARfFFeQ9Hyvl0,4.8,http://pca91.com/
+Ruse,CH Computers LTD,"Beli Lom, ul. ""Maritsa"" 49, 7200 Razgrad, Bulgaria",7200,+359885734405,ChIJ7XJ1LIoOr0AR54pfn3iLBt8,5,Not available
+Ruse,Technopolis,"Southern Industrial Zone, bul. ""Aprilsko Vastanie"" 115, 7200 Razgrad, Bulgaria",7200,+35984609209,ChIJ1Y08ySwMr0ARL2-fS9L0GXU,4.1,http://www.technopolis.bg/
+Ruse,Technomarket Ruse,"Мол, Eastern Industrial Zone, bul. ""Lipnik"" 121, 7005 Ruse, Bulgaria",7005,+35982280046,ChIJx4sMZ1NnrkAROkhk3exM330,4.2,http://www.technomarket.bg/
+Ruse,"""Bulcom Computers Ruse"" LTD","Yalta, pl. ""Vazrozhdenski"" №6, 7000 Ruse, Bulgaria",7000,+359888441129,ChIJLZLx-chgrkAR7s_MGx8thy0,4.5,http://www.bulcom-ruse.com/
+Ruse,TECH-NET Ltd.,"Ruse Center, ul. ""Dobri Nemirov"" 12, 7000 Ruse, Bulgaria",7000,+35970020133,ChIJkWy1IcVgrkARpf2nMzEJTP8,4.8,http://www.technet.bg/
+Ruse,АДРА ЕООД,"g.k. Vazhrazhdane, ul. ""Dorostol"" 36, 7004 Ruse, Bulgaria",7004,+35982827145,ChIJM8f6IKZnrkAR-beIE0-DYs0,5,http://adra-bg.com/
+Ruse,Магазин АйМеджик,"Ruse Center, ul. ""Professor Asen Zlatarov"" 5, 7000 Ruse, Bulgaria",7000,+359888326289,ChIJR2p70TJnrkARsnigqg7r0nU,4.6,http://www.imagic.bg/
+Stara Zagora,Max Mobile Стара Загора,"Stara Zagora Centre, ul. ""Hadzhi Dimitar Asenov"" 58, 6000 Stara Zagora, Bulgaria",6000,+359882265365,ChIJrabPLiJpqEAR9iWb8Qe8Q5A,4.9,Not available
+Stara Zagora,Doctor Comp,"Karenski, ul. ""Hristo Botev"" 52, 6100 Kazanlak, Bulgaria",6100,+35943162692,ChIJIYkEmglUqEARQdrvzfhYRgk,4.5,https://drcomp.org/
+Stara Zagora,Стар системс ИТ ЕООД,"Stara Zagora Centre, ul. ""Georgi S. Rakovski"" 63, 6000 Stara Zagora, Bulgaria",6000,+359889492232,ChIJHRNgrBlpqEARoyIv9M62rQg,4.9,https://www.starsystems.eu/
+Stara Zagora,SA Computers - Стара Загора,"Stara Zagora Centre, ul. ""Hristo Botev"" 117A, 6000 Stara Zagora, Bulgaria",6000,+359895486766,ChIJg6k83HJpqEARDtaQrH9iaZ0,5,http://sacomputers.eu/
+Stara Zagora,Продажба и Ремонт на Компютри и Компютърна Техника,"кв. Възраждане, bul. ""Tsar Simeon Veliki"" 53, 6003 Stara Zagora, Bulgaria",6003,+35942602500,ChIJrRL-6o9pqEARfdEoQ79yBnw,4.2,http://rselectronics.bg/
+Stara Zagora,Кописервиз Казанлък,"кв. ""Кулата"", ul. ""Knyaz Mirski 16, 6100 Kazanlak, Bulgaria",6100,+359878882645,ChIJo-10dQVUqEARKH4dg1IaI3c,4.6,Not available
+Stara Zagora,РС Електроникс ЕООД,"кв. Възраждане, bul. ""Tsar Simeon Veliki"" 53Б, 6003 Stara Zagora, Bulgaria",6003,+359895622445,ChIJAZCKCARpqEARmcG47bhyEfQ,5,http://rselectronics.bg/
+Stara Zagora,ManiaBG,"6155 Pavel Banya, Bulgaria",6155,+359889831289,ChIJZ-cc3YKtqUARB0lJeAdCls0,5,https://maniabg.com/
+Stara Zagora,ClickSpace,"Stara Zagora Centre, 6000 Stara Zagora, Bulgaria",6000,+359886881880,ChIJxVW7RERpqEARsMdcOrNNNCs,5,Not available
+Stara Zagora,айнет груп еод,"ул. Александър Батенберг 89, 6199 Стара Загора, Bulgaria",6199,+359879881999,ChIJuZMtYPT1qEARzYrkcAQSje8,0,https://ainet.bg/
+Stara Zagora,Technomarket Kazanlak,"Industrialna Zona, бул. „23-ти пехотен Шипченски полк“ 23, 6100 Kazanlak, Bulgaria",6100,+35943170130,ChIJMeVkko5TqEARI-0-0BBQW7A,4.1,http://www.technomarket.bg/kazanlyk/tehnomarket-kazanlyk
+Stara Zagora,„Компютърс сервиз”EOOД,"Stara Zagora Centre, ul. ""Hristo Botev"" 90, 6000 Stara Zagora, Bulgaria",6000,+359894351156,ChIJtd3jb51pqEARRCh2WTdpxK0,4.5,http://www.cservice-bg.com/
+Stara Zagora,Technomarket Stara Zagora 2,"Мол Галерия Стара Загора, Zagorka, ul. ""Han Asparuh"" 30, 6000 Stara Zagora, Bulgaria",6000,+35942298102,ChIJx42nU6VpqEARA5wbB1CYkbw,4.1,Not available
+Stara Zagora,Appliance Store Technomarket,"Мол, Tsentar, бул. „Васил Априлов“ 40, 5300 Gabrovo, Bulgaria",5300,+359879967765,ChIJm3sywG0QqUAR2mBR5taFGSQ,3.9,http://www.technomarket.bg/gabrovo/tehnomarket-gabrovo
+Stara Zagora,Apple i.eu,"Stara Zagora Centre, bul. ""Mitropolit Metodi Kusev"" 12,6002, 6000 Stara Zagora, Bulgaria",6002,+359876772282,ChIJm6g7AHhpqEARa2umoMU2Cg0,4.2,http://www.applei.eu/
+Stara Zagora,Сатурн Компютърс,"кв. Раковски, ul. ""Tsar Simeon"" 10, 6400 Dimitrovgrad, Bulgaria",6400,+359878936728,ChIJ115fru0BqEARtQHKh_sMV50,5,http://saturnbg.com/
+Stara Zagora,MAX computers,"Stara Zagora Centre, ul. ""Hristo Botev"" 118, 6001 Stara Zagora, Bulgaria",6001,+359888877277,ChIJLWB_Hd5pqEARZxLrxdjR-EY,5,Not available
+Stara Zagora,Technopolis Stara Zagora,"Southern Industrial Zone, bul. ""Nikola Petkov"" 50, 6000 Stara Zagora, Bulgaria",6000,+35942612112,ChIJM3PL-RZpqEARj-6J1IIz-lw,4.4,http://www.technopolis.bg/
+Stara Zagora,Max FPS,"кв. Раковски, ul. ""Angel Kanchev"" 2, 6400 Dimitrovgrad, Bulgaria",6400,+359876606621,ChIJMVRSfgUBqEARPQY-PguDsts,5,https://www.olx.bg/ads/user/fF4o/
+Stara Zagora,Terabyte Ltd.,"Tsentar, ul. ""Episkop Sofroniy"" 14, 5300 Gabrovo, Bulgaria",5300,+35966800166,ChIJkc9hXLwaqUARu5_QG5X1NHE,4.6,http://www.terabyte.bg/
+Stara Zagora,Мартех ЕООД,"Progres, ulitsa ""Sv. Sveti Cyril and Methodius"" 12А, 6100 Kazanlak, Bulgaria",6100,+35943162095,ChIJF7wt8wdUqEARqWPeMNMjO4U,4.4,http://marteh.bg/
+Stara Zagora,РАСАНИ КОМПЮТЪРС ЕООД,"Yug, ul. „Dimitar Blagoev"", 6260 Radnevo, Bulgaria",6260,+359888370130,ChIJm6jIUZffp0ARFBqESsFu9ik,0,http://rasanipc.com/index.php?route=information/contact
+Stara Zagora,Viking,"Stara Zagora Centre, bul. ""Ruski"" 51, 6000 Stara Zagora, Bulgaria",6000,+359887670999,ChIJ8WtVcJhpqEARYruRSdHdss4,4.4,http://www.viking-bg.com/
+Stara Zagora,Техмарт,"до Пежо, Tri chuchura, bul. ""Tsar Simeon Veliki"", 6010 Stara Zagora, Bulgaria",6010,+35942611813,ChIJXZxoMolpqEARUqP-uP_pn6o,4.4,https://techmart.bg/
+Stara Zagora,Technomarket Dimitrovgrad,"жк. Дружба, bul. ""Stefan Stambolov"" 4А, 6400 Dimitrovgrad, Bulgaria",6400,+35939129700,ChIJhWiMZvABqEARot47axd5j5k,4,http://www.technomarket.bg/
+Stara Zagora,Стенли Еоод,"Promishlena Zona Zapad, ul. ""Voevoda Stoycho Chernogorov"", 6006 Stara Zagora, Bulgaria",6006,+359878282174,ChIJKwHpWmlpqEARQV0D_RDKAMc,4.9,Not available
+Stara Zagora,Monamur,"ул. Св. Св. Кирил и Методий 1, 6137 Koprinka, Bulgaria",6137,+359897947776,ChIJVZ-PRaBUqEARyhdhMlnzVRQ,4.3,Not available
+Stara Zagora,Актим ООД,"Stara Zagora Centre, ul. ""Vasil Aprilov"" 1, 6000 Stara Zagora, Bulgaria",6000,+35942602013,ChIJryWUXZxpqEARDbn2MXTcmQc,4.6,https://actimbg.com/
+Stara Zagora,Данте Компютърс ООД,"Tsentar, ul. ""Petko Karavelov"" 4, 5300 Gabrovo, Bulgaria",5300,+359898553765,ChIJ9ZKw5LAaqUARk7pFhtdyQm4,4.5,http://www.dantecomputers.com/
+Stara Zagora,Aytieks Ltd.,"кв. Къренски, бул. „23-ти пехотен Шипченски полк“ 9, 6100 Kazanlak, Bulgaria",6100,+359898344460,ChIJgRBrKvZTqEARLKH_9YuH69A,4.6,http://www.itxbg.com/
+Stara Zagora,ЛМ Сервиз,"Tsentar, ul. ""Hadzhi Dimitar Asenov"" 72, 6000 Stara Zagora, Bulgaria",6000,+35942660033,ChIJVW48wJtpqEARMluMkuUoH1g,0,http://www.lan-service.bg/
+Stara Zagora,Магазини ЗОРА град Стара Загора 2,"Southern Industrial Zone, bul. ""Sveti Patriarh Evtimiy"" 50, 6000 Stara Zagora, Bulgaria",6000,+359877999253,ChIJH02vWN9rqEARwsKZSrKe8MA,4.4,http://www.zora.bg/
+Stara Zagora,MotoShop,"Kaliakchiyski, ul. ""Tonzos"" 4, 6100 Kazanlak, Bulgaria",6100,+359898461964,ChIJ-3arwoRTqEARsn9GHT6v4KY,4.8,http://motoshop-bg.com/
+Stara Zagora,Wendi-101 Ltd,"кв. Казанлъшка роза, ul. ""Neofit Rilski"" 8, 6100 Kazanlak, Bulgaria",6100,+35943166040,ChIJzx8hRA9UqEARcFBLWrqomCk,4.1,http://www.wendi101.com/
+Stara Zagora,Agora,"ul. ""Buzludzha"" 50, 6400 Dimitrovgrad, Bulgaria",6400,+35939162969,ChIJl6rcv90BqEARnWdjs0tHa5o,4.6,http://stroitelni.stroitelstvo.catalog.bg/company/%D0%B0%D0%B3%D0%BE%D1%80%D0%B0/46161
+Pleven,Zenit Soft,"Pleven Center, ul. ""Vasil Levski"" 98, 5800 Pleven, Bulgaria",5800,+359878231903,ChIJ9X7CdlKLq0ARhQoQy5Sd3rk,4.4,http://computersbg.com/
+Pleven,AUTO KRASI,"до автомивка Кенеди (срещу ЛИДЛ, g.k. Strogozia, Boulevard ""Storgozia"", 5802 Pleven, Bulgaria",5802,+359877385004,ChIJrYqS9cSLq0ARM2r4jcYTTCA,4.9,http://www.autokrasi.bg/
+Pleven,Subzero,"Aleksandar Stamboliyski, str. 5, 5930 Belene, Bulgaria",5930,+359879404048,ChIJqbAoTGsZrEAR_Qt1t7ARpl8,5,Not available
+Pleven,Flanco Smart Discounter Turnu Magurele,"Str. Vlad Tepes, bl. M1, Turnu Măgurele 145200, Romania",Not available,+40247412607,ChIJzaqqqk5ArEAR0qljteIgc_s,4.2,http://www.flanco.ro/
+Pleven,Бенстар Компютърс,"g.k. Voden, ul. ""Grenaderska"" 77, 5809 Pleven, Bulgaria",5809,+359876100748,ChIJa_Sy4E2Lq0ARzOabF8qmo4U,4.4,Not available
+Pleven,Techmart,"bul. ""Europa"" 6Б, 5806 Pleven, Bulgaria",5806,Notavailable,ChIJjydUZ1f1q0ARC1vTLFJoorc,5,https://techmart.bg/
+Pleven,Benstar,"Lovech Center, ul. ""Targovska"" 105, 5502 Lovech, Bulgaria",5502,+359885006635,ChIJNwuYuPzdq0ARwPOzXVuF2aY,5,Not available
+Pleven,Virus BG Ltd,"Pleven Center, ul. ""Bitolya"" 8, 5800 Pleven, Bulgaria",5800,+359894373361,ChIJMXdDCU6Lq0ARkW41txnp0sg,4.6,Not available
+Pleven,"Магазин за акумулатори и автоаксесоари ""Auto Market 312""","bul. ""Bulgaria"" №17, 5800 Pleven, Bulgaria",5800,+359896240312,ChIJL2KvfbH1q0AR6yWyZJaM8t8,4.8,https://automarket312.com/
+Pleven,Flanco Smart Discounter Corabia,"Str. 1 Mai, bl. 32, parter, Corabia 235300, Romania",Not available,+40249564222,ChIJQSHBAzRgrEAREqCgDhlYIgI,3.9,http://www.flanco.ro/
+Pleven,Terakom Computer Systems Ltd.,"Pleven Center, ul. ""D. Konstantinov"" 29, 5800 Pleven, Bulgaria",5800,+35964800701,ChIJWY8fO6n0q0ARCjlxww_zgrc,4.8,Not available
+Pleven,Altex Turnu Magurele,"Șoseaua Alexandriei 7, Turnu Măgurele 145200, Romania",Not available,+40347801180,ChIJG6bs4TVBrEARJd48XpWYM3k,4.5,https://altex.ro/
+Pleven,PC Workshop,"Pleven Center, ul. ""San Stefano"" 22, 5800 Pleven, Bulgaria",5800,+359883303370,ChIJN_2IS6j0q0ARhpWZqAkmeBs,4.6,http://pcworkshop.bg/
+Pleven,Магазин „Цвети“,"Tsentar, ul. ""Tsar Simeon Veliki"" 9, 5403 Sevlievo, Bulgaria",5403,+359887875182,ChIJEyEdRc5rqUAR_InE9aT8rLI,4.7,Not available
+Pleven,Магазин и сервиз за компютри - Солеа,"Pleven Center, bul. ""Danail Popov"" 14, 5800 Pleven, Bulgaria",5800,+359887353936,ChIJGckIOjmLq0ARZJmOY56O1BE,5,Not available
+Pleven,Михаела Начева,"g.k. Voden, 5800 Pleven, Bulgaria",5800,+359884195053,ChIJV8dr5Gz1q0ARHElIaGEm83M,5,Not available
+Pleven,Helios SA,"Зона изток 1, Източна Промишлена Зона, 5400 Севлиево, Bulgaria",5400,+35967531259,ChIJuQxbUzVqqUARuibZFa_AC44,4.5,http://www.gumibg.bg/
+Pleven,tires Diana,"Northern Industrial Zone, ул. „Българска Aвиация“ 27, 5809 Pleven, Bulgaria",5809,+35964989800,ChIJVwb54BWLq0ARMXN0oQKXA_I,4.2,https://diana-ltd.com/
+Pleven,Podem Group Gabrovo EOOD,"Svoboda 8, Център, 5400 Севлиево, Bulgaria",5400,+359895076436,ChIJu7cbtvJrqUAR-FsEwyQg0p8,0,https://winpc.eu/
+Pleven,автоцентър Агрина,"Northern Industrial Zone, ул. „Българска Aвиация“ 35, 5800 Pleven, Bulgaria",5800,+35964681009,ChIJm1pSsUiLq0ARiomRcsU58P8,4.6,http://agrina.bg/
+Pleven,Technomarket,"bul. ""Europa"" 6 A, 5800 Pleven, Bulgaria",5800,+35964892360,ChIJDedzFqP0q0ARVzrBZ4B4Nzk,4.2,http://www.technomarket.bg/pleven/tehnomarket-pleven
+Pleven,Technomarket Lovech,"Lovech Center, ul. ""Targovska"" 45, 5500 Lovech, Bulgaria",5500,+35968689810,ChIJ67PHBuLdq0ARxln98N2RSsk,4.2,http://www.technomarket.bg/lovech/tehnomarket-lovech
+Pleven,Tehnomarket,"Severna Promishlena Zona, ul. ""Stefan Peshev"" 90А, 5400 Sevlievo, Bulgaria",5400,+35967585080,ChIJ3droHCtqqUARQIdr_NcEhHs,4.1,http://www.technomarket.bg/sevlievo/tehnomarket-sevlievo
+Pleven,Technopolis Pleven,"Pleven Center, ul. ""Georgi Kochev"" 4, Г, 5800 Pleven, Bulgaria",5800,+35964880550,ChIJ2Xr7B7r0q0ARhCMC2y_WLBE,4.4,http://www.technopolis.bg/
+Pleven,Mobilkomp,"Pleven Center, ul. ""Doyran"" 148, 5801 Pleven, Bulgaria",5801,+35964825000,ChIJmZvvm6v0q0AR6vy17OmSA_8,5,http://mobilcomp.eu/контакти/
+Pleven,ZORA - PLEVEN,"площад Иван Миндиликов 1, g.k. Voden, 5800 Pleven, Bulgaria",5800,+359879999074,ChIJD8jdXCFqqEARBZcv4uC2Gdc,4.3,https://zora.bg/
+Pleven,ЗОРА Севлиево,"ул. Софийско шосе 6, Severna Promishlena Zona, 5400 Sevlievo, Bulgaria",5400,+359879999034,ChIJE6rg5jJqqUARocziXEvquxQ,4,https://zora.bg/
+Pleven,Linson Moto - Moto Ekip,"ул. Васил Левски №3, 5923 Bulgarene, Bulgaria",5923,+359886053939,ChIJR-RzVk6Lq0ARl4TexQPI97E,4.3,https://linsonmoto.bg/
+Pleven,Автотехника ПМ І Официален представител и сервиз на Volkswagen І Оторизиран Audi сервиз І Плевен,"Northern Industrial Zone, Boulevard ""Storgozia"" 193, 5802 Pleven, Bulgaria",5802,+35964888788,ChIJbcgRrhSLq0ARmEVgf1vMzPw,4.3,https://www.vwpleven.com/
+Sliven,Computer DoctorS ltd,"Novo selo, бул. „Панайот Хитов“ 27, 8802 Sliven, Bulgaria",8802,+359988972626,ChIJZx04Rj0npkAReDkHhrJr4Ww,4,http://www.lpr.bg/
+Sliven,PNG Electronics Ltd.,"Novo selo, ul. ""Anton Ivanov"", 8804 Sliven, Bulgaria",8804,+35944667050,ChIJ1zJQ9isnpkAR7q8P2W0ODR4,4.7,Not available
+Sliven,Компютри и сервиз-ДИНКОМ,"g.k. General Vladimir Zaimov, ul. ""Angel Kanchev"" 10, 8600 Yambol, Bulgaria",8600,+359878404450,ChIJpeh8dNI1pkARE2bpFSdjqhQ,4.7,Not available
+Sliven,PREDATOR SERVICE Ltd.,"Sliven Center, ул. „Братя Миладинови“ 18, 4, 8800 Sliven, Bulgaria",8800,+359879366290,ChIJreGdXpcnpkARR2WduC6SSvk,4.8,http://www.predator-service.com/
+Sliven,Technomarket Yambol,"g.k. Vasil Levski, ul. ""Bitolya"" № 37, 8600 Yambol, Bulgaria",8600,+359896691516,ChIJZeba7zw0pkARBnpc_ZJfVu8,4.2,https://www.technomarket.bg/magazini/qmbol/tehnomarket-qmbol
+Sliven,"iComputers/компютърс - Компютри,лаптопи нови и втора употреба.","Sliven Center, ul. ""General Dragomirov"" 4, 8800 Sliven, Bulgaria",8800,+359878056076,ChIJDyeF90InpkARUdfQ5YEgkDs,4.7,http://www.icomputer.eu/
+Sliven,DESCOM-92 Ltd.,"g.k. General Vladimir Zaimov, ul. ""Alexander Stamboliyski"" 51, 8600 Yambol, Bulgaria",8600,+359897919335,ChIJ3UWMUzA0pkARpPOvPskoQ-g,3.7,http://www.descom.com/
+Sliven,Technopolis Yambol,"g.k. Diana, bul. ""Graf Ignatiev"", 8600 Yambol, Bulgaria",8600,+35946677000,ChIJE2C9S7o1pkARYmYH2yW3ZlE,4.3,http://www.technopolis.bg/
+Sliven,Technomarket Sliven,"Gradski, bul. ""Georgi Danchev"" 24, 8800 Sliven, Bulgaria",8800,+359896691347,ChIJac2PnGQnpkARWBNXRqh32ns,4,https://www.technomarket.bg/
+Sliven,DND Computers,"Sliven Center, bul. ""Hadzhi Dimitar"" 29, 8801 Sliven, Bulgaria",8801,+35944625828,ChIJRwAQjUEnpkARVSsId6sGJeI,5,Not available
+Sliven,ХелпИТ Компютърс ООД,"Sliven Center, bul. ""Tsar Osvoboditel"" 17, 8801 Sliven, Bulgaria",8801,+359897955325,ChIJ6To8OCUnpkARfxtZLM0Y75A,0,http://www.helpit.bg/
+Sliven,Technopolis,"Southern Industrial Zone, bul. ""Stefan Karadzha"" 6, 8800 Sliven, Bulgaria",8800,+35944612612,ChIJ0WHOrUInpkARWJOyJZDLv-s,4.4,http://www.technopolis.bg/
+Sliven,Unikom Kompyutarni Sistemi,"Yambol Center, bul. ""Dimitar Blagoev"" 17 В, 8600 Yambol, Bulgaria",8600,+35946667850,ChIJ46y8rMdvXEARSuveUbzTPSo,4.4,https://unicom.bg/
+Sliven,Shop eTsentar / eCenter,"Sliven Center, pl. ""Vasil Levski"" 14, 8801 Sliven, Bulgaria",8801,+35970013353,ChIJ1X2XnkYnpkARGvK2h_o44Ro,3.7,https://ecenter.bg/
+Sliven,Kopiset,"Sliven Center, ul. ""Slivnitsa"" 22, 8801 Sliven, Bulgaria",8801,+359882270075,ChIJRwp7C0EnpkARJfBtGU06vak,4.9,http://copyset-bg.net/
+Sliven,АВТО–МОТОТЕХНИКА,"Slanchev Bryag, ul. ""Arhitekt Yordan Yordanov"" 11, 8800 Sliven, Bulgaria",8800,+359889522733,ChIJdaN2aGInpkAR_OR9_HXU8Bw,4.6,https://www.facebook.com/automoto.sliven/?ref=page_internal
+Sliven,Акумулатори Сливен,"Southern Industrial Zone, bul. ""Stefan Karadzha"" 11, 8800 Sliven, Bulgaria",8800,Notavailable,ChIJMyFEIGgnpkAR0UH9g2bZjwg,4.8,http://akumulatori-sliven.com/
+Sliven,Balans - 37,"гр, g.k. General Vladimir Zaimov, ul. ""Stefan Karadzha"" 24, 8600 Yambol, Bulgaria",8600,+35946663150,ChIJc4EXLzo0pkARDVbpLM2xkIs,4.2,https://balans37.com/
+Pernik,"Магазин и Сервиз за Компютри, Телефони, GSM | Стоката Стоки ЕООД","Tsentar, ul. ""Targovska"" 61, 2500 Kyustendil, Bulgaria",2500,+359884717000,ChIJxR-9l5KdqhQRfVgkj0yiK0g,4.6,https://stokatastoki.bg/
+Pernik,"Subincho.com - Реновирани Компютри, Лаптопи, Монитори, Таблети","Geo Milev, ul. ""Hemus"" 10, 1111 Sofia, Bulgaria",1111,+359878428002,ChIJSxcIhpWFqkAR1tDB-Q23okQ,4.8,http://www.subincho.com/
+Pernik,Ardes.bg - София,"g.k. Darvenitsa, ul. ""Plovdivsko Pole"" 11А, 1756 Sofia, Bulgaria",1756,+35970015060,ChIJrdbQm5yFqkARXBzEnUywWwk,4.5,https://ardes.bg/
+Pernik,iCorner - Apple Store Sofia,"Manastirski Livadi, blvd. ""Bulgaria"" 69, 1303 Sofia, Bulgaria",1303,+359886877263,ChIJaYoXUkGFqkARSOGZNpHhGNo,3.9,https://icornerstore.bg/
+Pernik,Ask Net,"Младост 1 бл.25, Mladost 1Mladost, 1784 Sofia, Bulgaria",1784,+35929740375,ChIJc4B6fIeGqkARCaGDlOYI3kY,4.8,http://www.asknet-bg.com/
+Pernik,Ai Ti Shop,"g.k. Suhata reka, ul. ""Zlatostruy"" 18, 1000 Sofia, Bulgaria",1000,+35928164933,ChIJW3Eu2IuFqkAR0ZM4I_Rw-Og,4.6,http://www.itshop.bg/
+Pernik,Plasico IT Superstore - Младост,"ж.к. Младост 2Mladost, Младост 2 261Г, 1799 Sofia, Bulgaria",1799,+35924450808,ChIJp5ulxpCGqkAR6UnS4UpPYqA,4.1,https://plasico.bg/
+Pernik,ИТЕМА-ПГ,"7-Mi Kilometar, Boulevard ""Tsarigradsko shose"" 133, 1784 Sofia, Bulgaria",1784,+359886700129,ChIJAUs0OouGqkARe2PfUe-2APo,4.6,http://www.itema-pg.com/
+Pernik,Technomarket Dupnitsa,"Tsentar, ul. ”Ivan Vazov” 30, 2600 Dupnitsa, Bulgaria",2600,+35970155200,ChIJHXVIaXTpqhQRWvripjni39I,4,http://www.technomarket.bg/dupnica/tehnomarket-dupnica
+Pernik,Vali Computers,"g.k. Lozenets, ul. ""Doctor Marin Rusev"" 6a, 1164 Sofia, Bulgaria",1164,+35929628440,ChIJ7TDSD62FqkARuyLAoxgWy4k,4.3,https://www.vali.bg/
+Pernik,Sofia Computers,"Младост 2, РУМ ет.2 магазин №5, ж.к. Младост 2Mladost, 1000 Sofia, Bulgaria",1000,+359885117820,ChIJm8whTr2GqkARYlsQNRlKUow,4.1,http://sofiacomputers.net/
+Pernik,Digiteq Ltd.,"Mladost 1Mladost, ж.к. Младост 1 39, 1784 Sofia, Bulgaria",1784,+35929740900,ChIJ12lM8IWGqkAR8mStnpWUqEo,4.5,http://www.digiteq.com/
+Pernik,RV MOTORSPORT - REMAP & SOFTWARE AUTOCENTER,"ul. ""46-ta"" 11, 1540 Sofia, Bulgaria",1540,+359885506128,ChIJM0SkkVaRqkARDsO_CdyLYHA,4.9,https://www.facebook.com/groups/rvmotorsport
+Pernik,MobillIM,"Tsentar, 2200 Slivnitsa, Bulgaria",2200,+359898705730,ChIJNZ-qVAC5qkARBfvTkN7nvsA,0,http://mobillim.bg/
+Pernik,GT Computers,"Slavovtsi, ul. ""Iskarsko Defile"" 7, 1281 Sofia, Bulgaria",1281,+359878798080,ChIJmzrahSOSqkARaaek1ZP5fc0,4.6,http://gtcomputers.bg/
+Pernik,Пазаруване Онлайн,"Starite Zhilishta, ул. Максим Горки, 2603 Dupnitsa, Bulgaria",2603,+359890510040,ChIJPd-rLGrpqhQRAUG6UiatBX8,5,https://pazaruvane.online/
+Pernik,Technomarket Samokov,"ul. Sofiysko Shose 30А, 2000 Samokov, Bulgaria",2000,+35972260578,ChIJz6b9iUAlqxQRu6Gd1JiSadw,4,Not available
+Pernik,Technomarket,"Park Center, g.k. Lozenets, bul. ""Arsenalski"" 2, 1421 Sofia, Bulgaria",1421,+35929642490,ChIJbRVVxwaFqkARDl2ywruVKyY,3.8,http://www.technomarket.bg/
+Shumen,GALAXY GSM Сервиз Шумен,"Срещу Авто Мивка '' Крис 06 първи етаж, Southern Industrial Zone, ul. ""Stroitel"" 1, 9700 Shumen, Bulgaria",9700,+359899863845,ChIJgVQAWOOLpUARwlubr-0R4Og,4.6,Not available
+Shumen,Express PC Шумен | Сервиз за Лаптопи | Смартфони | Таблети | Ремонт на компютри | Инсталиране на софтуер | Почистване | Мрежи,"до офиса на Еконт, Shumen Center, ul. ""Tzar Osvoboditel"" 6, 9703 Shumen, Bulgaria",9703,+359898361114,ChIJx099BVyKpUARK_NxEcM9Rkw,4.8,Not available
+Shumen,OSI Computers,"7400, ул. Родопи 20, 7400 Isperih, Bulgaria",7400,+359895545959,ChIJN2RNMFejr0ARdUcphoQqn9M,5,Not available
+Shumen,Форте нет,"Varosha, ul. ""Sava Dobroplodni"" 6, 7700 Targovishte, Bulgaria",7700,+359893648888,ChIJzQUX_DpFr0ARgGLZ65zg7e8,5,Not available
+Shumen,АИС КОМ ЕООД,"Targovishte Center, ul. ""Damyan Gruev"" 14, 7700 Targovishte, Bulgaria",7700,+359894667737,ChIJKR4osH5Dr0ARfl67_o265PU,4.8,https://www.facebook.com/%D0%90%D0%98%D0%A1-%D0%9A%D0%9E%D0%9C-%D0%95%D0%9E%D0%9E%D0%94-180302251981445/
+Shumen,Практикер Шумен,"Southern Industrial Zone, bul. ""Simeon Veliki"" 37, 9700 Shumen, Bulgaria",9700,+35954912100,ChIJsYKAAFCKpUARWa3nRPSIb_M,4.3,http://www.praktiker.bg/
+Shumen,Technomarket Targovishte,"g.k. Zapad 1, бул. „Александър Стамболийски“ 42, 7700 Targovishte, Bulgaria",7700,+35960165554,ChIJnxQYLItDr0AR5ZCcBNANIik,4,http://www.technomarket.bg/tyrgovishte/tehnomarket-tyrgovishte
+Shumen,"ЕМ ДЖЕЙ БИ СЕРВИЗ, MJB Service","Shumen Center, pl. ""Vazrazhdane"" 4, 9700 Shumen, Bulgaria",9700,+359895476632,ChIJQ8yM3hiLpUARh9FEAUgkIZk,4,https://mjbservice.eu/
+Shumen,AVJ - ENGENEERING,"Shumen Center, ul. ""Vasil Aprilov"" 47, 9700 Shumen, Bulgaria",9700,+359878827230,ChIJvyYmI2SKpUARTRffuSbmVGY,5,Not available
+Shumen,КАЧО-78 ЕООД,"g.k. Trakia, ul. ""Lozengrad"" 4, 9704 Shumen, Bulgaria",9704,+359884147031,ChIJ8w2BLTqLpUARSHUHUz52cPs,5,Not available
+Shumen,TEHNOSYSTEM Bulgaria Ltd.,"Shumen Center, ul. ""Aleko Konstantinov"" 5, 9700 Shumen, Bulgaria",9700,+35954832648,ChIJIQbUv1uKpUARx_eXVf0eNm4,4,https://thx.bg/
+Shumen,Геймърски компютри и лаптопи,"Western Industrial Zone, ул. Галичица 1, 9700 Shumen, Bulgaria",9700,+359879836672,ChIJry5gAqmLpUARiIV3Nyf0MuI,0,https://gametimepc.com/
+Shumen,Stan-Com,"Varosha, ul. ""Spiridon Gramadov"" 31, 7700 Targovishte, Bulgaria",7700,+359899935746,ChIJs2Qe4ZtDr0ARJE2Fg43P9fg,4.6,http://www.stankom-bg.com/
+Shumen,Technopolis Shumen,"Northern Industrial Zone, bul. ""Simeon Veliki"", 9700 Shumen, Bulgaria",9700,+35954850185,ChIJF-TJtk6KpUARXzqzIv6WRjU,4.3,http://www.technopolis.bg/
+Shumen,Магазин PlayGame - ПИК - 2018 ООД,"g.k. Orel, ul. ""Yumrukchal"" 19, 7205 Razgrad, Bulgaria",7205,+359877628842,ChIJLejrCpUPr0ARcgKChK95ASM,4.8,http://playgame.bg/
+Shumen,Elenko Computers,"Shumen Center, bul. ""Pliska"" 28, 9703 Shumen, Bulgaria",9703,+35954831700,ChIJgZI0YlqKpUARsWcUAiRpxws,4.3,http://www.elenko.bg/
+Shumen,АКУМУЛАТОРИ ШУМЕН,"Shumen Center, ul. ""Vladaysko Vastanie"" 85, 9700 Shumen, Bulgaria",9700,+359878252622,ChIJtVs0tJGLpUARMZOGqB8wm7U,4.9,https://akumulatori-shumen.alle.bg/
+Shumen,ДИС ОЙЛ КОМЕРС ЕООД,"9965 Pristoe, Bulgaria",9965,+359899453131,ChIJH6GPUGGFr0ARFLLPnma9iPg,4.8,Not available
+Shumen,Techmart,"Център, bul. ""Simeon Veliki"" 38, 9703 Shumen, Bulgaria",9703,Notavailable,ChIJhZcXSIeLpUARro2arekcpYc,4.2,https://techmart.bg/
+Shumen,ЗОРА Шумен,"Northern Industrial Zone, ул. Преспа 6, 9700 Shumen, Bulgaria",9700,+359879999098,ChIJIfosfFuKpUARkY0XyyX1FMY,4.2,https://zora.bg/
+Shumen,Avtoserviz Evrovia,"ul. ""Arda"" 48 А, 7400 Isperih, Bulgaria",7400,+359882177338,ChIJ98KFjWCjr0AR1CW2kZ-BXn0,5,https://www.facebook.com/Euroviaisperih
+Shumen,Technomarket Shumen,"Biyalata prast, ул. КРАЛЕВИЧЕ 1, 9700 Shumen, Bulgaria",9700,+359882715523,ChIJe8l2FVuKpUARIzl_vX9z8lg,3.2,https://www.technomarket.bg/magazini/shumen/tehnomarket-shumen
+Shumen,Real estate agency K & K Invest,"Razgrad Center, ul. ""Nikola Y. Vaptsarov"" 17 - 2, 7200 Razgrad, Bulgaria",7200,+359888381018,ChIJJcZ7n4AOr0ARB5rFAaRyuuM,4.1,http://www.kkcomputers.net/
+Shumen,Techmart Търговище,"g.k. Zapad 1, ul. ""Suren Boulevard"" 1, 7700 Targovishte, Bulgaria",7700,Notavailable,ChIJ0czH8ytFr0AR8147Hz0KAsw,4,https://techmart.bg/
+Shumen,KEIT Bulgaria,"Razgrad Center, ul. ""Beli Lom"", 7200 Razgrad, Bulgaria",7200,Notavailable,ChIJ4c1VBeoPr0ARMR6Qo6jLwGo,0,http://www.keitbulgaria.com/
+Shumen,Уин Ауто-01,"Targovishte Center, ul. ""Nikifor Bogdanov"" 6, 7700 Targovishte, Bulgaria",7700,+359894668653,ChIJPyf7ORRDr0ARvQwPBGW7Jp4,5,http://winauto01.com/
+Shumen,Primex Ltd.,"Southern Industrial Zone, ul. ""Tsvetan Zangov"" 1, 9700 Shumen, Bulgaria",9700,+35928333333,ChIJBYl4OASLpUARHbexjWHAx8Y,4.3,https://primex-bg.com/
+Shumen,Алфакар | Магазин за авточасти Провадия,"Tsentar, ul. ""Georgi Dimitrov"" 40, 9200 Provadia, Bulgaria",9200,+359899845846,ChIJ1RysyOW7pUAR8CYjgOlPsbY,4.7,https://www.facebook.com/profile.php?id=100054635730812
+Shumen,Mireya,"Razgrad Center, ул. „Цар Иван Асен“ 10, офис 21, 7200 Razgrad, Bulgaria",7200,+359886550101,ChIJ9QkrIIcOr0ARL13wmHxcoMM,0,http://www.mireyabg.com/
+Haskovo,Магазин и сервиз за компютърна техника,"Tsentar, ul. ""Tsar Osvoboditel"" 20, 6450 Harmanli, Bulgaria",6450,+359882508069,ChIJ-VN3G6KzshQRlVFPsLlxQn0,5,Not available
+Haskovo,Electro Center,"Kardzhali Center, ul. ""Ekzarh Yosif"" 7, 6600 Kardzhali, Bulgaria",6600,+359883331641,ChIJDWjy2JJzrRQRc5KtGmvENQo,5,https://www.electrocenter.bg/
+Haskovo,"Technopolis Kardzhali, Technopolis Kyrdzhali","Eastern Industrial Zone, бул. „Беломорски“ 4, 6600 Kardzhali, Bulgaria",6600,+35936121100,ChIJz0z9EiByrRQRAnXx-XH9MGM,4.2,http://www.technopolis.bg/
+Haskovo,Allstore,"Ибър 13 ( Офис ALLSTORE, g.k. Ovcharski, 6300 Haskovo, Bulgaria",6300,+359876799388,ChIJ9aZYT7hXrRQRI_-tHaM4_uc,4.1,https://allstore.bg/
+Haskovo,bilcom,"ул. Маказа 22а, 6800 Momchilgrad, Bulgaria",6800,+359988881558,ChIJ60aJull2rRQR9YBdW1nGcSQ,0,Not available
+Haskovo,Technomarket,"Eastern Industrial Zone, bul. ""Saedinenie"" 77, 6300 Haskovo, Bulgaria",6300,+35938609000,ChIJV1VJOx9XrRQROh_tRyZDib0,4,http://www.technomarket.bg/haskovo/tehnomarket-haskovo
+Haskovo,Trace Route - Георги Гачев,"бул. България 47 Търговски комплекс Орфей, ет. 2, Kardzhali Center, офис 4, 6600 Kardzhali, Bulgaria",6600,+359888668084,ChIJ1xlODcdzrRQRPw_U64zH_mc,5,Not available
+Haskovo,Technopolis,"Eastern Industrial Zone, bul. ""Saedinenie"", 6300 Haskovo, Bulgaria",6300,+35938650150,ChIJ_eGjkwJXrRQRsPpNqZ0X7jU,4.3,http://www.technopolis.bg/
+Haskovo,ЗОРА Харманли,"Tsentar, ul. ""Janko Sakazov"" 2, 6450 Harmanli, Bulgaria",6450,+359879999037,ChIJ9Y6bf6yzshQRacVyeEUafuw,4.4,https://zora.bg/
+Haskovo,Technomarket Kardzhali,"Eastern Industrial Zone, bul. ""Belomorski"" 68 A, 6600 Kardzhali, Bulgaria",6600,+359896691426,ChIJl92DovVxrRQR2eLsdlW2mLI,3.7,http://www.technomarket.bg/kyrdzhali/tehnomarket-kyrdzhali
+Haskovo,ЗОРА Кърджали - Център,"Kardzhali Center, bul. ""Trakia"" № 14, 6600 Kardzhali, Bulgaria",6600,+359879999012,ChIJJTHrfwRyrRQRzbAG06h-4KU,4.3,https://zora.bg/
+Haskovo,Proex Group Ltd.,"ТК 21 ВЕК, Voevodski, pl. ""Gradska bolnitza"" 1, ет. 2, оф. 7, 6300 Haskovo, Bulgaria",6300,+359893539994,ChIJMelIhE1RrRQRiLzad0kAIVc,5,http://proexgroup.eu/
+Haskovo,"ЕТ ""Компас""","Kardzhali Center, ul. ""Despot Slav"" 1, 6600 Kardzhali, Bulgaria",6600,+359897843424,ChIJ1bpwxxpyrRQRvieTOfQR7LM,5,Not available
+Haskovo,ЗОРА Хасково,"Eastern Industrial Zone, bul. ""Saedinenie"" 106, 6300 Haskovo, Bulgaria",6300,+359879999086,ChIJoUSI1xxXrRQRpC4fJgaBpuw,4.4,https://zora.bg/
+Haskovo,GIS Konsult,"g.k. Druzhba I, bul. ""G.S.Rakovski"" 9, 6300 Haskovo, Bulgaria",6300,+35938662703,ChIJz5NqitpQrRQRA_Mi1vAS7TQ,5,http://www.gisconsult-bg.com/
+Haskovo,Rivov Electronics Ltd.,"Хасково, ул. Цар Калоян 12-18, вх. Б, Haskovo Center, 6304 Haskovo, Bulgaria",6304,+35938500100,ChIJgbZjhs5QrRQRBCuZ8z-ijZw,0,Not available
+Haskovo,Red Line Tuning,"Druzhba 1, ul. ""Knyaz Boris I"" 19, 6300 Haskovo, Bulgaria",6300,+359885765990,ChIJnwhGEtpQrRQR33gvAad3DpI,4.7,http://www.redline-tuning.com/
+Haskovo,IT Multimedia,"Kardzhali Center, ul. ""Bulair"" 2, 6600 Kardzhali, Bulgaria",6600,+359888292665,ChIJB81yPm1zrRQRai6nqXUDv3Q,4,http://www.itmultimedia.bg/
+Haskovo,Unimatix,"Baykal, бул. „Беломорски“ 49, 6600 Kardzhali, Bulgaria",6600,+35936165520,ChIJVXJPnhtyrRQRaJTa-GaxaVk,4.5,http://www.unimatixbg.com/
+Haskovo,Глобал Нет Консулт,"Kardzhali Center, ul. ""Bulair"" 27, 6600 Kardzhali, Bulgaria",6600,+359898819299,ChIJQShA0RtyrRQRGlXLDmDC7Mk,4.4,http://globalnet.bg/
+Yambol,Ginev Computers,"ul. “Targovska” 63, 8700 Elhovo, Bulgaria",8700,+359886901976,ChIJOSQ5S52jp0ARf60jWjMuAn4,4.4,http://www.facebook.com/IT.Ginev
+Yambol,ИНФОБОКС ООД / InfoBox Ltd.,"Sliven Center, pl. ""Vasil Levski"" 14, 8801 Sliven, Bulgaria",8801,+35944622712,ChIJPZD3TUInpkARpKDxqhIHjGU,4.4,https://www.infobox.bg/
+Yambol,Елит Кар,"Southern Industrial Zone, 8800 Sliven, Bulgaria",8800,+359896838006,ChIJa6_9NlEnpkARn2TstzvX-AE,5,https://store.elitcar.com/
+Pazardzhik,Appliance Store Technomarket,"ул. Цар Освободител 128, Tsentar, 2050 Ihtiman, Bulgaria",2050,+35972482228,ChIJ78uVBSJLqxQRBFRKoap7adM,4.3,http://www.technomarket.bg/ihtiman/tehnomarket-ihtiman
+Pazardzhik,KONSULTGRUP Ltd.,"кв. Васил Левски, ul. ""Vasil Levski"" 8, 4300 Karlovo, Bulgaria",4300,+35933595148,ChIJG41oV0uWqUARQIJfQ1FRsrc,4.7,https://www.facebook.com/cgroup.bg
+Pazardzhik,izberiti,"ул. „Велинград, кв. Каменица, bul. ""Saedinenie"" 272, 4600 Velingrad, Bulgaria",4600,+359876944667,ChIJqXHIzgNlqxQRzsvAdqH6M68,5,https://izberiti.com/
+Pazardzhik,Technomarket Karlovo,"местност „Кантона 219, 4302 Karlovo, Bulgaria",4302,+359896691362,ChIJHSAWzzCWqUARE66JgW7cGyM,3.9,http://www.technomarket.bg/karlovo/tehnomarket-karlovo
+Pazardzhik,ARSYST Computers,"Tsentar, ул. Търговска 4, 2030 gr. Kostenets, Bulgaria",2030,+35971424445,ChIJkXgIU7NIqxQRMU7tn4tNzEg,4.2,http://www.arsyst.com/
+Pazardzhik,CT COMPUTERS VELINGRAD,"Tsentar, ul. ""Sveti Sveti Kiril i Metodij"" 4, 4600 Velingrad, Bulgaria",4600,+359895746654,ChIJR8Qd1s5lqxQRwhLc2e82AEA,4.4,Not available
+Blagoevgrad,Gsm accessories and GoPro,"кв. Грамадето, ul. ""Nayden Gerov"" 12, 2770 Bansko, Bulgaria",2770,+359885003298,ChIJ16ewgp6uqxQRmlm35LDlY2o,4.7,Not available
+Blagoevgrad,PCFLIP,"кв. Новия град, ul. ""Edelvays"" 7, 2770 Bansko, Bulgaria",2770,+359892933423,ChIJv86gu6avqxQR8wQEPZok-xM,5,https://pcflip.bg/
+Blagoevgrad,Vanicom Computers,"ul. ""Georgi Dimitrov"" 62, 2730 Simitli, Bulgaria",2730,+359988881551,ChIJ_TclWP9bqhQRhvnJqCeogh4,5,Not available
+Blagoevgrad,JAR Computers,"Blagoevgrad Center, ul. ""James Baucher"" 10, 2700 Blagoevgrad, Bulgaria",2700,+359878369024,ChIJV_WA4f31qhQRjDyzsPETCiI,4.7,http://www.jarcomputers.com/
+Blagoevgrad,УЛТИМЕЙТ ТЕХНОЛЪДЖИС ЕООД,"Southern Industrial Zone, ul. ""14-ti Polk"" 2, А, 2700 Blagoevgrad, Bulgaria",2700,+359888538604,ChIJ1xko-QD2qhQRS8T8xHFwSo0,5,http://www.ultimate.bg/
+Blagoevgrad,Technomarket,"ul. ""Patriarh Evtimij"" 4, 2770 Bansko, Bulgaria",2770,+359896691263,ChIJO9brZq-uqxQRrwVa3mRK_wE,3.9,https://www.technomarket.bg/
+Blagoevgrad,Elkom Service Ltd.,"бл.109, Nikola Vazharov, ul. ""Hristo Botev"" 29, 2500 Kyustendil, Bulgaria",2500,+35978550600,ChIJ95F_02GcqhQR06St9Enpako,4.6,https://elcomis.com/
+Blagoevgrad,Technomarket Blagoevgrad,"Southern Industrial Zone, ul. ""Yane Sandanski"" 1А, 2703 Blagoevgrad, Bulgaria",2703,+35973829444,ChIJKZwge0lfqhQR_CYw5iOhue0,4.1,http://www.technomarket.bg/blagoevgrad/tehnomarket-blagoevgrad
+Blagoevgrad,Technopolis Blagoevgrad,"Southern Industrial Zone, bul. ""Sveti Dimitar Solunski"" 5, 2700 Blagoevgrad, Bulgaria",2700,+35973829111,ChIJk0AVGfj1qhQRSCyOIrgt6Zk,4.4,http://www.technopolis.bg/
+Blagoevgrad,Moderator,"улица Улевиница 1, 2770 Bansko, Bulgaria",2770,+359890104055,ChIJGW88R7muqxQRiVVM9tb9dHQ,4.5,https://moderator.bg/
+Blagoevgrad,Строителен център КОЛОР,"ul. ""Samoranska"" 16, 2602 Dupnitsa, Bulgaria",2602,+35970014024,ChIJgW_36K_pqhQRILR5qsBhbP8,4.3,http://kolor.bg/
+Blagoevgrad,"Компютърен магазин ""NetCom"" гр. Дупница","Tsentar, ul. ""Strahil Voivoda"" 16, 2600 Dupnitsa, Bulgaria",2600,+359888415163,ChIJY0Hq6HbpqhQRhhjYn5cPyQ4,3.7,http://netcom-dupnitsa.bg/
+Blagoevgrad,"Компютърен магазин ""NetCom"" гр. Благоевград","Blagoevgrad Center, bul. ""Sveti Sveti Kiril I Metodiy"" 35, 2700 Blagoevgrad, Bulgaria",2700,+359897968492,ChIJo3nGpjz1qhQRbNQ7D-SJjsQ,5,http://netcom-dupnitsa.bg/
+Blagoevgrad,Technopolis Kyustendil,"g.k. Rumyana voyvoda, ul. ""Guyeshevsko Shose"" 5, 2500 Kyustendil, Bulgaria",2500,+35978558300,ChIJE8GYHeKcqhQRbpF2rggr7iM,4.4,http://www.technopolis.bg/
+Veliko Tarnovo,Expert Bg,"g.k. Kartala, ul. ""Ivan Momchilov"" 6, 5000 Veliko Tarnovo, Bulgaria",5000,+359988797747,ChIJ6_Bcmu8mqUARiZRmIYtdyD4,4.9,https://ekspertbg.com/
+Veliko Tarnovo,Technomarket Veliko Tarnovo,"до Практикер, улица „Магистрална“ 17, zh.k. Zona B, 5002 Veliko Tarnovo, Bulgaria",5002,+35962614242,ChIJxaVjC3MmqUARGsClID3yLIk,4.2,http://www.technomarket.bg/veliko-tyrnovo/tehnomarket-veliko-tyrnovo
+Veliko Tarnovo,GardenMAX | Garden equipment service superstore,"Запад, Zapad, 5049 Veliko Tarnovo, Bulgaria",5049,+359885557355,ChIJy5nLWJUlqUARnz_cSLZf5DE,4.4,https://www.garden-max.eu/
+Veliko Tarnovo,Bytecom Ltd.,"g.k. Akatsia, ul. ""Tsanko Tserkovski"" 38 Г, 5000 Veliko Tarnovo, Bulgaria",5000,+359888709701,ChIJk0gYehomqUARZjvGL-7-AM0,5,http://www.bytecom.bg/
+Veliko Tarnovo,Вали Компютърс Valley Computers,"6, Veliko Tarnovo Center, ul. ""Tsar Samuil"" Str, 5000 Veliko Tarnovo, Bulgaria",5000,Notavailable,ChIJHQzAKNcnqUARlrCMlE694TA,4.7,http://vali.bg/
+Veliko Tarnovo,"Технополис Велико Търново, Technopolis Veliko Tarnovo","Industrial zone, ul. ""Magistralna"" 4, 5000 Veliko Tarnovo, Bulgaria",5000,+35962610016,ChIJ64GL4j4mqUAR3M179c3cWUo,4.3,http://www.technopolis.bg/
+Veliko Tarnovo,Диком Електроникс ООД,"g.k. Akatsia, ul. ""Peyo K. Yavorov"" 34, 5000 Veliko Tarnovo, Bulgaria",5000,+359887400881,ChIJSbbzbxwmqUAR_oKAzcvKAoc,4.5,http://www.dicombg.com/
+Veliko Tarnovo,Ardes.bg - Veliko Tarnovo,"Veliko Tarnovo Center, ul. ""Marmarliyska"" 35, 5000 Veliko Tarnovo, Bulgaria",5000,+359878671271,ChIJR7nkDhMmqUARISmmGHfxu6I,4.6,https://ardes.bg/magazini-i-servizi/veliko-tarnovo/laptopi-alfadidzhital
+Veliko Tarnovo,Praktiker Veliko Tarnovo,"zh.k. Zona B, ul. ""Magistralna"" 17, 5002 Veliko Tarnovo, Bulgaria",5002,+35962668100,ChIJ5UP0YG0mqUAR9-W5Y_3hAPk,4.3,http://www.praktiker.bg/
+Veliko Tarnovo,СОФТКОМ СИСТЕМС,"магазин 2, g.k. Buzludzha, ul. ""Ivan Hadzhidimitrov"" 6, 5008 Veliko Tarnovo, Bulgaria",5008,+359893348602,ChIJQ7p-q6knqUARiNa12H4-ieI,4.7,http://www.renpc.bg/
+Veliko Tarnovo,Technopolis Gabrovo,"Northern Industrial Zone, ul. ""Industrialna"" 10, 5300 Gabrovo, Bulgaria",5300,+35966899200,ChIJm0TBiH4aqUARnNI4eyw1Uws,4.3,http://www.technopolis.bg/
+Veliko Tarnovo,DIKOM Electronics Ltd.,"Tsentar, ул. Св. княз Борис I, 5100 Gorna Oryahovitsa, Bulgaria",5100,+35961821432,ChIJXZqmIhopqUARiRLf8NOHkeM,4.5,http://dicombg.com/
+Veliko Tarnovo,Techmart,"Veliko Tarnovo Center, ul. ""Tsanko Tserkovski"" 37, 5000 Veliko Tarnovo, Bulgaria",5000,+35962520535,ChIJxRwqHkonqUARRJ1pmfvHXes,4.5,http://www.techmart.bg/
+Veliko Tarnovo,Ivo-Computers,"bul. ""Bulgaria"" 52, 7800 Popovo, Bulgaria",7800,+359877897750,ChIJscHyzvojr0AR3g2-b1z6WHg,4.5,Not available
+Veliko Tarnovo,Zen,"Tsentar, ул. „Христо Смирненски“ 1, 5300 Gabrovo, Bulgaria",5300,+359889988072,ChIJTTI8LZoaqUARLr0e4TSStXM,4.9,http://www.liquiit.eu/
+Veliko Tarnovo,"shop ""Gorgon""","Veliko Tarnovo Center, ul. ""Zelenka"" 2, 5000 Veliko Tarnovo, Bulgaria",5000,+35962601400,ChIJqX1gNBsmqUARlfIRskqqoT8,4.6,http://www.eshop-gorgona.com/
+Veliko Tarnovo,Autocomplex DIDI,"Western Industrial Zone, ul. ""Magistralna"" 30, 5000 Veliko Tarnovo, Bulgaria",5000,+359888266966,ChIJ1TeXcN4lqUARNAHccL4g6B4,4.5,http://www.travel-agent-bg.com/
+Veliko Tarnovo,Тахо ВЕНЦИ,"ul. ""Dalga laka"" 18, 5000 Veliko Tarnovo, Bulgaria",5000,+359884902821,ChIJBd_TmnwmqUAR4XjwAIT_R_I,4.7,https://www.tacho.bg/
+Vratsa,Gaming Tech,"g.k. Mladost, bul. ""General Arnoldi"" 11, 3405 Montana, Bulgaria",3405,+359878425720,ChIJuauArbI0q0ARdLyZfr-fD1M,4.9,Not available
+Vratsa,Магазин smartMobile,"магазин smartMobile, Vratsa Center, ul. ""28-mi oktomvri"" №16, 3000 Vratsa, Bulgaria",3000,+359885543350,ChIJ42TjPCAZq0ARwZuppNxnkqA,4.3,http://www.smartmobile.bg/
+Vratsa,JAR Computers,"g.k. Reka Leva, ul. ""Oborishte"" 8, 3000 Vratsa, Bulgaria",3000,+359887899466,ChIJrZ8UTeYYq0AR7kuyFQKesFM,4.8,https://www.jar.bg/
+Vratsa,"Computers EOOD - ""Montiv“","Montana Center, ul. ""Graf Ignatiev"" 16, 3400 Montana, Bulgaria",3400,+359888943304,ChIJq2N3RVgzq0ARzFtVXpDYgkA,4.8,Not available
+Vratsa,"Ди Джи Технолоджи ЕООД - Касови апарати, компютри, везни и търговски софтуер в гр.Ботевград","Tsentar, ул. „Севаст Огнян“ 1Б, 2140 Botevgrad, Bulgaria",2140,+359878229992,ChIJA0_imP1ZqkAR-L2X9eLvjuM,4.7,https://dgtechbg.com/
+Vratsa,СКАНПРИНТ СЕРВИЗ ЕООД,"Montana Center, бул. „Александър Стамболийски“ 17, 3400 Montana, Bulgaria",3400,+359890908004,ChIJRSG6DEgzq0ARo8kufFWoDq8,1,Not available
+Vratsa,ЕТ ЕДРАНЕТ - ПЕТЪР ВЪЛКАЧОВСКИ,"Vratsa Center, bul. ""Hristo Botev"" 64, 3000 Vratsa, Bulgaria",3000,+35992625090,ChIJDZEweN4Yq0ARqajbiH9tzho,4.3,Not available
+Vratsa,Лидер Пи Си ООД,"Vratsa Center, ul. ""Kliment Ohridski"" 3, 3000 Vratsa, Bulgaria",3000,+35992661554,ChIJ6zina-EYq0ARuG9Q7oGUsus,4.2,http://www.leaderbg.net/
+Vratsa,Пе Системс ЕООД,"Vratsa Center, ul. ""General Leonov"" №75, 3000 Vratsa, Bulgaria",3000,+359876858582,ChIJ5xEn0SMZq0AR7rWwgHOtikM,4.3,Not available
+Vratsa,Топлина Дренов ЕООД - Своге,"Branchovitsa, Bulеvаrd Druzhba 12, 2260 Svoge, Bulgaria",2260,+359878253196,ChIJ87w1IBrpqkARDJFLR725tZM,4.5,http://toplinadrenov.com/
+Vratsa,Technopolis,"Eastern Industrial Zone, bul. ""2-ri yuni"" 152, 3000 Vratsa, Bulgaria",3000,+35992668766,ChIJCVGWyk8Zq0AREc9RX1rW9xI,4.4,http://www.technopolis.bg/
+Vratsa,Т Маг Бяла Слатина,"Tsentar, ул. Христо Ботев 3, 3200 Byala Slatina, Bulgaria",3200,Notavailable,ChIJKaR9GFtvq0ARpS6pL3zQip4,4.7,Not available
+Vratsa,Das Auto Service,"blvd. ""European Road"" 43, 2228 Sofia, Bulgaria",2228,+359892004447,ChIJP0F42w2QqkARMhHTkGL6tRE,4.2,https://dasautoservice.com/
+Vratsa,Technomarket Botevgrad,"Tsentar, бул. „Цар Освободител“ 24, 2140 Botevgrad, Bulgaria",2140,+35972369266,ChIJDVQH21ZXqkAR8Q3PG0sc_go,3.7,https://www.technomarket.bg/magazini/botevgrad/tehnomarket-botevgrad
+Vratsa,Computer365.bg,"Tsentar, ul. ""17-ti Noemvri"" 2А, 2140 Botevgrad, Bulgaria",2140,+359879300365,ChIJwRTk5L5ZqkARxHzKwU-QJIE,0,http://www.computer365.bg/
+Vratsa,Most Computers-Мирел-ЕООД,"Montana Center, ul. ""Knyaz Aleksander Batenberg"" 8, 3400 Montana, Bulgaria",3400,+359876366368,ChIJpxYePlw1q0ARz38xKni_Rhg,0,Not available
+Vratsa,Technopolis Montana,"Northern Industrial Zone, bul. ""3-ti Mart"" 216, 3400 Montana, Bulgaria",3400,+35996390666,ChIJS3zrbrQ0q0ARRzLrm0zyhWM,4.4,http://www.technopolis.bg/
+Gabrovo,SMD - SERVICE SMD - SERVICE Ltd.,"Tsentar, улица „Водопад“ 26, 4300 Karlovo, Bulgaria",4300,+359882266238,ChIJP0x0fbGXqUAR6kcxjJoq-wo,4.6,http://www.facebook.com/smdserviceltd
+Asenovgrad,Амником ЕООД,"Raykovo, Малчика 1, 4701 Smolyan, Bulgaria",4701,+359883318571,ChIJG5AbBf9RrBQRTfVJ6J73Tjg,5,Not available
+Asenovgrad,Technomarket Smolyan,"g.k. Nov tsentar, ul. ""Belia Kamak"" 24, 4700 Smolyan, Bulgaria",4700,+35930181337,ChIJ4cgFRrZQrBQRfFYS2wz33zs,4.4,https://www.technomarket.bg/magazini/smolqn/tehnomarket-smolqn
+Asenovgrad,Benny Computers,"g.k. Nov tsentar, ul. ""Han Asparuh"" 5, 4700 Smolyan, Bulgaria",4700,+35930164488,ChIJafD3zwBarBQRSIfRu7ygouU,4.6,http://www.beni.bg/
+Asenovgrad,Start Trading,"Raykovo, ул. „Родопи“ 102, 4701 Smolyan, Bulgaria",4701,+359878511919,ChIJN_ye3SlRrBQRXQpXEh_AO7A,0,Not available
+Vidin,Flanco Smart Discounter Calafat,"Bulevardul Tudor Vladimirescu 21, Calafat 205200, Romania",Not available,+40251232191,ChIJPSHjzHJ6U0cRjhdKXp2eYO4,4.3,https://www.flanco.ro/
+Vidin,ITFIXPRO,"g.k. Vasil Levski, ul. ""Shiroka"" 39, 3700 Vidin, Bulgaria",3700,+359896708411,ChIJY_1uQb55U0cR2-cuXYSAlWY,0,Not available
+Vidin,Take.bg,"g.k. Baba Tonka, ul. ""Tsar Ivan Asen II"" 7, 3702 Vidin, Bulgaria",3702,+359892234801,ChIJORKL_5h5U0cRZTGob21cop8,3.5,Not available
+Vidin,Technopolis Vidin,"бул. „Панония“, (на изхода на моста), 3700 Vidin, Bulgaria",3700,+35994602929,ChIJZYpvFN15U0cRhcaDx4arwPY,4.3,http://www.technopolis.bg/
+Vidin,Jar Computers - Vidin,"Vidin Center, ul. ""Tsar Alexander II"" 3, ет.1, офис 9, 3700 Vidin, Bulgaria",3700,+359879432421,ChIJHXqx0sJ5U0cRMIPB2ZR_Zeg,5,https://www.jarcomputers.com/
+Vidin,Часовникът,"Мол, Vidin Center, ul. ""Tsar Simeon Veliki"" 20, ет. 2, 3700 Vidin, Bulgaria",3700,+359888235259,ChIJXc7ERth5U0cRf8pzBY-6GlY,5,https://www.hronosbg.com/
+Vidin,Profi Media,"Knez Mihajlova 50, Negotin 19300, Serbia",19300,+381638118580,ChIJI0iPV0aVU0cReePbYRyjkKc,4.4,https://www.facebook.com/profimedia
+Vidin,Technomarket Vidin,"ж.к. Вида, bul. ""Panonia"" 43, 3705 Vidin, Bulgaria",3705,+35994691410,ChIJvWqG2MB5U0cRshT9Fmx_uW0,4.1,https://www.technomarket.bg/magazini/vidin/tehnomarket-vidin
+Vidin,Flanco Smart Discounter Bailesti,"Strada Victoriei nr 113 A, Băilești 205100, Romania",Not available,+40251708454,ChIJ69VuqzRBU0cR8PEySTIpOBY,3.8,http://www.flanco.ro/
+Vidin,ЗОРА Видин,"бул, Vidin Center, ul. ""Tsar Simeon Veliki"" 20А, 3700 Vidin, Bulgaria",3700,+359879999018,ChIJdXJ3E5p5U0cRx_Wbp2idYv8,4.2,https://zora.bg/
+Vidin,Kompas-Sever,"Western Industrial Zone, ul. ""Shiroka"" 101, 3702 Vidin, Bulgaria",3702,+35994601665,ChIJ8ZkcQaV5U0cRcIbKOfzJO_U,4.5,https://kompas-sever.bg/
+Vidin,Centro Promet,"Hajduk Veljkova 15, Zaječar 19000, Serbia",19000,+38119429331,ChIJx-N44WZzVEcRrV1zsUvEzbU,4.6,Not available
+Kyustendil,A1 Handy,"Marshal Tito 163 Kriva Palanka MK, Kriva Pallanka 1330, North Macedonia",1330,+38978331119,ChIJzWeWQX92VRMRcCEporKJi_A,3.6,https://www.handy.mk/
+Kardzhali,ALEX TMM Ltd.,"ул.""Александър Стамболийски"" 72, 4990 Nedelino, Bulgaria",4990,+359879999796,ChIJE7PopZ2vrRQRBlU6J3YKVSk,4.7,Not available
+Montana,Старт Трейдинг ЕООД,"2, ул. Освободител 7, 3320 Kozloduy, Bulgaria",3320,+359897402462,ChIJ34fwQNqvrEAROVZInHAnQsU,5,Not available
+Montana,Megasoft Ltd. - Service for PCs and laptops,"Vratsa Center, ul. ""Ivanka Boteva"" 16, 3000 Vratsa, Bulgaria",3000,+35992660041,ChIJA4ROvuAYq0AREFUcf50gaTA,4.5,http://www.megasoft.bg/
+Montana,Dicho,"Montana Center, ul. ""Yulius Irasek"" 18, 3400 Montana, Bulgaria",3400,+359887303606,ChIJO-WOGqk0q0AROn9_STa6aSw,5,Not available
+Montana,Грация Авто ООД,"Tsentar, улица Дондуков 1, 3320 Kozloduy, Bulgaria",3320,+359886069730,ChIJV7H7mIB5U0cRSioBUoJ_PwY,5,Not available
+Montana,Technomarket Montana,"Местност ""Лъката, Northern Industrial Zone, 3400 Montana, Bulgaria",3400,+35996390510,ChIJ_SRj0J80q0ARICLptryBjnk,3.9,http://www.technomarket.bg/montana/tehnomarket-montana
+Montana,SATELLITE Ltd.,"Vratsa Center, ul. ""Trayko Kitanchev"" 10, 3000 Vratsa, Bulgaria",3000,+35992687111,ChIJ8WcH1OYYq0AR4UtBXlNgqCY,4.5,https://satelitbg.com/
+Montana,Sigmaterm Injenering,"Индустриална зона Орловец, бул. Никола Вапцаров, 3000 Vratsa, Bulgaria",3000,+35992660593,ChIJuxCfjNgYq0AR8tPYQXT888Q,4.5,http://www.domestico.bg/
+Montana,Alpia,"Montana Center, ul. ""Graf Ignatiev"" 4, 3400 Montana, Bulgaria",3400,+35996301125,ChIJ19W5PFgzq0ARw_9MFz35NzI,0,Not available
+Montana,Videonablyudenie,"срещу механа Българе, бл.135, g.k. Dabnika, 3005 Vratsa, Bulgaria",3005,+359879953656,ChIJ4dsVCkcZq0AR808AGXbzSZ8,0,Not available
+Montana,Shop Hit Electronics,"Montana Center, ul. ""Panayot Hitov"" 46, 3400 Montana, Bulgaria",3400,+359876304314,ChIJR8jJh6s0q0ARZCaId25moPc,4,http://www.hit-electronics.com/
+Montana,ЗОРА Монтана,"Northern Industrial Zone, bul. ""Hristo Botev"" 68, 3400 Montana, Bulgaria",3400,+359879999094,ChIJ70h9sgQ1q0ARkr6Hh0K89o4,4.2,https://zora.bg/
+Montana,Коди-Д ООД (Kodi-D LTD),"ул. Александър Стамболийски 104, 2240 Godech, Bulgaria",2240,+359885603543,ChIJ933THQHPqkARvHkDagm4otU,4.4,http://kodi-d.com/
+Montana,Elenagaz,"Vratsa Center, ul. ""Georgi S. Rakovski"" 33, 3000 Vratsa, Bulgaria",3000,+35992665302,ChIJbVO63uAYq0ARo7jWcQp9WNY,4,https://www.elenagas.com/
+Montana,АУТО ПЛЮС БЪЛГАРИЯ,"Zona Na Hranitelno-Vkusovata Promishlenost, ul. ""Ilinden"" 6, 3000 Vratsa, Bulgaria",3000,+359886303434,ChIJ13thfO4Yq0ARih0hViAGahk,4.5,http://autoplus.bg/
+Dimitrovgrad,Technomarket Svilengrad,"Търговски парк Сити, Tsentar, ul. ""Geo Milev"" 2, 6500 Svilengrad, Bulgaria",6500,+35937963444,ChIJQQSKi73PshQRTvhG2fpqyrw,4,http://www.technomarket.bg/svilengrad/tehnomarket-svilengrad
+Dimitrovgrad,Tehnoluks,"Kardzhali Center, ul. ""Bulair"" 27, 6600 Kardzhali, Bulgaria",6600,+35936161618,ChIJV49vph5yrRQRZUW8EcHYrPQ,4.2,http://techno-lux.eu/
+Dimitrovgrad,Копи Груп,"Haskovo Center, ul. ""Anton"", 6304 Haskovo, Bulgaria",6304,+359896696462,ChIJ59jQrM9QrRQRDlvYU3mxGz0,0,Not available
+Dimitrovgrad,Ofislend Ltd.,"Stara Zagora Centre, ul. ""Georgi Kyumyurev"" 8, 6000 Stara Zagora, Bulgaria",6000,+35942692281,ChIJVTPh93VpqEARYFvwn_V53Qw,4.7,http://www.officeland.bg/
+Dimitrovgrad,Хеди Компютърс,"Haskovo Center, bul. ""Saedinenie"" 14, 6304 Haskovo, Bulgaria",6304,+359888560007,ChIJSVvL0EdRrRQRJS35IuaVJR0,1.3,Not available
+Dimitrovgrad,AutoKazakov,"Tsentar, 6450 Harmanli, Bulgaria",6450,+359894042727,ChIJ-1D6Gq2zshQRsI-8aGMgKmc,4.7,http://autokazakov.bg/
+Dimitrovgrad,TIRES FOR TRACTORS,"Kolyo Ganchev, bul. ""Sveti Patriarh Evtimiy"" 26, 6006 Stara Zagora, Bulgaria",6006,+359888213650,ChIJ-cYjHOdrqEAR4HmHGuE2F_c,4.6,https://www.selskostopanskigumi.com/
+Dimitrovgrad,Fulda Bulgaria OOD - Haskovo Motoexpert,"Адрес: бул. “Освобождение” 112 (Кърджалийско шосе – до Shell), Southern Industrial Zone, 6300 Haskovo, Bulgaria",6300,+359889815009,ChIJ8cB2jrFQrRQRp3hmQIvy5o8,4.4,https://motoexpert.bg/bg/services/view/idtown/26
+Dimitrovgrad,Diana,"Promishlena Zona Zapad, ul. ""Vojvoda Stojcho Chernogorski"" 5, 6003 Stara Zagora, Bulgaria",6003,+359885200213,ChIJG2dBDwVpqEAReY-TzS-j2kc,4.2,https://diana-ltd.com/
+Dimitrovgrad,Giga Design,"Zheleznik, ul. ""Starozagorsko Vastanie"", 6014 Stara Zagora, Bulgaria",6014,+359897966717,ChIJ3959eRdqqEARPxRCB22zj5A,0,https://gigadesign.bg/contacts/
+Lovech,Техномаркет Троян,"Angel Balevski str 1, 5600 Троян, Bulgaria",5600,+359882589975,ChIJ2_J4BJ5_qUARnRZ9l2Ew9QU,4.2,https://www.technomarket.bg/
+Lovech,Алфанет Системс ЕООД,"До бюрото по труда, Tsentar, ул. Добруджа 7, 5600 Troyan, Bulgaria",5600,+359878545833,ChIJeTWfzw9_qUARddQPQr9JW8Y,0,https://www.alphanet-systems.com/
+Lovech,Троян Компютърс,"Chernogor, ул. Осъм 2, 5600 Troyan, Bulgaria",5600,Notavailable,ChIJuygecgB_qUARBDdF54-4Qag,0,Not available
+Lovech,ENTER - EasyPay Pirdop,"Tsentar, ул. „Тодор Влайков 2, 2070 Pirdop, Bulgaria",2070,+35970018807,ChIJN9zmOCw9qkAReXz0-xTtI3g,4,https://enter-pc.com/
+Lovech,Техномаркет Пирдоп,"Подбалкански път, 2070 Pirdop, Bulgaria",2070,+359884858445,ChIJpZfKOEg9qkARfivRnw3dea0,3.4,https://www.technomarket.bg/
+Silistra,ZET CENTRE Slobozia,"Bloc L1, Bulevardul Matei Basarab 51, Slobozia 920075, Romania",Not available,+40721919311,ChIJL1y4CBdRsEARk0IFTW8sBPo,5,Not available
+Silistra,Flanco Smart Discounter Calarasi Kaufland,"Str Eroilor Revolutiei 22 Dec 1989, nr 49, Călărași 917046, Romania",1989,+40242709033,ChIJ_0xDICcjsEARX1UDXCmKtA0,4,http://www.flanco.ro/
+Silistra,EComputers,"ул. Йордан Йовков 14, 7650 Dulovo, Bulgaria",7650,Notavailable,ChIJ6VaYPADtr0ARtFiQvtcmLdo,0,Not available
+Silistra,Altex Slobozia Value Centre,"Șoseaua București-Constanța 14, Slobozia 920002, Romania",Not available,+40343401146,ChIJzUKhrMlRsEARf_HmxsJJ7xc,4,https://altex.ro/
+Silistra,ERGO Electronics,"ул. Шуменско шосе 17, 7650 Dulovo, Bulgaria",7650,+359895252106,ChIJx28xfvzsr0ARQ1TQ4hNT0oU,4.4,http://ergoshop.bg/
+Silistra,АРТКОМ ХАУС ЕООД,"Silistra Center, ul. ""Dobrudzha"" 29a, 7500 Silistra, Bulgaria",7500,+35986588922,ChIJlctNlIEfsEARp0r4FzzIfDk,5,Not available
+Silistra,Flanco Smart Discounter Calarasi,"Bl. C31, Parter, Bulevardul Nicolae Titulescu Nr.2, Călărași 910087, Romania",Not available,+40242331350,ChIJX76rRpQisEARRpxAUBZ4KAI,3.9,https://www.flanco.ro/
+Silistra,Flanco Smart Discounter Oltenita,"Strada Argeșului 77-79, Oltenița 915400, Romania",Not available,+40757056779,ChIJFSfsFIwtrkARCuQcyzBDav8,4.2,https://www.flanco.ro/
+Silistra,IT Center EBIRO,"Bl. Z2, Parter, Bulevardul Mărășești 11, Oltenița 915400, Romania",Not available,+40774661177,ChIJ-5szOpItrkARFIe-E_2VoYw,4.5,http://www.ebiro.ro/
+Silistra,ДЕНИРО ЕООД,"Silistra Center, bul. ""Makedonia"" 148, 7500 Silistra, Bulgaria",7500,+35986837810,ChIJX5dOQaUfsEARpRWpAw-Pheo,5,Not available
+Silistra,"Технополис Силистра, Technopolis Silistra","Silistra Center, ul. ""7-mi septemvri"" 23, 7500 Silistra, Bulgaria",7500,+35986878878,ChIJ4QciQZ0fsEARls3mYGWFEEc,4.2,http://www.technopolis.bg/
+Silistra,Altex Calarasi,"Strada Eroilor Revolutiei din 22 decembrie 1989, nr 49, Călărași 910071, Romania",1989,+40342401178,ChIJt0uUD5UisEARnKdCPxli8y8,4.2,https://altex.ro/
+Silistra,GEOFEL AUTO SRL,"Strada Dorobanți 6, Călărași 910078, Romania",Not available,+40726518762,ChIJqWOVqkIjsEARYvEqO0EZZoA,5,Not available
+Silistra,epiesa.ro,"Bloc F1, Bulevardul Matei Basarab 58, Slobozia 920092, Romania",Not available,+40311302815,ChIJ1Y8RssFRsEARtkXx7dORr38,4.7,https://www.epiesa.ro/
+Svishtov,And Computer S.R.L.,"Str. Libertatii, 211, Teleorman, 140017, Alexandria, Romania",Not available,+40247317601,ChIJGUBPMAjNrUAR5lcAfK1NEkQ,4,Not available
+Svishtov,Flanco Smart Discounter Alexandria,"Strada Libertății 200B, Alexandria 140110, Romania",Not available,+40247421110,ChIJiW_vO1HMrUARXbxF9N4IP-M,3.8,https://www.flanco.ro/
+Svishtov,Technopolis Ruse,"g.k. Druzhba 1, бул. „Христо Ботев“ 38, 7000 Ruse, Bulgaria",7000,+35970012340,ChIJ04Zou55grkARPJXqSXzoso4,4.4,http://www.technopolis.bg/
+Svishtov,Alfateh,"Здравна каса - вътрешен двор, Ruse Center, ul. ""Rayko Daskalov"" 16, 7000 Ruse, Bulgaria",7000,+35982822888,ChIJC4TtD89grkAR78Eg5zN8hW0,5,Not available
+Svishtov,CRISTI TRANS S.R.L.,"Sosea Deal, Peretu 147240, Romania",Not available,+40766585104,ChIJ5wPgW9S1rUARpqlvwduQofA,4.6,Not available
+Smolyan,Mavromatis Nikolaos,"Eiphnhε 2, Drama 661 00, Greece",Not available,+302521023240,ChIJ_VIKcc2qrhQRFPL6M91PnOM,4.7,https://www.facebook.com/p/%CE%9D%CE%AF%CE%BA%CE%BF%CF%82-%CE%9C%CE%B1%CF%85%CF%81%CE%BF%CE%BC%CE%AC%CF%84%CE%B7%CF%82-100063092235666
+Smolyan,ServiceIT.gr,"Tsimiski 22, Xanthi 671 00, Greece",Not available,+302541104777,ChIJIR_dJlItrBQRadbKw-kYjqs,5,http://www.serviceit.gr/
+Smolyan,MyTech...,"28is Oktovriou 321, Xanthi 671 00, Greece",Not available,+302541065651,ChIJx4XSIyEtrBQR35e-aM47W-k,4.9,http://www.mytech-xanthi.gr/
+Smolyan,Wisdom Technologies - You Shop Ξάνθης,"Ηφαίστου 5, Xanthi 671 33, Greece",Not available,+302541020740,ChIJrYqg9zotrBQR0HQbslyJ5SY,4.6,https://www.you.gr/
+Smolyan,COMPUTER CENTER ΛΑΓΑΚΗΣ,"Kon/nou Paleologou 21, Drama 661 00, Greece",Not available,+302521022225,ChIJ68qutc2qrhQRWQDwanVw5Hc,4.6,http://www.lagakis.gr/
+Smolyan,Public Ξάνθης,"Δαγκλή & Ελπίδος, Cosmos Center, Xanthi 671 00, Greece",Not available,+302108181333,ChIJiZucxjstrBQRboL1sABLMto,4.3,https://www.public.gr/?utm_source=GMBlisting&utm_medium=organic&utm_campaign=website_button&utm_content=pbl_xanthi
+Smolyan,Public Δράμας,"Eth. Aminis 13, Drama 661 00, Greece",Not available,+302108181333,ChIJR081qtOqrhQRiCKn0qZg0ds,4.1,https://www.public.gr/?utm_source=GMBlisting&utm_medium=organic&utm_campaign=website_button&utm_content=pbl_drama
+Smolyan,Κωτσόβολος - Ξάνθης,"Michail Karaoli 79-81, Xanthi 671 00, Greece",Not available,+302102899999,ChIJtxJ5XdktrBQRptmvCH5b08U,3.9,https://www.kotsovolos.gr/?utm_source=gbp&utm_medium=organic&utm_term=xanthi
+Smolyan,euronics AZIZOGLOU,"Δημοκρίτου, Xanthi 671 31, Greece",Not available,+306938895915,ChIJY-__C0AtrBQRxFSTorcDKH8,4.4,Not available
+Smolyan,Kotsovolos,"Γεωργίου Παπανδρέου 35 &, Perikleous, Drama 661 00, Greece",Not available,+302102899999,ChIJ-_igZM6qrhQRbCuR4iUfU9I,3.7,https://www.kotsovolos.gr/?utm_source=gbp&utm_medium=organic&utm_term=drama
+Smolyan,"Mavridis Sotirios ""MS Computers""","Ptolemeon 15, Drama 661 32, Greece",Not available,+302521023307,ChIJC_H2o82qrhQRLLPODmyN790,4.6,http://analisi.gr/
+Smolyan,battery store - Μπαταρίες Ξάνθη,"Δημοκρίτου 8, Xanthi 671 00, Greece",Not available,+302541400073,ChIJkfKC5Z8trBQReftIZ4jIL80,5,https://battery-store.gr/
+Smolyan,GERMANOS,"Vasileos Konstantinou 2, Xanthi 671 00, Greece",Not available,+302541065277,ChIJk8wS6mYtrBQRnlTxa3Pp0B4,4.2,https://www.germanos.gr/?utm_source=google.my.business&utm_medium=referral&utm_campaign=gmb_link_2_website
+Smolyan,ΓΕΡΜΑΝΟΣ,"Λ.ΛΑΜΠΡΙΑΝΙΔΟΥ 30 &, Erithroy Stairoy, Drama 661 00, Greece",Not available,+302521055300,ChIJn-UKp82qrhQRyMakj7DYCGk,4.2,https://www.germanos.gr/?utm_source=google.my.business&utm_medium=referral&utm_campaign=gmb_link_2_website
+Smolyan,Expert Ksanthis - Tsilliggiris,"Michail Karaoli 52, Xanthi 671 00, Greece",Not available,+302541024049,ChIJobbhTzotrBQREwl-ytsRf7c,4.6,http://www.tsiligiris-electric.gr/
+Smolyan,Zora,"g.k. Nov tsentar, бул. „България“ 4, 4700 Smolyan, Bulgaria",4700,+359879996082,ChIJz8dkhRtarBQRH2R4lWDJCF8,4.3,https://zora.bg/
+Smolyan,AUTO RADIO ΦIΛΟΠΕΛΟΥ ΓΕΩΡΓΙΟΣ,"Verginas 173, Drama 661 00, Greece",Not available,+302521034470,ChIJc-T2ftGqrhQRPiv6p2zxRfw,4.9,Not available
+Smolyan,Σαρίδης Ηρακλής,"Patriarhou Mitropolitou Dionisiou 29, Drama 661 00, Greece",Not available,+302521106958,ChIJ4yqSGcRVqRQRaXNmFwc0Hc8,5,http://www.saridis-shop.gr/
+Smolyan,Доспатлес 2000 АД,"197, 4831 Dospat, Bulgaria",4831,+359893014567,ChIJIf8-D3l5rBQR9HdTcA7ODXo,4.5,Not available
+Smolyan,Καραγιάννης Γεώργιος,"Anastasiou Makri 2α, Drama 661 00, Greece",Not available,+302521032331,ChIJj1qze9OqrhQRsW2JBdruEBo,4.8,Not available
+Smolyan,ИТВ ООД,"улица „Перелик“ 5-11, офис 7, 4850 Chepelare, Bulgaria",4850,Notavailable,ChIJe9WeSwD3rBQR6VRCByqDvBc,0,Not available
+Smolyan,Kyrou Georgios and Co,"Δράμας 2ο χλμ, Καλλίφυτος 661 00, Greece",Not available,+302521030094,ChIJZRrslO-qrhQROXmaQbY_sCs,4.6,http://www.kyrou.gr/
+Smolyan,Autofit Νικολαίδης,"Βασιλίσσης Όλγας 3, Νέα Αμισός 661 00, Greece",Not available,+302521034233,ChIJCzp8eKxVqRQR1xq5wF__qIM,4.9,http://www.servicenikolaidis.gr/
+Petrich,FIXnGO,"Emmanouil Andronikou 42, Serres 621 23, Greece",Not available,+302321210330,ChIJf1RlONFxqRQRxX_Ca9NrcVI,5,https://fixngo.gr/
+Petrich,Mobile phones,"ΠΛΑΤΕΙΑ ΕΜΠΟΡΙΟΥ 11, Σέρρες 621 00, Greece",Not available,+302321062262,ChIJsfwqie1xqRQRRw8MsdmGcQA,4.6,http://www.mobile-phones.gr/
+Petrich,"Xcomputers - Сервиз - GSM, PC, Laptop, TV and etc.","Tsentar, ul. ""Bjalo More"" 14, 2900 Gotse Delchev, Bulgaria",2900,+359988393363,ChIJVb6qUnbAqxQRWxBF2gn-PU8,4.8,http://www.xcomputersbg.com/
+Petrich,Topal - GSM Сервиз,"Tsentar, ul. ""Lazar Madzharov"" 10, 2850 Petrich, Bulgaria",2850,+359886979798,ChIJy96_oBooqhQR0t7rszhg2iU,4.7,https://www.facebook.com/irepair4u.ltd/
+Petrich,ΑΧΤΣΗΣ ΔΗΜΗΤΡΙΟΣ,"Kon/nou Karamanli 42, Serres 621 25, Greece",Not available,+302321024024,ChIJIW-KgoxxqRQRyrYnzMpCN_w,4.4,https://www.xo.gr/profile/profile-905715206/el/
+Petrich,PC CENTER,"Rodopoli 620 53, Greece",Not available,+302327022484,ChIJw9eewqCTqRQR7h77UTLIZhE,5,Not available
+Petrich,AMDETECH,"ул. „Места“ 18, 2850 Petrich, Bulgaria",2850,+359879483555,ChIJsZL8jSipK0AR1YcBVFdcyao,5,https://www.amdetech.com/
+Petrich,"Компютърен Магазин ""Galaxy""","Tsentar, ул. Паул Ленц 6, 2900 Gotse Delchev, Bulgaria",2900,+359889711669,ChIJfwgNSDfBqxQRFfKob2god0Q,5,http://www.goceinfo.com/
+Petrich,ЖАР САНДАНСКИ,"Tsentar, ul. ""Svoboda"" 5, 2800 Sandanski, Bulgaria",2800,+359889099796,ChIJhXMvMHgxqhQROKHW1kExRKo,4.5,Not available
+Petrich,ΓΕΡΜΑΝΟΣ,"Politechniou 69, Iraklia 624 00, Greece",Not available,+302325028500,ChIJ3cl_x-WbqRQRUo2RJ5tgJYo,4.5,https://www.germanos.gr/?utm_source=google.my.business&utm_medium=referral&utm_campaign=gmb_link_2_website
+Petrich,COMPUTER.gr - Τα πάντα για την τεχνολογία,"21is Iouniou 163, Kilkis 611 00, Greece",Not available,+302341026091,ChIJeTP-EYrFqRQRPWHU4ys-buA,4.6,http://www.computer.gr/
+Petrich,ATC COMPUTERS,"Ioustinianou 4, Serres 621 23, Greece",Not available,+302321054430,ChIJU04gLPNxqRQRCo7NSSsYTT8,4.8,Not available
+Petrich,"""ДМД Компютърс"" ЕООД","Tsentar, ul. ""Belasitsa"" 4, 2800 Sandanski, Bulgaria",2800,+359888312627,ChIJ_7KpuZ0xqhQRtxIpuPPXuxU,5,Not available
+Petrich,POWERPC by Gkeivanidis Savvas,"21is Iouniou 63, Kilkis 611 00, Greece",Not available,+302341102529,ChIJGVlFaWPPqRQRB-dMhxSourc,4.6,http://www.powerpc.gr/
+Petrich,COMPUTER EXPERTS,"Ελευθερίου Βενιζέλου 32, Σέρρες 621 21, Greece",Not available,+302321301848,ChIJ69HPI4xxqRQRqXQ8Sc_aW8I,4.9,http://www.cexperts.gr/
+Petrich,Technomarket Sandanski,"улица Тодор Каблешков 7, 2800 Sandanski, Bulgaria",2800,+35974634600,ChIJd6mcJg4uqhQR12Uwc3B5otw,4.2,http://www.technomarket.bg/sandanski/tehnomarket-sandanski
+Petrich,ΓΕΡΜΑΝΟΣ,"1, Dionisiou Solomou 12, Serres 621 23, Greece",Not available,+302321062498,ChIJBa2ILI1xqRQR_rhVTQKksmQ,3.9,https://www.germanos.gr/?utm_source=google.my.business&utm_medium=referral&utm_campaign=gmb_link_2_website
+Petrich,multishop,"21is Iouniou 115-117, Kilkis 611 00, Greece",Not available,+302341027000,ChIJQ7-yBO7PqRQRsg191cAjpBM,4.8,https://multishop.gr/
+Petrich,Техномаркет Петрич,"ул. „Места“ 3, 2850 Petrich, Bulgaria",2850,+359896691279,ChIJyfqyrE4pqhQR6n5EH0Oah5A,4,http://technomarket.bg/
+Petrich,Technomarket Gotse Delchev,"бул. Панаирски ливади 1, 2900 Gotse Delchev, Bulgaria",2900,+359896691407,ChIJU2DjQ3nAqxQRDv3gG39XFHc,4.2,http://www.technomarket.bg/goce-delchev/tehnomarket-goce-delchev
+Petrich,Computer Service Lab - CSLab,"Aristotelous 9Α, Kilkis 611 00, Greece",Not available,+302341251100,ChIJtdhG1m7PqRQRP6MT-COUxCc,5,http://www.cslab.gr/
+Petrich,Public Σερρών,"Tsalopoulou 9, Serres 621 22, Greece",Not available,+302108181333,ChIJQe6YvvJxqRQRK_76-P0Az-k,4.3,https://www.public.gr/?utm_source=GMBlisting&utm_medium=organic&utm_campaign=website_button&utm_content=pbl_serres_new
+Petrich,MAGMA Multimedia Productions,"P. Mela 28, Serres 621 23, Greece",Not available,+302321039494,ChIJlXa2j4xxqRQRb5DaKSG-J84,4.8,https://www.magma.gr/
+Petrich,"Computers Gotse Delchev Shop ""Paradise""","Tsentar, ul. ""Aleksandar Stamboliyski 9, 2900 Gotse Delchev, Bulgaria",2900,+359894867673,ChIJX7Dgk3nAqxQRCDNWlklTJoM,4.1,http://ddimitrov493.wix.com/paradisetechnologies
+Petrich,PIAGGIO PANIDIS since1955,"Troados 7, Serres 621 21, Greece",Not available,+302321023664,ChIJkxPisI1xqRQRKweD8WhqY7w,4.9,http://www.panmotoparts.gr/
+Petrich,ΚΑΡΑΣΟΥΛΤΑΝΗΣ ΣΥΝΕΡΓΕΙΟ ΜΟΤΟΣΙΚΛΕΤΩΝ - ΑΝΤΑΛΛΑΚΤΙΚΑ - ΑΞΕΣΟΥΑΡ SERVICE MOTO ΑΝΤΙΠΡΟΣΩΠΕΙΑ PIAGGIO VESPA APRILIA KYMCO VOGE,"Merarchias 93, Serres 621 25, Greece",Not available,+302321037333,ChIJjVg2jepzqRQR7-LfPvU51BE,5,https://karasoultanis.gr/
+Petrich,"Технополис Сандански, Technopolis Sandanski","Avtomagistrala ""Struma"", 2813 Sandanski, Bulgaria",2813,+35974689549,ChIJaS7eIA4uqhQR0E0ywixOS-0,4.4,http://www.technopolis.bg/
+Petrich,Kotsovolos,"Πλατεία Δήμητρας και, Plateon 1, Serres 621 21, Greece",Not available,+302102899999,ChIJR7RWx_JxqRQRipDrsUjVoRg,4,https://www.kotsovolos.gr/?utm_source=gbp&utm_medium=organic&utm_term=serres
+Petrich,TZIKAS SERVICE,"Kilkis 24, Serres 621 25, Greece",Not available,+302321054442,ChIJNZIc6olxqRQRvxFm1Im0WcA,5,http://tzikaservice.blogspot.gr/
+Petrich,Papadopoulos Panagiotis,"Γραικοπούλου 20, Ηράκλεια 624 00, Greece",Not available,+302325023619,ChIJUd4wh3ubqRQRUP9XCkFBUbQ,4.9,https://www.facebook.com/idrothermiki
+Petrich,Karolidis Tech,"Papalouka 2, Kilkis 611 00, Greece",Not available,+302341024473,ChIJKYrS0NvPqRQRnXeq4uUEiHM,0,https://karolidistech.gr/
+Petrich,SP MOTORSPORTS,"3ο Χλμ ΣΕΡΡΩΝ, Θεσ/νίκης - Μουδανιών, Serres 621 00, Greece",Not available,+302321038550,ChIJQXm7wpVxqRQR-zMj4p6OV6c,5,https://www.spmotorsports.gr/
+Petrich,Εμπορική Θεολόγου,"Μεγάλου Αλεξάνδορου, Serres 621 22, Greece",Not available,+302321055968,ChIJk14fG-ZxqRQRFil-uYZgJ9Q,4.5,http://www.facebook.com/emporikitheologou
+Petrich,GNG STORE,"21is Iouniou 257, Kilkis 611 00, Greece",Not available,+302341100716,ChIJNcPgOoDFqRQRCOGIJ3P3Dyc,4.9,https://gngstore.gr/
+Petrich,eXelixi,"Ditikis Thrakis 31, Serres 621 24, Greece",Not available,+302321051911,ChIJpWnNb_NxqRQRF2wMkvlE7FA,4.8,http://www.e-exelixi.gr/
+Petrich,Citymedia Computers,"Tsentar, ул. „Плиска“ 8, 2800 Sandanski, Bulgaria",2800,+359894655565,ChIJoeG7YHsxqhQRd1a698R5g50,5,Not available
+Sandanski,SisCom 2011,"Tsentar, ul. ""Voden"" 10, 2800 Sandanski, Bulgaria",2800,+359882161000,ChIJKYPOeXwxqhQRUVLwEeLbobA,4.6,http://www.ardes.bg/
+Sandanski,User Service LTD. - Юзер Сервиз ЕООД,"кв. Стария град, ul. ""Garibaldi"" 10, 2770 Bansko, Bulgaria",2770,+359887408308,ChIJl_oatKOuqxQRCJRCyrxTejI,0,http://userbg.com/
+Sandanski,Q-Service Duran Automotive,"zh.k. Iztok, ul. ""Telemachus Iliev"" 35, 2760 Razlog, Bulgaria",2760,+359898703825,ChIJubGRcNmrqxQRFcgc7aE4uVM,4.6,https://www.q-service.bg/%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D0%B7%D0%B8/autoservis/45/%D0%94%D1%8E%D1%80%D0%B0%D0%BD-2016-%D0%95%D0%9E%D0%9E%D0%94/
+Sandanski,ЗОРА Сандански,"ul. ""Todor Kableshkov"" № 9, 2800 Sandanski, Bulgaria",2800,+359879999136,ChIJa5jOBdgxqhQRn6HBLAmFct8,4.3,https://zora.bg/
+Sandanski,ResKom Ltd.,"g.k. Zapad, ul. ""Maritsa"" 18, 2700 Blagoevgrad, Bulgaria",2700,+35973830111,ChIJPf7GJvj1qhQRAz0JJH58duc,4.4,http://www.rescom.bg/
+Sandanski,Linis,"Банско Бяло море3, кв. Стария град, ul. ""Byalo more"", 2770 Bansko, Bulgaria",2770,+359878438605,ChIJJ6y7N6OuqxQRgTd7RUlgG_g,4.9,Not available
+Sandanski,TRUCKSHOP.BG,"Main Road E79, 1st km, 2800 Сандански, Bulgaria",2800,+359888757503,ChIJZ3nYIqIxqhQR3WcWERf5YQY,4.5,http://www.truckshop.bg/
+Sandanski,Ахат+ ЕООД,"Tsentar, ul. ""H.R. Botev"" 15, 2900 Gotse Delchev, Bulgaria",2900,+35975160675,ChIJCwa5isEBqEAR8rUc77nDxLM,4.3,http://www.ahat.bg/
+Karlovo,Хипермаркет КРЕЗ,"ul. ""Hristo Kasabvelev"", 4400 Pazardzhik, Bulgaria",4400,+35970080030,ChIJOXi0cEKlrBQRtW2lafl1-Jo,4.5,https://www.krez.bg/
+Karlovo,Prestizhtekh,"Pazardzhik Center, ul. ""Patriarh Evtimiy"" 3, 4400 Pazardzhik, Bulgaria",4400,+359898566085,ChIJg8enC3elrBQRGlPVdQR7rnQ,0,http://www.ocp.bg/
+Velingrad,Камеа ЕООД,"Blagoevgrad Center, ul. ""Slavyanska"" 83-85, 2700 Blagoevgrad, Bulgaria",2700,+359878200193,ChIJ96sBYvD1qhQRoPDFAEKjUJY,4.8,https://www.kamea.biz/
+Velingrad,Jar Computers,"Tsentar, ул. Струма 1, 2900 Gotse Delchev, Bulgaria",2900,+359898630054,ChIJ3w2hrXrBqxQRIuR59gXml9o,5,Not available
+Velingrad,Магазин за акумулатори ENERGY d&b,"Tsentar, ulitsa ""Sveti Ivan Rilski"" 63, 2600 Dupnitsa, Bulgaria",2600,+359893220884,ChIJrfpuV3DpqhQRnfPli0mPKSw,4.4,https://www.dandbpro.com/
+Velingrad,Зора,"Southern Industrial Zone, ul. ""Aleksandar Stamboliyski"" 77, 2700 Blagoevgrad, Bulgaria",2700,+359879997396,ChIJa4JhulRfqhQRN86W4vx4uOA,4.1,http://www.zora.bg/
+Harmanli,Hatipoğlu Elektronik,"Özdinç İş Merkezi, Çavuşbey Mahallesi Atatütk bulvarı No:344/18, Bankalar Caddesi Londra Asfaltı Bankalar ETUS Durağı Karşısı, Çavuşbey, 22100 Edirne Merkez/Edirne, Türkiye",22100,+905422966413,ChIJX2hQ53YvsxQRlr7SnYAK2Sc,4.9,http://www.sunarbilgisayar.com/
+Harmanli,Public Ορεστιάδας,"Konstantinoupoleos 185, Orestiada 682 00, Greece",Not available,+302108181333,ChIJA31kuMAYsxQRwlQXQ6T-KNk,4.3,https://www.public.gr/?utm_source=GMBlisting&utm_medium=organic&utm_campaign=website_button&utm_content=pbl_orestiada
+Harmanli,Γερμανός Ορεστιάδος,"Konstantinoupoleos 187, Orestiada 682 00, Greece",Not available,+302552025205,ChIJWfafucAYsxQRQzxzaoV_gtQ,4.7,https://www.germanos.gr/?utm_source=google.my.business&utm_medium=referral&utm_campaign=gmb_link_2_website
+Harmanli,Κωτσόβολος - Ορεστιάδας,"Konstantinoupoleos 41, Orestiada 682 00, Greece",Not available,+302102899999,ChIJswsacksZsxQRORGmzm155jE,4.3,https://www.kotsovolos.gr/?utm_source=gbp&utm_medium=organic&utm_term=orestiada
+Harmanli,ЗОРА Свиленград,"Yug, bul. ""Balgariya"" 198, 6500 Svilengrad, Bulgaria",6500,+359879999153,ChIJm_FJMezPshQRAv_q_4avRj4,4.3,https://zora.bg/
+Karnobat,Computer Store,"Tsentar, ul. ""Han Krum"" 9, 8230 Nessebur, Bulgaria",8230,+359893806079,ChIJGXCu5PqfpkARxKiLWo44Uic,4,Not available
+Svilengrad,Modern Bilişim Apple&Samsung Telefon Servis,"Fatih Mah, Yeni, Ümran Akkan Cd. 30. Sok Sitesi A/12, 22100 Edirne Merkez/Edirne, Türkiye",22100,+902844080848,ChIJKRoK_1ovsxQRKgCdZ-w4068,4.8,http://www.modernbilisim.com.tr/
+Popovo,epiesa.ro,"Bulevardul C.F.R. 32 Parter, Giurgiu 080447, Romania",Not available,+40311300555,ChIJJ0n0yfdnrkARLyuVhcVMIV0,4.6,https://www.epiesa.ro/
+Popovo,Dartek,"Ruse Center, ul. ""Georgi S. Rakovski"" 11, 7000 Ruse, Bulgaria",7000,+35982819999,ChIJPxaixc9grkAROj1s_1wx6h0,4.5,https://dartek.bg/
+Rakovski,AT Trade Ltd.,"g.k. Hristo SmirnenskiZapaden, bulevard ""Peshtersko Shose"" 149, 4001 Plovdiv, Bulgaria",4001,+359889444002,ChIJsy0eZ8TPrBQRpVMPM3bBc7w,4.4,http://iskamgps.com/
+Rakovski,"PLATINUM WHEELS - Джанти, гуми и тунинг","SadiyskiPlovdiv Center, ul. ""Georgi Gruev"" 6, 4000 Plovdiv, Bulgaria",4000,+359999999209,ChIJow4azArRrBQRhTZ8wtibR3w,5,https://www.platinum-tuning.com/
+Berkovitsa,Puls Systems,"TC Soliter, Драгошева, Пирот 18300, Serbia",18300,+38110313200,ChIJhaYVLS49VUcRULwlJ9RBHrs,4.5,http://www.puls.rs/
+Radnevo,ТАРГЕТ АУТО,"Novenski, ul. ""6-ti septemvri"" 2, 6100 Kazanlak, Bulgaria",6100,+359898550236,ChIJNxUDML5VqEARidi1mXBpEr4,4.9,https://www.avtochasti-target.com/
+Balchik,"Professional service GSM, tablets and computers","Strada Constanței, Bl.C1 Sc.A, Ap.4, Mangalia 905500, Romania",Not available,+40743335631,ChIJnYsYyVApu0ARqM2w4oCeZnI,4.6,http://www.gsmmangalia.ro/
+Balchik,"ELECTROSERVICE MANGALIA - reparatii laptopuri , calculatoare , TV LED , electronice","Bl r14, Str. Rozelor 24, Mangalia 905500, Romania",Not available,+40747339133,ChIJWVUwzkUpu0ARymN-VIdSd0I,5,https://www.servicemangalia.ro/
+Balchik,Reparatii telefoane - Service Gsm,"Bulevardul 1 Decembrie 1918 21, Mangalia 905550, Romania",1918,+40741754699,ChIJCxrQs-oru0AR-PlKI-mXODY,4.9,Not available
+Balchik,Flanco Smart Discounter Mangalia,"bl. P4A, Parter, Șos. Constanței 29A, Mangalia 905500, Romania",Not available,+40741269191,ChIJn15CK0Qpu0ARbU-4pNyxGC0,3.8,http://www.flanco.ro/
+Balchik,Review Accelerator,"22-ра, 9670 Durankulak, Bulgaria",9670,Notavailable,ChIJd6VADgDTpEARMd4ygPgw9_w,0,Not available
+Balchik,"Магазин и сервиз за телефони ""Green Line""","Varna CenterOdesos, бул. „8-ми Приморски полк“ №73, 9002 Varna, Bulgaria",9002,+359893903703,ChIJ94tsiQtUpEAR7T_-4ckS4F8,4.6,https://greenlinemobile.bg/
+Balchik,IT place,"LevskiPrimorski, ul. ""Evlogi Georgiev"" 24, 9010 Varna, Bulgaria",9010,Notavailable,ChIJO7t-7VRVpEARTBHK6lvhZwY,0,Not available
+Knezha,epiesa.ro,"Strada Bucuresti Bloc 703D parter, Alexandria 000000, Romania",Not available,+40311302803,ChIJD94EEB7NrUARsTQCu5fKN54,4.6,https://www.epiesa.ro/
+Pavlikeni,"ET ""Dynamic"" - batteries, tires and oils","5250, ЕТ Динамик, Tsentar, ul. ""General Kiselov"" 12, 5250 Svishtov, Bulgaria",5250,+359894675511,ChIJ50Zy2V-frkARZ3e1HbZTc-Y,4.5,Not available
+Pavlikeni,Trust Ltd. 84,"Ruse Center, bul. ""Tsar Osvoboditel"" 19а, 7002 Ruse, Bulgaria",7002,+359878736368,ChIJWy_lH8lgrkARtzr_hLPKsmk,4.8,Not available
+Pavlikeni,Mr.Bricolage Ruse,"Pazara, bul. ""Lipnik"" 2, 7000 Ruse, Bulgaria",7000,+359882292869,ChIJl9iX1blgrkAR1f5qhknIeFY,4.3,https://mr-bricolage.bg/
+Mezdra,Mobisector,"Zona B-5, ""Aleksandar Stamboliyski"" Blvd 125, 1303 Sofia, Bulgaria",1303,+359876567218,ChIJM0iDR8eFqkAR_gX9xGhCcUg,4.1,https://mobisector.com/
+Mezdra,Bulmag,"Люлин, бул. Дж. Неру 28 Силвър център, ТОБ 31 и 32, zh.k. Lyulin - Tsentar, 1324 Sofia, Bulgaria",1324,+359888237892,ChIJiS1VhIWaqkARiavlgQtvEvM,4.6,http://bulmag.com/gsm-service.html
+Mezdra,BatteryCenter,"g.k. Suhata reka, ж.к. Сухата река 57Б, 1517 Sofia, Bulgaria",1517,+35924426336,ChIJf45hZGCPqkARIAXx1FDOcjk,4.6,http://batterycenter.bg/
+Mezdra,ВМВТЕХ ЕООД,"бл. 18, g.k. Suhata reka, вх. В, 1505 Sofia, Bulgaria",1505,+359878361314,ChIJGxriQX2PqkARzZHlizqTFtk,4.5,http://vmvtech.alle.bg/
+Mezdra,SISTING Ltd.,"g.k. Banishora, Hristo Botev Blvd 131, 1233 Sofia, Bulgaria",1233,+35929311543,ChIJvUi3gV6FqkARDyiVW6Q4_hc,5,Not available
+Mezdra,Comexpert / Комексперт - бул.Вардар,"ж.к. Разсадника - Коньовица, bul. ""Vardar"" блок 20, 1330 Sofia, Bulgaria",1330,+35924422264,ChIJGScvfxGbqkARDe4TRzwhjYo,5,http://www.comexpert.bg/
+Mezdra,Technopolis Liulin,"zh.k. Lyulin 8, bul. ""Tsaritsa Yoanna"" 70, 1324 Sofia, Bulgaria",1324,+35929210092,ChIJZ_HsiIOaqkARaxYI8jiAEvQ,4.2,http://www.technopolis.bg/
+Mezdra,TIK Computers ltd.,"ж.к. Надежда 3, ul. ""Kumanovski boy"" 8, 1229 Sofia, Bulgaria",1229,+359887208866,ChIJB-NWfxaQqkARQByH34K1eWw,4.4,http://www.tik-bg.com/
+Mezdra,Prime Distribution Ltd.,"Sveta Troitsa, ul. ""Zografski Manastir"" 11, 1309 Sofia, Bulgaria",1309,+35924219397,ChIJLRgZbF6FqkARBZpkB8jHY1Q,4.4,Not available
+Mezdra,"Лаптопи, компютри и периферия","Обеля 1 бл, 110 1387, Обеля 1 бл. 110 до вх. В, ж.к. Обеля 1, 1387 Sofia, Bulgaria",1387,+359895332779,ChIJzYloZdaRqkARlzSwF2hz3Jo,5,https://eltek.bg/
+Mezdra,Techmart,"Republika, бул. „Cливница“ 592, 1331 Sofia, Bulgaria",1331,+35924235635,ChIJmSKj-buQqkARYwANnLO0i8o,4.2,http://www.techmart.bg/
+Mezdra,МАН Сервиз ЕООД,"комплекс ТЕТИ 90, Boulevard ""Botevgradsko Shose"" 431, 1839 Sofia, Bulgaria",1839,+359886441442,ChIJ_evGIQuJqkARXNuohaYCZSM,4.9,http://www.ms-trucks.eu/
+Mezdra,PC Shop BG,"ж.к. Захарна фабрика, ul. ""Kukush"" 1, сграда 4, 1345 Sofia, Bulgaria",1345,+359886774100,ChIJn68axbcaqUARi28oaQRlvHI,4.5,http://pcshop.bg/
+Mezdra,Comexpert / Комексперт - Люлин бл.371,"zh.k. Lyulin 3, bul. ""Dobrinova skala"" блок 371, 1336 Sofia, Bulgaria",1336,+35924184130,ChIJHYutFD-bqkARGXcMSRiDVfc,4.1,http://www.comexpert.bg/
+Teteven,TRUCK SERVICE & TIR PARKING,"2150 Skravena, Bulgaria",2150,+359893707075,ChIJPenSmctXqkARwK7-nP0mGi0,4.8,https://patnapomosht-botevgrad.com/
+Tryavna,Kosser,"g.k. Kolyo Ficheto, ul. ""Maria Gabrovska"" 6, 5005 Veliko Tarnovo, Bulgaria",5005,+35962600832,ChIJm9Xx9uElqUARwZoEWk-nqN4,4.5,http://www.kosser.net/
+Lukovit,Сръчко Сервиз ЕООД,"Научно-производствена зона Искър, Boulevard ""Professor Tsvetan Lazarov"" 10, 1582 Sofia, Bulgaria",1582,+35970019960,ChIJq0BFhhmHqkARQuhiLL-8xsc,3.1,http://sservice.bg/
+Lukovit,Йон компютърс ООД,"Комплекс Цариградски, бл.286 вх.А магазин 4-1, ж.к. Дружба 2, 1582 Sofia, Bulgaria",1582,+35970020048,ChIJj3oeHfuGqkARPSzl_O26NpQ,4.8,https://www.ioncomputers.bg/
+Lukovit,Акумулатори Бс ООД Дружба,"ж.к. Дружба 2, bul. ""Kopenhagen"" 38, 1582 Sofia, Bulgaria",1582,+359878387335,ChIJZ1Mgw-SHqkAR3WFOdg-ujqk,5,Not available
+Lukovit,Техномаркет Елин Пелин,"bul. ""Vitosha"" 25, 2100 Elin Pelin, Bulgaria",2100,+359896691159,ChIJKyVkGdNlqkARlb_74Q-ndgU,3.7,https://www.technomarket.bg/
+Lukovit,bottleneck.guru,"Tzarigradski komplex, bl. 286, ж.к. Дружба 2, vh.A, store 4-1, 1528 София, Bulgaria",1528,+35970020048,ChIJARLd2hOHqkAR7LNSXsw6LOo,0,Not available
+Lukovit,"GazServiz.net - Gas service station, gas injection","GorublyaneMladost, ul. ""Pavel Krasov"" 22, 1138 Sofia, Bulgaria",1138,+359897252727,ChIJ85FYxRiHqkARI3cPPO5mYXs,4.4,https://gazserviz.net/
+Lukovit,LapCom,"ж.к. Дружба 2, ul. ""polk. Hristo Arnaudov"", 1582 Sofia, Bulgaria",1582,+359899610731,ChIJ_zaePuWHqkARMUgEM2BsXA0,0,http://lapcom.bg/
+Tutrakan,"iFastFix Service Gsm Militari, Sector 6. Service, Reparatii Tablete, Laptopuri Telefoane Samsung, Iphone Militari, Sector 6","Șoseaua Virtuții 5, București 060784, Romania",Not available,+40799288535,ChIJG5hi3K0BskARtXZ8luk0E4g,4.9,https://www.ifastfix.ro/
+Tutrakan,Service iPhone iTool,"Bl.A, Strada Ion Brezoianu Nr.51, București 010135, Romania",Not available,+40730175100,ChIJhdhA70T_sUARBfaWLukTsRU,4.5,http://www.itool.ro/
+Tutrakan,Service GSM iFixAll.ro,"Strada George Enescu 31, București 010303, Romania",Not available,+40723437054,ChIJb_MBRE7_sUARe68FTmkiF64,4.9,https://www.ifixall.ro/
+Tutrakan,Blue Service Gsm Sector 1 | Reparatii Telefoane,"Strada Locotenent Aviator Radu Beller 4, București, Romania",Not available,+40723835497,ChIJj5sm2yIDskAR8N3XNIPFwyE,4.9,https://bluegsm.ro/
+Tutrakan,Service Gsm | Sector 3 Bucuresti,"Strada Traian 70, București 030167, Romania",Not available,+40765900644,ChIJYQIk-Mj_sUARmLFUTsE-riw,4.8,https://www.bluegsm.ro/
+Tutrakan,Device Center Service GSM | Laptop Piata Romana,"1, Strada Tache Ionescu 2, București 010354, Romania",Not available,+40727452297,ChIJNx2s4jP_sUARE72fRneyJNA,4.7,https://devicecenter.ro/
+Tutrakan,Service Centre GSM (Apple/Samsung/Huawei),"Curte interioara, Calea Victoriei 91-93, București 010067, Romania",Not available,+40766839430,ChIJmaNdOVD_sUAR38D-5jmFhWk,4.9,https://www.service-centre.ro/
+Tutrakan,Service Apple iPhone MobiTel,"apartament 6, et.1, interfon 006, Bulevardul Regina Elisabeta 35, București 030167, Romania",Not available,+40723503050,ChIJL_bne834sUARo9Eb06PMqXw,4.6,https://www.mobitel.ro/
+Tutrakan,IphoneDoctor Romania,"Strada Știrului 8A, București 031861, Romania",Not available,+40784888444,ChIJhZSuKOz-sUAROGHW7xwoZL8,4.9,https://iphonedoctor.ro/
+Tutrakan,Fix & Play Service GSM,"Șoseaua Vitan-Bârzesti, Parter Rin Grand Hotel, Galeria Comercială, 7D-7E, Intrarea B, București 042122, Romania",Not available,+40769146666,ChIJV6znsX7_sUARlhmWtbohgXY,4.9,https://www.facebook.com/fixandplayservice/
+Tutrakan,SERVICE YETI GSM,"Bulevardul Ion C. Brătianu 6, București 030167, Romania",Not available,+40767674745,ChIJReDNTD__sUAR0enZVnD3Otw,4.9,http://yeti-gsm.ro/
+Tutrakan,Orange Gsm Service Cantemir Tineretului,"BL 8, Sc d, Bulevardul Dimitrie Cantemir 20, București 040245, Romania",Not available,+40738030000,ChIJ3ZBlG9b_sUARBa61hQ3pP1s,5,http://www.orangegsm.ro/
+Tutrakan,GSM COMPANY,"Calea Vitan 126E, București 031301, Romania",Not available,+40729494444,ChIJvfJ0-jP_sUARsF5d0sQ52h8,4.5,http://www.gsmcompany.ro/
+Tutrakan,iRestore - Mihalache,"Bulevardul Ion Mihalache 174, București 011181, Romania",Not available,+40310057575,ChIJj1wWcDICskARC6sOhK17X60,4.6,https://www.irestore.ro/
+Tutrakan,Service Gsm MacroMag,"Splaiul Independenței 4, București 030167, Romania",Not available,+40701111700,ChIJ0TV_MkP_sUARDfyky8uf47U,4.9,https://macro-mag.ro/
+Tutrakan,SERVICE GSM KRAL,"Șoseaua Chitilei 57, București 012383, Romania",Not available,+40760288020,ChIJOd6bzTADskAR3IZXt5WGAUU,4.9,http://www.kralgsm.ro/
+Tutrakan,Blue Gsm,"Bulevardul Ferdinand I 103A, București 021386, Romania",Not available,+40764433105,ChIJNzEmrsH5sUARpKvW9n2skIk,4.9,https://bluegsm.ro/
+Tutrakan,Service iPhone Bucuresti,"Calea Dudești 196, București 031008, Romania",Not available,+40747620217,ChIJwYzqiPL-sUARIwE7Fy1IkzE,4.5,https://www.mobilefix.ro/
+Tutrakan,gsmit,"Strada Lizeanu 20, Lizeanu nr 20, București 021112, Romania",Not available,+40760499000,ChIJ4QjWI8j4sUARs2kG1i49_m0,3.4,Not available
+Tutrakan,iService GSM,"Str. Nicolae G. Caramfil 44, București 014145, Romania",Not available,+40729737767,ChIJ0cQ2UTH_sUARM1v2fwHkSYs,4.8,http://www.service-telefoane.ro/
+Tutrakan,Belvedere GSM,"Strada George Mihail Zamfirescu 39, București 060246, Romania",Not available,+40735120020,ChIJM6Hpg40BskARbvXgd9pRViU,4.7,https://www.belvederegsm.ro/
+Tutrakan,"I See Solutions | BeeTech | Service IT Laptop, Reparatii GSM","bl. 3 sc.7, parter, Bulevardul Iuliu Maniu 73, București 061089, Romania",Not available,+40724969658,ChIJidNC46oBskARqJlwomzNl74,4.9,http://www.itgsmservice.ro/
+Tutrakan,OnLaptop Flanco Bragadiru,"Incinta Magazinului Flanco, Șoseaua Alexandria 229, Bragadiru 077025, Romania",Not available,+40310059595,ChIJe2FXbwT_rUARKdv0YXnR8bI,5,https://www.onlaptop.ro/
+Tutrakan,KORONA SERVICE GSM & IT,"Calea 13 Septembrie nr 137, București 050719, Romania",Not available,+40769686766,ChIJJykli0L_sUAROjhaF96HRYc,4.8,Not available
+Tutrakan,Service GSM - Piese GSM,"Bloc 11B, Șoseaua Olteniței 58, București, Romania",Not available,+40765232380,ChIJAzP61FH-sUARv5yt3wGeF7M,4.7,https://www.gsmboutique.ro/
+Tutrakan,Service OnLaptop,"Strada Șapte Drumuri 13, Parter, București 031646, Romania",Not available,+40215559446,ChIJyd1mMGH_sUARVXc4vNr6DgM,4.7,https://www.onlaptop.ro/
+Tutrakan,Sarcio,"Strada Mihai Eminescu 163, București 020076, Romania",Not available,+40733668629,ChIJvQNi0zT_sUAR05PYX96Dn_Y,3.7,http://www.sarcio.ro/
+Tutrakan,Gold GSM,"Șoseaua Mihai Bravu 53-57, București 030167, Romania",Not available,+40763452786,ChIJ-QhB59L4sUARjbGyTiCS_6Q,4.9,https://m.facebook.com/Gold-Gsm-Service-253818998443350/
+Tutrakan,DepanareLaptopRo - 85 FAN PREST SRL - Service & Shop,"Calea Vitan 111 bl v16a, sc1, parter, București 031282, Romania",Not available,+40721540658,ChIJHaAiwY3-sUAR3bscn_9GXSA,4.9,https://www.depanarelaptop.ro/
+Tutrakan,Protableta - Reparatii GSM Telefoane Tableta Apple Samsung Iphone Huawei - Bucuresti Sector 3 2 Muncii Iancului Bravu Decebal,"et.1 ap.03, Bloc 201, Calea Călărași 323, București, Romania",Not available,+40756153100,ChIJa9cqTyb_sUARng98FEL60bc,4.6,https://www.protableta.ro/
+Tutrakan,VOLKEN TOTAL SERVICE,"Aleea Câmpul cu Flori, București 062026, Romania",Not available,+40752068550,ChIJK4Z2yAYBskARW95mOoJCgJ8,5,http://volkenit.wordpress.com/
+Tutrakan,C&G IT Mediaserv,"Șoseaua Virtuții 10, București 060785, Romania",Not available,+40720398375,ChIJI2h0hrkBskARBzuhzJwYfWM,4.8,https://depanare-laptopuri.ro/
+Tutrakan,TotalConvert,"Bulevardul Camil Ressu nr. 4, parter, București 031747, Romania",Not available,+40775334455,ChIJUTiCwun-sUARqPZM3n2UajE,4.7,https://www.totalconvert.ro/
+Tutrakan,Samsung Plaza,"Bulevardul Iuliu Maniu 7, București 061072, Romania",Not available,+40213266063,ChIJb6Xr4cQBskARYrtkO40Nnr0,4.4,https://esdrom.ro/
+Tutrakan,Noumax,"Strada Iordache Golescu 17, București 011302, Romania",Not available,+40745152607,ChIJr-3m0h8CskARNEAigcl3zVE,4.1,http://noumax.ro/
+Tutrakan,Doctor Laptop,"Strada Panait Istrati 43a, București 011545, Romania",Not available,+40213718670,ChIJybq9mPYBskARTFEfI0KO9UM,4.8,http://www.doctor-laptop.ro/
+Tutrakan,Infomarket Comprest SRL,"Calea 13 Septembrie 221-225, București 050722, Romania",Not available,+40723248574,ChIJLZntT3__sUARmt0lKxjiOGI,5,http://www.mediistocare.ro/
+Tutrakan,HB Computers,"Bulevardul Dimitrie Cantemir 16, bloc 6 sc. 5, ap. 133 etaj 1 , Sector 4, București 040243, Romania",Not available,+40734283280,ChIJuaSKpRr_sUARzGAgeDqtL0w,4.1,https://hbcomputers.ro/
+Tutrakan,Uzato,"Intrarea langa Receptia hotelului, Șoseaua Vitan-Bârzești 7D, București 042121, Romania",Not available,+40769722222,ChIJ56K5sWL-sUARgwh4Z2mNLlU,4.8,https://uzato.ro/
+Tutrakan,Flanco Smart Discounter Voluntari,"Bulevardul Voluntari 82 A Unitatea nr 8, parter, Voluntari 077190, Romania",Not available,+40217941451,ChIJIcfuwPL5sUAR7gMYPVIAV8w,4.2,https://www.flanco.ro/
+Tutrakan,Megatech,"Strada 11 Iunie 40, București 040171, Romania",Not available,+40747221133,ChIJ9QRBCRL_sUAR3Zu1m8UQ084,4.5,Not available
+Tutrakan,Print Shop,"Bloc 713, Drumul Taberei 134, București 061415, Romania",Not available,+40724683805,ChIJg2RhuTAAskAR-Yg0TqSfFGY,4.9,http://www.printshop-drumultaberei.ro/
+Tutrakan,Digital Computer,"Strada Traian Vuia, Centura București 2, Afumați 077010, Romania",Not available,+40726468260,ChIJn2A3Nbr4sUARtN-PNfZ9dBA,3.9,https://digitalcomputer.ro/
+Tutrakan,IT-SH.ro,"Șoseaua Tudor Vladimirescu 86, Clinceni 077060, Romania",Not available,+40730650961,ChIJnR7rCX0AskARWqCyUrrJjsc,4.6,https://www.it-sh.ro/
+Tutrakan,IT Premium,"Strada Alpineşti 9, București 041422, Romania",Not available,+40736650652,ChIJJ0BMSU_-sUARG7neE3-Mg5g,4.5,http://itpremium.ro/
+Tutrakan,Electronic Light Tech,"Strada Maica Domnului 35A, București 023721, Romania",Not available,+40733408876,ChIJPwvTPrn4sUARBQcIAvUJ5Dk,4.6,http://www.electroniclight.ro/
+Tutrakan,Unick - laptopuri second hand,"Strada Muzelor nr.7, Bragadiru 077025, Romania",Not available,+40726783807,ChIJv5vxc_r_rUARmr_vhEsToNI,4.8,https://www.unick.ro/
+Tutrakan,Adicom Piese De Schimb Electrocasnice,"Strada Lăstărișului 14, București 012824, Romania",Not available,+40768858860,ChIJ8RTnxfEDskARcJzoidnXDwA,4.9,http://www.adicom.ro/
+Tutrakan,Royal Computers,"Strada General Ioan Culcer 32, București 061344, Romania",Not available,+40214102100,ChIJRWnI_9QBskARv4QD2pOjQoI,4.6,http://r-c.ro/
+Tutrakan,Power Laptop,"Strada Sfântul Niceta 6, București 023743, Romania",Not available,+40374811573,ChIJVYygzUL_sUARlybGRQF0IDE,4.6,https://www.powerlaptop.ro/
+Tutrakan,Calculatoare-mag,"ap 53, Tineretului 37 H, Dudu 077041, Romania",Not available,+40775202446,ChIJ0WJwtwL-sUARo26B9rypGsc,4.4,https://calculatoare-mag.ro/
+Tutrakan,Samsung Experience Store Mega Mall,"Bulevardul Pierre de Coubertin 3-5, București 021901, Romania",Not available,+40773821397,ChIJeYExn_P5sUARueNSR-auh5A,4,https://www.samsungmobilestore.ro/
+Tutrakan,Flanco Smart Discounter Lujerului,"Bulevardul Iuliu Maniu 19, București 061076, Romania",Not available,+40214303064,ChIJ2bYdS7YBskAR0L3RI_Og-Bk,3.8,https://www.flanco.ro/
+Tutrakan,IT Direct,"Drumul Între Tarlale 160-174, București 031214, Romania",Not available,+40215397827,ChIJEet7cx3_sUARtpkXAZ_3xmU,4.7,http://www.itdirect.ro/
+Tutrakan,Media Galaxy,"Bulevardul Pierre de Coubertin 3-5, București 021901, Romania",Not available,+40757102320,ChIJq0oxly75sUARew6bWLxL908,4,https://mediagalaxy.ro/
+Tutrakan,PD MEDIA,"Strada Spiridon Matei. 19, sold, București 032087, Romania",Not available,+40731921444,ChIJS5KRt5L-sUARadinHEXMG0s,4.7,https://pdmedia.ro/
+Tutrakan,Cybernet SRL,"Strada Dumitru Ganovici 15, București, Romania",Not available,+40314059719,ChIJT1LKmCf_sUARlA3xAGd6W-w,4.9,http://www.cybernet.ro/
+Tutrakan,Reparații Centrale SRL,"Strada Acvilei 1, Roșu 077042, Romania",Not available,+40735562807,ChIJCZ4FARYBskARHgTGA9bmEmo,4.8,http://www.reparatiicentrale.ro/
+Sopot,Gmax,"TsentarSeveren, Bulgaria Blvd 4, 4000 Plovdiv, Bulgaria",4000,+359895668922,ChIJS_ZdmcXRrBQRh_izpUQR8qw,4.8,http://gmax.bg/
+Lyaskovets,магазин ТЕХМАРТ,"Golo Bardo, бул. „Могильов“ 47, 5306 Gabrovo, Bulgaria",5306,Notavailable,ChIJf98Y4uUbqUAR7V-3G1Atkl8,4.7,http://www.techmart.bg/
+Aksakovo,Милениум 2000 ЕООД,"Varna CenterOdesos, bul. ""Slivnitsa"" 98, 9000 Varna, Bulgaria",9000,+35952699755,ChIJLRLIEnRUpEAR_uPTCSyvp5o,4.8,Not available
+Beloslav,АК компютри,"Varna CenterPrimorski, ul. ""Vasil Drumev"" 40, 9002 Varna, Bulgaria",9002,+359897946030,ChIJVVUluA9UpEARgYnNw-KKQCM,2,http://www.aks.bg/10501054105310581040105010581048.html
+Beloslav,Префит ООД,"ТЦ ЯВОР, булевард „Република“ 117 ет.1 до НИКОРА, ВладиславовоМладост, 9027 Варна, Bulgaria",9027,+35952301027,ChIJW-fpFJVUpEAReyG3awBjhSo,5,Not available
+Pirdop,Avtokompleks Magic,"ul. ""Sofija"" 66, 2100 Elin Pelin, Bulgaria",2100,+359879838446,ChIJBfDJQWZjqkAR_oBvOXp4aLY,4.2,http://businessaccountbg.com/medjk/index.html
+Lyubimets,TURKCELL Teknoson İletişim,"Hacıhasan, Fatih Cd. 46/A, 39200 Babaeski/Kırklareli, Türkiye",39200,Notavailable,ChIJrU5u7DdfsxQRYB6tDFSudik,5,Not available
+Lyubimets,Gailiakas,"Vasileos Georgiou 64, Didimoticho 683 00, Greece",Not available,Notavailable,ChIJxTya5HMDsxQROSxo40ebxnI,4.9,Not available
+Lyubimets,"Barboudis, G., & Co. O.E.","Ippokratous 95, Orestiada 682 00, Greece",Not available,+302552025001,ChIJ0VDq-MwYsxQRRxbGQzFCITY,4.9,Not available
+General Toshevo,МИШАНИ ЕООД,"ul. ""Boris I"" N-41, 7300 Kubrat, Bulgaria",7300,+359888835343,ChIJXzKW0FuFqkARAtToEFoAi7M,4.6,Not available
+Simeonovgrad,Autogrand,"Trakiyski, bul. ""Ilinden"" 6, 6302 Haskovo, Bulgaria",6302,+359882758100,ChIJGXbxKchQrRQRdo2Djt4LjfY,4.3,http://www.autogrand.bg/
+Simitli,Мото Вело Хит,"Tsentar, ulitsa ""Sveti Ivan Rilski"" 54, 2600 Dupnitsa, Bulgaria",2600,+359886804954,ChIJ2b3UtMHpqhQRje0Kh2uEoc8,4.5,Not available
+Dulovo,Prompt Service Clima,"Calea Giulești nr. 142, București 060285, Romania",Not available,+40212600600,ChIJW-1OdoABskARMSFEd5quE9Y,4.2,https://prompt-service.ro/
+Dulovo,MagazinGsm.ro Bucuresti,"Strada Vasile Lascăr 178, București, Romania",Not available,+40763555566,ChIJvzmWluz-sUAR7zTPGL57Xew,3.7,http://www.magazingsm.ro/
+Dulovo,Media Galaxy,"Str. Liviu Rebreanu 4, București, Romania",Not available,+40217941487,ChIJnT2x7MD-sUARnqCZfw4otuo,4,https://www.mediagalaxy.ro/
+Dulovo,Arduino - Robo Romania,"Intrarea Canarului 6, București 030859, Romania",Not available,+40744630047,ChIJM4LYxCP_sUARMr6xXYVfCfI,4.6,http://roboromania.ro/
+Madan,FrankoPoP,"ΕΟ Σερρών Δράμας, Drama 661 00, Greece",Not available,+302521080029,ChIJ-0Uxj0lVqRQRFH1D7Hndnxs,5,http://www.frankopop.gr/
+Tsarevo,ÖZTÜRK İLETİŞİM&KIRKLARELİ ÇİLİNGİR AYKAN,"Karakaş, Zincirli Kuyu Cd. No:10, 39100 Kırklareli Merkez/Kırklareli, Türkiye",39100,+905446252156,ChIJ4zLYHGtTp0ARMEeDpfcy4Gk,4.9,http://www.kirklarelicilingir.com.tr/
+Tsarevo,Kuzey Iletisim,"Kuzey İletişim, Karakaş, Özgürlük ve Demokrasi Meydanı No:1 B/C, 39100 Kırklareli Merkez/Kırklareli, Türkiye",39100,+905375890039,ChIJpRiMLGpTp0ARiQRsj2J8vhc,4.4,https://www.instagram.com/kuzeyiletisim?igsh=YmE4Mmd4cDcwMzU4
+Tsarevo,Nokta iletişim,"Karakaş, Hasan Paşa Cd. No:35, 39100 Kırklareli Merkez/Kırklareli, Türkiye",39100,+905422888288,ChIJl5NjKGpTp0ARSpqOBLiddjQ,4.5,Not available
+Tsarevo,Michelin,"Karakaş, Kavaklı Cd. No:6, 39100 Kırklareli Merkez/Kırklareli, Türkiye",39100,+902884173793,ChIJ_ZQKlRZTp0ARXLSEnkE1zXk,4.5,http://www.michelin.com.tr/
+Kuklen,Danika 2002 LTD,"TrakiyaTrakia, bul. ""Tsarigradsko shose"" 112, 4000 Plovdiv, Bulgaria",4000,+359899773779,ChIJg9WB_ozRrBQRE4k-Zullhcc,4.4,https://danika.bg/
+Kuklen,Marconi M Anna Markova - sale of parts and motor oils,"g.k. Hristo Botev-SouthYuzhen, bul. ""Nikola Vaptsarov"" 7, 4004 Plovdiv, Bulgaria",4004,+359898634122,ChIJCwhrl1rQrBQRaq5LGLEkZMo,4.7,https://www.facebook.com/Markoni-M-%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%BD%D0%B8-%D0%9C-269246513110790/
+Kuklen,DIOTEQ Computers,"SadiyskiPlovdiv Center, бул. „Христо Ботев“ 142, 4000 Plovdiv, Bulgaria",4000,+359898221831,ChIJZRbpwlHQrBQR-OWp32WUF-8,4.8,http://www.dioteq.com/
+Kuklen,"BESTAUTO - Пловдив: Гумени и мокетни стелки за багажник , ветробрани, тунинг брони, брезент за кола, ксенон крушки, автобокс","KazarmiIztochen, ул. „Д-р Георги Странски“ 2, 4017 Plovdiv, Bulgaria",4017,+359887000004,ChIJKQ7itr_RrBQRzmzEUicYQc0,4.9,https://www.bestauto.bg/
+Zlatitsa,Balkanika,"FilipovoSeveren, ul. ""Filipovo"" 40, 4003 Plovdiv, Bulgaria",4003,+359888138494,ChIJSaza3ozRrBQRpanDqQH25qE,4.3,http://www.balkanikabg.com/
+Krumovgrad,PC100,"Irodotou 28, Komotini 691 32, Greece",Not available,+302531022500,ChIJsb1O6R_srRQRix_xG0g4KpI,5,http://www.pc100.gr/
+Krumovgrad,Euronics Γανίτης,"Leof. Vasileos Pavlou 6, Komotini 691 00, Greece",Not available,+302531037890,ChIJAwHK4R_srRQRnmiUT2DNAhM,4.3,https://ganitis.gr/
+Krumovgrad,Prisma Center Κομοτηνής,"Nicholas Zoidi 89, Komotini 691 32, Greece",Not available,+302531072200,ChIJFSflz2HvrRQRpctWYs87QXs,5,https://www.prismacenter.gr/
+Krumovgrad,Γερμανός Κομοτηνής,"Πλ. Ειρήνης 25 ΤΚ 69100, Komotini 691 32, Greece",69100,+302531036877,ChIJ_wwlGYrvrRQR7FuKmYY_Flg,4.3,https://www.germanos.gr/
+Krumovgrad,Public Κομοτηνής,"Agiou Georgiou 3, Komotini 691 00, Greece",Not available,+302108181333,ChIJfT7etZ_urRQRjJPmhlBk07I,4.1,https://www.public.gr/?utm_source=GMBlisting&utm_medium=organic&utm_campaign=website_button&utm_content=pbl_komotini
+Krumovgrad,ENTER | Θανάσης Παπαδόπουλος,"Dim. Tsetine 3, Komotini 691 32, Greece",Not available,+302531082770,ChIJz8ly2qHurRQRkQHcWi1YMoo,4.2,http://www.enterkomotini.gr/
+Krumovgrad,Vintage Bike Lab (e-Scooters - Bicycles),"Vironos 2, Komotini 691 32, Greece",Not available,+302531106200,ChIJdQ7c8hnvrRQRf_V1zl-lH3A,5,Not available
+Krumovgrad,Κωτσόβολος - Κομοτηνή,"Orfeos 20 - 22, Komotini 691 00, Greece",Not available,+302102899999,ChIJLcTQACDsrRQRVInq11okHzA,3.9,https://www.kotsovolos.gr/?utm_source=gbp&utm_medium=organic&utm_term=komotini
+Pravets,Сервиз Телефони Mr.SiM,"Studentski Kompleks, ul. ""Professor Aleksandar Fol"" 2, вх. Д, 1700 Sofia, Bulgaria",1700,+359897307006,ChIJn1xy0ESFqkARdVblFMqVSB0,4.8,http://mrsimservice.com/
+Nedelino,ΠΑΠΑΖΟΓΛΟΥ ΜΠΑΤΑΡΙΕΣ ΑΝΤΑΛΛΑΚΤΙΚΑ ΗΛΕΚΤΡΟΛΟΓΕΙΟ του Τακη,"Kosmiou 96, Komotini 691 00, Greece",Not available,+302531085785,ChIJna6a-U_vrRQRanDtItdmAVI,4.9,https://andallaktika.gr/
+Nedelino,Chs Parts,"Smirnis 6, Komotini 691 32, Greece",Not available,+302531027373,ChIJz5AuA6furRQR6CT-bwYWtt0,4.9,https://www.chsparts.gr/
+Nedelino,Memetsik Ekrem,"I. Sismanoglou 84, Komotini 691 00, Greece",Not available,+302531023211,ChIJ46RzhpzurRQRfQnwzsrs4Wo,4.7,http://elastika-ekrem.gr/
+Nedelino,"Ελαστικά Βουνίδης ''Vounidis Tyres"" (Βουλκανιζατέρ)","Merarchias Serron, Komotini 691 00, Greece",Not available,+306980963186,ChIJIwPCbG3prRQRm3dR8-yLtUY,5,https://www.facebook.com/VounidisTyres/
+Nedelino,"Lymperidi, Bros, & Co O.E.""Moto Rider""","Mark. Mpotsari 68, Komotini 691 00, Greece",Not available,+302531035321,ChIJL4Bw4qburRQR5FZeHjOZJJY,4.4,http://www.motorider.gr/
+Nikopol,GSM Service&Consignatie Marius Caracal,"Bloc A18, Strada Antonius Caracalla, Olt 235200, Romania",Not available,+40764576259,ChIJT0M48y_hrEARZoIbypXCpa4,4.5,https://www.facebook.com/lucretia.popescu.5011
+Nikopol,"NEDY GSM - Telefoane, reparatii & accesorii","Strada Antonius Caracalla 15, Caracal 235200, Romania",Not available,+40721107100,ChIJM_Oox7LhrEAR8Ir3I-Lvabw,4.8,https://www.nedy.ro/
+Nikopol,Flanco Smart Discounter Caracal,"Complex Comercial Central, Piața Victoriei 21, Caracal 235200, Romania",Not available,+40249516444,ChIJOcx3f_zgrEARtyfZq58Op4M,4.1,https://www.flanco.ro/
+Nikopol,Flanco,"Bloc L3-L4, parter, Strada Rahovei, Roșiori de Vede 145100, Romania",Not available,+40247465911,ChIJt-WznAWurUARbltXznIS3ks,3.8,https://www.flanco.ro/
+Nikopol,Flanco Smart Discounter Rosiori de Vede Lidl,"Strada Carpați 132, Roșiori de Vede 145100, Romania",Not available,+40247708850,ChIJATIusa6vrUARlS2ioFrSbAs,3.8,http://www.flanco.ro/
+Nikopol,Altex Caracal Retail Park,"Strada Dragoș Vodă 2E, Caracal 235200, Romania",Not available,+40741060607,ChIJC_NQKwDhrEARXhNK4cuu-co,5,https://altex.ro/
+Nikopol,Altex Alexandria,"str. Bucuresti, nr. 166, langa Kaufland, Alexandria 310150, Romania",Not available,+40247421016,ChIJyxddfZ_NrUARHyM8vrCgtX4,4.1,https://altex.ro/
+Kresna,AB Novoselski,"Boulevard Goce Delchev 56, Strumicë 2400, North Macedonia",2400,+38934345981,ChIJJU8ESmj_qRQR3gAb-okqYgc,4.7,https://ab-novoselski.com/
+Kresna,Tajfun Avto Delovi,"Gotse Delcev 53, Strumicë 2400, North Macedonia",2400,+38970214853,ChIJLW2tQj7_qRQRI4K8mGjQlGI,5,Not available
+Kresna,Авто делови AutoCentar.MK,"Industriska Zona Sever BB MK, Strumicë 2400, North Macedonia",2400,+38934528564,ChIJH9Cx1rv_qRQRBP0618WvOSc,4.7,https://www.autocentar.mk/
+Kresna,Anhoch Strumica,"Leninova, Strumica, North Macedonia",Not available,+38934341505,ChIJK-UKuT_-qRQR5QJvgYNuI10,4.7,http://anhoch.com/
+Kresna,Tehnomarket Strumica,"Kliment Ohridski St 180, 2400, Strumicë, North Macedonia",2400,+38934359569,ChIJcdAerzj-qRQRi0Dh3MJccms,4.4,https://tehnomarket.com.mk/
+Hadzhidimovo,TECH-BRAIN,"Meg. Alexandrou, Ag. Athanasios 663 00, Greece",Not available,+302521066060,ChIJEdMCQaiurhQR-zZAhjrzZrU,4.4,http://www.techbrain.gr/
+Hadzhidimovo,TERZIDIS IKE HEATING-COOLING,"Anatolikis Thrakis 20, Serres 621 24, Greece",Not available,+302321022581,ChIJk000JvJxqRQRNU--28Wdtfo,4.6,http://www.terzidisenergy.gr/
+Hadzhidimovo,TERABYTE ΣΑΒΒΑΙΔΗΣ ΙΩΑΝΝΗΣ,"Redestou, Serres 621 23, Greece",Not available,+302321020099,ChIJ-RXNS_NxqRQRTagdoqFaGds,4.8,https://www.facebook.com/TerabyteSerres/
+Hadzhidimovo,ΦΡΑΝΤΖΕΣΚΟΣ ΕΜΜΑΝΟΥΗΛ,"Merarchias 73, Serres 621 25, Greece",Not available,+302321059000,ChIJ6cXCMIpxqRQRJ47YlaXhpmA,4.1,Not available
+Hadzhidimovo,MotoAction Fotakopoulos-ΦΩΤΑΚΟΠΟΥΛΟΣ ΒΑΣΙΛΗΣ,"Dimogeronton 6, Serres 621 24, Greece",Not available,+302321304304,ChIJX58eXV9xqRQRUIOoih9LkDg,5,Not available
+Hadzhidimovo,Moto Gaitantzis,"Kon/nou Karamanli 47, Lefkonas 621 00, Greece",Not available,+302321305572,ChIJ-5EOwndxqRQRr9BqAZuwlnU,5,Not available
+Hadzhidimovo,Φανοποιία Ράδος,"Florinis, Serres 621 24, Greece",Not available,+302321037407,ChIJEwO1jxtyqRQRboSJLf9vhgg,4.9,http://radosserres.blogspot.gr/
+Hadzhidimovo,INFO SERRES Γ. ΤΣΑΚΙΡΔΑΗΣ & ΣΥΝΕΡΓΑΤΕΣ Ο.Ε.,"Dimosthenous Floria 8, Serres 621 23, Greece",Not available,+302321025035,ChIJgWz0zIxxqRQRIHNbXNSFfH8,4.7,Not available
+Hadzhidimovo,ΥΙΟΙ ΧΡΗΣΤΟΥ ΠΑΝΤΖΑΡΗ ΟΕ DEUTZ-FAHR -SAME,"Νέα Περιμετρική Οδός Σερρών & Τέρμα 62100, Par. Doganis, Serres 621 25, Greece",62100,+302321058405,ChIJ18lDidJzqRQRqXwwKx7z05I,4.9,http://deutz-hellas.gr/
+Tran,IV Mobil,"Makedonska 3/3, Vranje 17000, Serbia",17000,+381665006665,ChIJya29bIMfVRMR9H12raSTCHA,4.2,Not available
+Tran,ALKON Kompjuteri,"ul. Narodna Revolucija br.92, Kumanovo 1300, North Macedonia",1300,+38978428258,ChIJE4yn8zJOVBMRj4elznWWEoE,4.7,Not available
+Tran,Cool Computers,"Srpskih Vladara 66, Surdulica 17530, Serbia",17530,Notavailable,ChIJZXdpZ-E2VRMR_VtGDPJ56nw,5,Not available
+Tran,SoftMak Computers,"Mosha Pijade 21, Kumanovo, North Macedonia",Not available,+38931437333,ChIJ38GaWS5OVBMRwtpDxlqetOs,4.7,http://www.softmak.com.mk/
+Tran,"UZPTR """"PC Land TaLa"" - radnja za prodaju i servis računara i računarske opreme","Vladičin Han, Serbia",Not available,+38163478948,ChIJ8Q3ZGjoxVRMReHVxzeHq8ng,5,Not available
+Zemen,Media Design,"P5RV+P2F, Boris Kidric, Komuna e Shtipit 2000, North Macedonia",2000,+38932387992,ChIJA-zoPirdVRMRAkPrlUQQe7w,4.7,http://www.mediadizajn.mk/
+Ahtopol,"EDİRNE AKÜ (Mutlu Akü, Varta Akü, İnci Akü, Ucuz Akü)","istasyon mahallesi, yeni, Sanayi Sitesi 29. Sk. No:8, 22200 Edirne Merkez/Edirne, Türkiye",22200,+905446244029,ChIJ4QWP3nAvsxQRH37IRlUX_6w,5,Not available
+Brusartsi,"Mima Mobile - servis mobilnih telefona, prodaja mobilnih telefona i oprema za mobilne telefone","Ulaz kod Kalče, Podzemni Prolaz Lokal 1, Ниш 18000, Serbia",18000,+381628741015,ChIJdxuSMlOxVUcREos9q7jxSxY,5,https://mimamobile.rs/
+Brusartsi,Proelectronic,"Bulevar Nemanjića 16, Niš 18000, Serbia",18000,+381184516204,ChIJBdDhQMewVUcRojCYJAhVBn8,4.7,http://www.proelectronic.rs/
+Brusartsi,Vip Virtikom,"Vojvode Vuka 13, Niš, Serbia",Not available,+38118526044,ChIJo7bwTrewVUcRCiJIeV-cfxM,4.7,http://www.virtikom.com/
+Brusartsi,Tehnomanija,"Majakovskog BB, Niš 18000, Serbia",18000,+381113713713,ChIJf1S0vYuwVUcRYufTPjYkyCs,4,https://www.tehnomanija.rs/?utm_source=google&utm_medium=mapa&utm_campaign=google+my+business&utm_term=tm67&utm_content=gmb+listing
+Brusartsi,Game Box,"Dušanova 47, Niš, Serbia",Not available,+38118514666,ChIJJ9btkrCwVUcR4BczNrYHrXQ,4.7,http://www.gamebox.co.rs/
+Brusartsi,Jakov Sistem d.o.o.,"lokal 69 TPC Zona 3, Bulevar Nemanjića 25a, Niš 18000, Serbia",18000,+381184155222,ChIJXwD-YcCwVUcRgQpnqVOjs34,4.4,https://jakov.rs/
+Brusartsi,KLIKLAK,"lamela E1, Matejevački put 36, Niš, Serbia",Not available,+381184156677,ChIJOYclvdqwVUcR8n23FaGe_QY,4.3,https://www.kliklak.rs/
+Brusartsi,Akumulator Plus,"Donja Vrezina RS 18000, Knjaževačka 42, Niš, Serbia",18000,+38118211700,ChIJg6lE9f6wVUcRyP270wZDgx4,4.6,Not available

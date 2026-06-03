@@ -1,0 +1,613 @@
+City,Name,Address,ZIP Code,Phone,Place ID,User Rating,Website
+Assens,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Assens,Fixyphone,"Vestergade 33 D, 7100 Vejle, Denmark",7100,+45 30 69 10 10,ChIJTScUf06CTEYR_5KMa0iivVc,4.4,Not available
+Assens,Telefonfixer,"Torvet 8F, 6100 Haderslev, Denmark",6100,+45 71 74 74 29,ChIJ86ALJQ-vTEYRtJ3VhP7W3_s,4.0,https://telefonfixer.dk/
+Assens,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Assens,ITServices,"Albuen 2 A, 6000 Kolding, Denmark",6000,+45 75 53 44 80,ChIJJes2X3efTEYRH6jxL58fbFc,3.1,http://itservices.nu/
+Assens,PC Kabinettet,"Lundevej 1 A, 5700 Svendborg, Denmark",5700,+45 62 80 07 72,ChIJmauYdBMzTUYRQMyQtW10UWU,4.3,https://www.pc-kabinettet.dk/
+Assens,Easy Phone Repair Haderslev,"Storegade 20, 6100 Haderslev, Denmark",6100,+45 31 33 31 81,ChIJu35swuOuTEYRGo7IQJZ0dzw,4.2,http://www.easyphonerepair.dk/
+Assens,Easy Phone Repair Åbenrå,"Storegade 8, 6200 Aabenraa, Denmark",6200,+45 31 49 25 56,ChIJI8-VNtdTs0cRiUdjsbn9ako,4.0,http://www.easyphonerepair.dk/
+Assens,Wessel IT,"Herregårdscentret 5, st, 5600 Faaborg, Denmark",5600,+45 52 24 79 92,ChIJiUVYm2rTTEYRVVdzVtrtN9w,5.0,https://wessel-it.dk/
+Assens,BAUHAUS,"Augustenborg Landevej 15, 6400 Sønderborg, Denmark",6400,+45 86 26 06 06,ChIJ8_zXjt83s0cR_AkJYV6inB4,4.2,https://www.bauhaus.dk/varehus/soenderborg?utm_medium=organic&utm_source=google&utm_campaign=googlemybusiness-tilst&utm_content=website
+Kerteminde,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Kerteminde,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Kerteminde,PC Kabinettet,"Lundevej 1 A, 5700 Svendborg, Denmark",5700,+45 62 80 07 72,ChIJmauYdBMzTUYRQMyQtW10UWU,4.3,https://www.pc-kabinettet.dk/
+Bellinge,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Bellinge,Fixyphone,"Vestergade 33 D, 7100 Vejle, Denmark",7100,+45 30 69 10 10,ChIJTScUf06CTEYR_5KMa0iivVc,4.4,Not available
+Bellinge,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Bellinge,PC Kabinettet,"Lundevej 1 A, 5700 Svendborg, Denmark",5700,+45 62 80 07 72,ChIJmauYdBMzTUYRQMyQtW10UWU,4.3,https://www.pc-kabinettet.dk/
+Bellinge,Wessel IT,"Herregårdscentret 5, st, 5600 Faaborg, Denmark",5600,+45 52 24 79 92,ChIJiUVYm2rTTEYRVVdzVtrtN9w,5.0,https://wessel-it.dk/
+Bellinge,BAUHAUS,"Augustenborg Landevej 15, 6400 Sønderborg, Denmark",6400,+45 86 26 06 06,ChIJ8_zXjt83s0cR_AkJYV6inB4,4.2,https://www.bauhaus.dk/varehus/soenderborg?utm_medium=organic&utm_source=google&utm_campaign=googlemybusiness-tilst&utm_content=website
+Hellebæk,Bredgade14,"Bredgade 14, 1260 København, Denmark",1260,+45 22 22 12 21,ChIJV0uqdBhTUkYRbatrM4hq1fo,4.9,https://centrumreparation.dk/butikker-centrumreparation/bredgade-14/
+Hellebæk,"iPhone reparation København - Telerepair | PC, Mobil og tablet reparation","Fiolstræde 40, 1171 København, Denmark",1171,+45 70 60 55 90,ChIJP3QmuXRTUkYRRL5j1A1jyM4,4.8,https://www.telerepair.dk/butik/iphone-reparation-koebenhavn-k
+Hellebæk,iPhone Reparation Vesterbrogade - SaveMyPhone,"Vesterbrogade 77, 1620 København, Denmark",1620,+45 25 44 55 44,ChIJY02wQllTUkYR7IsbVxEHqxY,4.9,http://www.save-my-phone.dk/
+Hellebæk,"iPhone reparation - Telerepair København Købmagergade på Strøget | PC, Mobil og tablet reparation","Købmagergade 59, 1150 København, Denmark",1150,Not available,ChIJvU4EaOZTUkYRRx60xi_tExM,4.7,https://telerepair.dk/butik/iphone-reparation-kobmagergade/
+Hellebæk,Telerepair,"Amagerbrogade 28, 2300 København, Denmark",2300,+45 70 60 55 90,ChIJ64LPRX5TUkYRhNSjc2G-_7c,4.7,https://telerepair.dk/butik/iphone-reparation-amager/
+Hellebæk,TopFone,"Egedal Centret 55, 3660 Stenløse, Denmark",3660,+45 22 66 66 69,ChIJ43pahlBdUkYRqmdh71jAy9I,4.8,https://topfone.dk/
+Hellebæk,Green.dk Østerbro - Brugte iPhones til gode priser,"Østerbrogade 140, 2100 København, Denmark",2100,+45 51 51 15 11,ChIJt_mfZ0lTUkYRlolmrAixTck,4.8,https://www.green.dk/
+Hellebæk,iPhone Reparation Østerbro - Telefone.dk,"Østerbrogade 134, 2100 København Ø, Denmark",2100,+45 50 65 46 59,ChIJCSHE2_BTUkYRhkiciQrRZRs,4.9,https://telefone.dk/
+Hellebæk,Phone2u Telefon Reparationer i Butik og udkørende reparationer,"Toftegårds Allé 45, 2500 København, Denmark",2500,+45 71 44 44 59,ChIJ04aUJQtTUkYRViu_ATQX60s,4.9,http://www.phone2u.dk/
+Hellebæk,iPhonespecialisten.dk,"Nørrebrogade 11, 2200 København, Denmark",2200,+45 50 88 33 11,ChIJn6ihOQdTUkYR_l_j7Djx8QE,4.9,https://www.iphonespecialisten.dk/
+Hellebæk,ITServices Hvidovre,"Strandmarksvej 18, 2650 Hvidovre, Denmark",2650,+45 75 53 44 80,ChIJczrVGqJVUkYREBqR3G7QKcI,4.4,https://www.itservices.nu/
+Hellebæk,SaveMyPhone,"Lyngby Hovedgade 57D, 2800 Kongens Lyngby, Denmark",2800,+45 70 34 56 03,ChIJ2wy1z2xOUkYRZDCKIfTG2yE,4.9,http://www.fixphone.dk/
+Hellebæk,"Mobile & PC Repair Specialist, ITSMARTSOLUTIONS.DK","Thorsgade 2, kl, 2200 København N, Denmark",2200,+45 71 48 44 47,ChIJ_-cANa1TUkYRi7Mgz6LsI6E,4.8,http://www.itsmartsolutions.dk/
+Hellebæk,RepairMe - iPhone og mobil reparation København,"Åboulevard 80, st, 2200 København, Denmark",2200,+45 71 74 11 70,ChIJbzL2L59TUkYRHV_-Yq5lh3M,5.0,https://www.repairme.dk/
+Hellebæk,Telerepair,"Lyngby Hovedgade 44A, 2800 Kongens Lyngby, Denmark",2800,+45 70 60 55 90,ChIJKTifETZPUkYRyMv2FPHjL9w,5.0,https://www.telerepair.dk/butik/iphone-reparation-lyngby
+Hellebæk,"iPhone reparation Frederiksberg - Telerepair | PC, Mobil og tablet reparation","Falkoner Alle 22, 2000 Frederiksberg, Denmark",2000,+45 70 60 55 90,ChIJ-42xfbtTUkYR5Un8sFoubRE,4.6,https://www.telerepair.dk/butik/iphone-reparation-frederiksberg
+Hellebæk,PC Service Center,"Nordre Frihavnsgade 32, 2100 København Ø, Denmark",2100,+45 70 23 23 36,ChIJk4uaNOVSUkYRjcqS9QlhFZg,4.5,https://pcservicecenter.dk/
+Hellebæk,iPhone Reparation Vesterbro - Telerepair,"Istedgade 108, 1650 København V, Denmark",1650,+45 70 60 55 90,ChIJNZz3MlBTUkYRDJLnYSCCYvk,4.9,https://www.telerepair.dk/butik/iphone-reparation-vesterbro
+Hellebæk,MiPhone Stenløse - iPhone og iPad reparation,"hos Fotohuset Click, Egedal Centret 46, 3660 Stenløse, Denmark",3660,+45 70 22 00 10,ChIJBbXsrzFdUkYRm6Lf-OJ4dPI,3.3,https://miphone.dk/reparation-af-iphone-og-ipad-stenlose/
+Hellebæk,Tele Vesterbro,"Vesterbrogade 90, 1620 Vesterbro, Denmark",1620,+45 33 25 55 55,ChIJcxo1_59TUkYRz406YaEeAp4,4.3,http://www.televesterbro.dk/
+Hellebæk,Mobilrepair Aps,"Stengade 7, 3000 Helsingør, Denmark",3000,+45 60 95 51 91,ChIJRdbdGhcxUkYRrNnIyOeHCh0,4.1,https://www.mobilrepair.dk/
+Hellebæk,iPhone og MacBook Reparation Hellerup - Telefone.dk,"Strandvejen 161, 2900 Hellerup, Denmark",2900,+45 50 65 46 59,ChIJsYB52btTUkYR64Bd2xB1OdE,5.0,https://www.telefone.dk/
+Hellebæk,Phone Update,"Jægersborg Alle 28, 2920 Charlottenlund, Denmark",2920,+45 32 12 05 55,ChIJQ1HVIJFNUkYRVTRsIKNaRmE,4.1,Not available
+Hellebæk,Phonerepublik,"Tagensvej 41, 2200 København N, Denmark",2200,+45 35 85 35 99,ChIJ1QgaYUhTUkYR1lnOyDiCsSc,4.7,https://phonerepublik.dk/
+Hellebæk,Mentech Glostrup A/S,"Hovedvejen 9, 2600 Glostrup, Denmark",2600,+45 70 22 29 99,ChIJb2g2WipRUkYRR2eTnUo8694,4.5,http://www.mentech.dk/
+Hellebæk,GETITFIXED,"Holsteinsgade 6, 2100 København Ø, Denmark",2100,+45 61 51 55 45,ChIJATTHl-RSUkYROUdrieNJe-I,4.5,https://getitfixed.dk/?utm_source=GMB+&utm_medium=organisk
+Hellebæk,Pcupdate,"Amagerbrogade 109, 2300 København S, Denmark",2300,+45 35 35 36 34,ChIJEUsLAk1TUkYRXyjVZfafaZU,4.7,https://www.pcupdate.dk/
+Hellebæk,"iPhone reparation Hørsholm - Telerepair | PC, Mobil og tablet reparation","Hovedgaden 37A, 2970 Hørsholm, Denmark",2970,+45 70 60 55 90,ChIJEUJJL_hIUkYRgA0CqIoJFsw,4.6,https://www.telerepair.dk/butik/iphone-reparation-horsholm
+Hellebæk,bestrep,"Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 70 22 00 10,ChIJz0-QruVRUkYRvuZep-hS0Ms,0.0,https://bestrep.dk/
+Hellebæk,"Macreparation.dk | Reparation & opgradering af MacBook, iMac & Mac mini","Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 71 74 17 37,ChIJB4kVHNJRUkYRM4M2CbWuUrs,5.0,http://macreparation.dk/
+Hellebæk,"Adam Repair iPhone, iPad, Huawei, Samsung, Oneplus & Xiaomi Reparationer","Toftegårds Allé 24, St TV, 2500 Valby, Denmark",2500,+45 93 20 00 33,ChIJX3UtP2VTUkYRAlEUnXSK_bA,4.9,http://adamrepair.dk/
+Hellebæk,Super Mac Service,"Ved Klosteret 12, ST 2, 2100 Østerbro, Denmark",2100,+45 32 96 13 30,ChIJozWo10hTUkYRJSvIZcjQF1I,4.8,https://www.supermacservice.dk/
+Hellebæk,PC Service Center Hellerup,"Bernstorffsvej 82, 2900 Hellerup, Denmark",2900,+45 70 23 23 36,ChIJ1SCdpXZSUkYRLmpi9rYKvvU,4.4,https://pcservicecenter.dk/
+Hellebæk,Macmo,"Amagerbrogade 156, 2300 København, Denmark",2300,+45 50 20 40 00,ChIJ99IYcOKrU0YRVOR_l3__TpY,5.0,https://www.macmo.dk/
+Hellebæk,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Hellebæk,Speedy Phone Fix – Mobilreparation i Lund.,"Företagsvägen 10, 227 61 Lund, Sweden",Not available,+46 70 012 23 33,ChIJo3JH6HC9U0YRHen_M2Tf_Uw,4.1,http://www.speedyphonefix.net/
+Hellebæk,Smartfix.dk,"Falkoner Alle 37, 2000 Frederiksberg, Denmark",2000,+45 93 98 94 88,ChIJN-cK5bpTUkYRTl4fxQVDMrM,4.8,http://smartfix.dk/
+Hellebæk,PCIT Service,"Finsensvej 8, 2000 Frederiksberg, Denmark",2000,+45 32 52 07 86,ChIJ_7_3rsBTUkYRl1QRCvkcyRE,4.1,https://pcit.dk/
+Hellebæk,Elektronik Verden,"Nørrebrogade 223, 2200 København, Denmark",2200,+45 81 19 06 56,ChIJw1JnXkxSUkYRTimWUUIkrhU,4.5,Not available
+Maribo,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Maribo,Pc Fone ApS,"Østergågade 18, St TV، 4800 Nykøbing Falster, Denmark",4800,+45 40 80 48 00,ChIJW0NTFwoxrUcRi2hCFcxz9Jw,4.8,https://www.pcfone.dk/
+Nibe,iPhonedoc.dk - iPhone Reparation Nykøbing Mors,"Raadhustorvet 2, 7900 Nykøbing Mors, Denmark",7900,+45 81 90 55 00,ChIJwWT_ryZ4SUYRRHd5XfyP3eI,4.7,https://www.iphonedoc.dk/
+Munkebo,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Munkebo,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Munkebo,PC Kabinettet,"Lundevej 1 A, 5700 Svendborg, Denmark",5700,+45 62 80 07 72,ChIJmauYdBMzTUYRQMyQtW10UWU,4.3,https://www.pc-kabinettet.dk/
+Tune,Bredgade14,"Bredgade 14, 1260 København, Denmark",1260,+45 22 22 12 21,ChIJV0uqdBhTUkYRbatrM4hq1fo,4.9,https://centrumreparation.dk/butikker-centrumreparation/bredgade-14/
+Tune,"iPhone reparation København - Telerepair | PC, Mobil og tablet reparation","Fiolstræde 40, 1171 København, Denmark",1171,+45 70 60 55 90,ChIJP3QmuXRTUkYRRL5j1A1jyM4,4.8,https://www.telerepair.dk/butik/iphone-reparation-koebenhavn-k
+Tune,iPhone Reparation Vesterbrogade - SaveMyPhone,"Vesterbrogade 77, 1620 København, Denmark",1620,+45 25 44 55 44,ChIJY02wQllTUkYR7IsbVxEHqxY,4.9,http://www.save-my-phone.dk/
+Tune,"iPhone reparation - Telerepair København Købmagergade på Strøget | PC, Mobil og tablet reparation","Købmagergade 59, 1150 København, Denmark",1150,Not available,ChIJvU4EaOZTUkYRRx60xi_tExM,4.7,https://telerepair.dk/butik/iphone-reparation-kobmagergade/
+Tune,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Tune,Telerepair,"Amagerbrogade 28, 2300 København, Denmark",2300,+45 70 60 55 90,ChIJ64LPRX5TUkYRhNSjc2G-_7c,4.7,https://telerepair.dk/butik/iphone-reparation-amager/
+Tune,TopFone,"Egedal Centret 55, 3660 Stenløse, Denmark",3660,+45 22 66 66 69,ChIJ43pahlBdUkYRqmdh71jAy9I,4.8,https://topfone.dk/
+Tune,Green.dk Østerbro - Brugte iPhones til gode priser,"Østerbrogade 140, 2100 København, Denmark",2100,+45 51 51 15 11,ChIJt_mfZ0lTUkYRlolmrAixTck,4.8,https://www.green.dk/
+Tune,iPhone Reparation Østerbro - Telefone.dk,"Østerbrogade 134, 2100 København Ø, Denmark",2100,+45 50 65 46 59,ChIJCSHE2_BTUkYRhkiciQrRZRs,4.9,https://telefone.dk/
+Tune,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Tune,Phone2u Telefon Reparationer i Butik og udkørende reparationer,"Toftegårds Allé 45, 2500 København, Denmark",2500,+45 71 44 44 59,ChIJ04aUJQtTUkYRViu_ATQX60s,4.9,http://www.phone2u.dk/
+Tune,iPhonespecialisten.dk,"Nørrebrogade 11, 2200 København, Denmark",2200,+45 50 88 33 11,ChIJn6ihOQdTUkYR_l_j7Djx8QE,4.9,https://www.iphonespecialisten.dk/
+Tune,FixPhone Køge,"Torvet 18, st th, 4600 Køge, Denmark",4600,+45 70 34 56 03,ChIJWWq44EzxUkYRX4rK9kdswds,5.0,http://www.fixphone.dk/
+Tune,ITServices Hvidovre,"Strandmarksvej 18, 2650 Hvidovre, Denmark",2650,+45 75 53 44 80,ChIJczrVGqJVUkYREBqR3G7QKcI,4.4,https://www.itservices.nu/
+Tune,SaveMyPhone,"Lyngby Hovedgade 57D, 2800 Kongens Lyngby, Denmark",2800,+45 70 34 56 03,ChIJ2wy1z2xOUkYRZDCKIfTG2yE,4.9,http://www.fixphone.dk/
+Tune,"Mobile & PC Repair Specialist, ITSMARTSOLUTIONS.DK","Thorsgade 2, kl, 2200 København N, Denmark",2200,+45 71 48 44 47,ChIJ_-cANa1TUkYRi7Mgz6LsI6E,4.8,http://www.itsmartsolutions.dk/
+Tune,RepairMe - iPhone og mobil reparation København,"Åboulevard 80, st, 2200 København, Denmark",2200,+45 71 74 11 70,ChIJbzL2L59TUkYRHV_-Yq5lh3M,5.0,https://www.repairme.dk/
+Tune,Telerepair,"Lyngby Hovedgade 44A, 2800 Kongens Lyngby, Denmark",2800,+45 70 60 55 90,ChIJKTifETZPUkYRyMv2FPHjL9w,5.0,https://www.telerepair.dk/butik/iphone-reparation-lyngby
+Tune,"iPhone reparation Frederiksberg - Telerepair | PC, Mobil og tablet reparation","Falkoner Alle 22, 2000 Frederiksberg, Denmark",2000,+45 70 60 55 90,ChIJ-42xfbtTUkYR5Un8sFoubRE,4.6,https://www.telerepair.dk/butik/iphone-reparation-frederiksberg
+Tune,PC Service Center,"Nordre Frihavnsgade 32, 2100 København Ø, Denmark",2100,+45 70 23 23 36,ChIJk4uaNOVSUkYRjcqS9QlhFZg,4.5,https://pcservicecenter.dk/
+Tune,iPhone Reparation Vesterbro - Telerepair,"Istedgade 108, 1650 København V, Denmark",1650,+45 70 60 55 90,ChIJNZz3MlBTUkYRDJLnYSCCYvk,4.9,https://www.telerepair.dk/butik/iphone-reparation-vesterbro
+Tune,MiPhone Stenløse - iPhone og iPad reparation,"hos Fotohuset Click, Egedal Centret 46, 3660 Stenløse, Denmark",3660,+45 70 22 00 10,ChIJBbXsrzFdUkYRm6Lf-OJ4dPI,3.3,https://miphone.dk/reparation-af-iphone-og-ipad-stenlose/
+Tune,Tele Vesterbro,"Vesterbrogade 90, 1620 Vesterbro, Denmark",1620,+45 33 25 55 55,ChIJcxo1_59TUkYRz406YaEeAp4,4.3,http://www.televesterbro.dk/
+Tune,iPhone og MacBook Reparation Hellerup - Telefone.dk,"Strandvejen 161, 2900 Hellerup, Denmark",2900,+45 50 65 46 59,ChIJsYB52btTUkYR64Bd2xB1OdE,5.0,https://www.telefone.dk/
+Tune,"Macreparation.dk | Reparation & opgradering af MacBook, iMac & Mac mini","Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 71 74 17 37,ChIJB4kVHNJRUkYRM4M2CbWuUrs,5.0,http://macreparation.dk/
+Tune,Pcupdate,"Amagerbrogade 109, 2300 København S, Denmark",2300,+45 35 35 36 34,ChIJEUsLAk1TUkYRXyjVZfafaZU,4.7,https://www.pcupdate.dk/
+Tune,Mobilrepair Aps,"Stengade 7, 3000 Helsingør, Denmark",3000,+45 60 95 51 91,ChIJRdbdGhcxUkYRrNnIyOeHCh0,4.1,https://www.mobilrepair.dk/
+Tune,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Tune,Phonerepublik,"Tagensvej 41, 2200 København N, Denmark",2200,+45 35 85 35 99,ChIJ1QgaYUhTUkYR1lnOyDiCsSc,4.7,https://phonerepublik.dk/
+Tune,bestrep,"Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 70 22 00 10,ChIJz0-QruVRUkYRvuZep-hS0Ms,0.0,https://bestrep.dk/
+Tune,"iPhone reparation Hørsholm - Telerepair | PC, Mobil og tablet reparation","Hovedgaden 37A, 2970 Hørsholm, Denmark",2970,+45 70 60 55 90,ChIJEUJJL_hIUkYRgA0CqIoJFsw,4.6,https://www.telerepair.dk/butik/iphone-reparation-horsholm
+Tune,Macmo,"Amagerbrogade 156, 2300 København, Denmark",2300,+45 50 20 40 00,ChIJ99IYcOKrU0YRVOR_l3__TpY,5.0,https://www.macmo.dk/
+Tune,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Tune,Super Mac Service,"Ved Klosteret 12, ST 2, 2100 Østerbro, Denmark",2100,+45 32 96 13 30,ChIJozWo10hTUkYRJSvIZcjQF1I,4.8,https://www.supermacservice.dk/
+Tune,PC Service Center Hellerup,"Bernstorffsvej 82, 2900 Hellerup, Denmark",2900,+45 70 23 23 36,ChIJ1SCdpXZSUkYRLmpi9rYKvvU,4.4,https://pcservicecenter.dk/
+Tune,Mentech Glostrup A/S,"Hovedvejen 9, 2600 Glostrup, Denmark",2600,+45 70 22 29 99,ChIJb2g2WipRUkYRR2eTnUo8694,4.5,http://www.mentech.dk/
+Tune,Phone Update,"Jægersborg Alle 28, 2920 Charlottenlund, Denmark",2920,+45 32 12 05 55,ChIJQ1HVIJFNUkYRVTRsIKNaRmE,4.1,Not available
+Tune,"Adam Repair iPhone, iPad, Huawei, Samsung, Oneplus & Xiaomi Reparationer","Toftegårds Allé 24, St TV, 2500 Valby, Denmark",2500,+45 93 20 00 33,ChIJX3UtP2VTUkYRAlEUnXSK_bA,4.9,http://adamrepair.dk/
+Tune,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Tune,GETITFIXED,"Holsteinsgade 6, 2100 København Ø, Denmark",2100,+45 61 51 55 45,ChIJATTHl-RSUkYROUdrieNJe-I,4.5,https://getitfixed.dk/?utm_source=GMB+&utm_medium=organisk
+Tune,Elektronik Verden,"Nørrebrogade 223, 2200 København, Denmark",2200,+45 81 19 06 56,ChIJw1JnXkxSUkYRTimWUUIkrhU,4.5,Not available
+Tune,Smartfix.dk,"Falkoner Alle 37, 2000 Frederiksberg, Denmark",2000,+45 93 98 94 88,ChIJN-cK5bpTUkYRTl4fxQVDMrM,4.8,http://smartfix.dk/
+Tune,PCIT Service,"Finsensvej 8, 2000 Frederiksberg, Denmark",2000,+45 32 52 07 86,ChIJ_7_3rsBTUkYRl1QRCvkcyRE,4.1,https://pcit.dk/
+Tune,Computersalg Online MEGA store,"Pick-up point, Tinvej 7, 4100 Ringsted, Denmark",4100,Not available,ChIJL7vKznn0UkYRMORkewDx0zo,4.5,https://www.computersalg.dk/
+Tune,iPhone reparationer Ringsted - MobileFixer,"Nørregade 23, 4100 Ringsted, Denmark",4100,+45 30 86 83 83,ChIJrZjk-GiRUkYRF6CZs4SZvnY,3.9,http://mobilefixer.dk/
+Otterup,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Otterup,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Otterup,Wessel IT,"Herregårdscentret 5, st, 5600 Faaborg, Denmark",5600,+45 52 24 79 92,ChIJiUVYm2rTTEYRVVdzVtrtN9w,5.0,https://wessel-it.dk/
+Kjellerup,TelefonXperten,"Bredgade 28, 7400 Herning, Denmark",7400,+45 25 52 74 00,ChIJk18_cgC7S0YRGJ43Ae3qknc,5.0,https://telefonxperten.dk/
+Kjellerup,"iHero Herning - iPad, iPhone, Android, PC og Mac Reparation","Bredgade 45, 7400 Herning, Denmark",7400,+45 28 23 91 94,ChIJRyoSsvq7S0YRitgHsIec6JQ,4.0,http://www.ihero.dk/
+Kjellerup,"FixByDrive - iPhone, iPad, MacBook og Android reparationer","Bredgade 41, 7400 Herning, Denmark",7400,+45 93 10 98 99,ChIJJaOC1pm5S0YR2JFZNuG4RqQ,4.7,http://www.fixbydrive.dk/
+Kjellerup,FastFix - iPhone / iPad / Mac Repair,"Frederiks Allé 136, st, 8000 Aarhus, Denmark",8000,+45 42 42 07 18,ChIJdTEqU_M_TEYR-R0iLiPjLFk,4.8,https://fastfix.dk/
+Kjellerup,iHero,"Ny Banegårdsgade 47, ST TV, 8000 Aarhus, Denmark",8000,+45 28 23 91 94,ChIJdSgB9JE_TEYRAwkT8V5MTCs,4.2,http://www.ihero.dk/
+Kjellerup,RepPhone,"Skelagervej 5, 11, 8200 Aarhus N, Denmark",8200,+45 51 26 26 17,ChIJoxppWOU_TEYRin4JGknjPJU,4.5,https://repphone.dk/
+Kjellerup,Mentech Aarhus A/S,"Banegårdspladsen 20, 8000 Aarhus Centrum, Denmark",8000,+45 70 22 29 99,ChIJ--QQwo0_TEYRN3aOhhFXhh8,4.2,http://www.mentech.dk/
+Kjellerup,Phone Expert Ikast,"Strøget 25, 7430 Ikast, Denmark",7430,+45 50 23 74 30,ChIJV2rzGLCVS0YRGUat1Gj9fs8,3.6,https://www.phoneexpert.dk/
+Kjellerup,iDrop,"Jernbanegade 1, 8382 Hinnerup, Denmark",8382,+45 93 93 84 74,ChIJ12XnP_0_TEYRbrKAeKkxGO8,4.9,https://idrop.dk/
+Kjellerup,PhoneGO,"Sankt Mortens Gade 1, 8900 Randers, Denmark",8900,+45 70 60 30 26,ChIJgTxJYG0dTEYR8ZVrsfdyWRo,2.3,https://phonego.dk/
+Kjellerup,Fix Master,"Nørre Allé 81, 8000 Aarhus, Denmark",8000,+45 50 90 00 60,ChIJY3YIm7E_TEYR9OGhE9cDFxE,0.0,Not available
+Kjellerup,Euronics AK Computers,"Torvald Køhlsvej 3, 8300 Odder, Denmark",8300,+45 87 80 07 09,ChIJxx3PXNFCTEYRcW9DU-3pJj8,3.7,http://www.phoneworld.dk/
+Fensmark,Bredgade14,"Bredgade 14, 1260 København, Denmark",1260,+45 22 22 12 21,ChIJV0uqdBhTUkYRbatrM4hq1fo,4.9,https://centrumreparation.dk/butikker-centrumreparation/bredgade-14/
+Fensmark,"iPhone reparation København - Telerepair | PC, Mobil og tablet reparation","Fiolstræde 40, 1171 København, Denmark",1171,+45 70 60 55 90,ChIJP3QmuXRTUkYRRL5j1A1jyM4,4.8,https://www.telerepair.dk/butik/iphone-reparation-koebenhavn-k
+Fensmark,iPhone Reparation Vesterbrogade - SaveMyPhone,"Vesterbrogade 77, 1620 København, Denmark",1620,+45 25 44 55 44,ChIJY02wQllTUkYR7IsbVxEHqxY,4.9,http://www.save-my-phone.dk/
+Fensmark,"iPhone reparation - Telerepair København Købmagergade på Strøget | PC, Mobil og tablet reparation","Købmagergade 59, 1150 København, Denmark",1150,Not available,ChIJvU4EaOZTUkYRRx60xi_tExM,4.7,https://telerepair.dk/butik/iphone-reparation-kobmagergade/
+Fensmark,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Fensmark,Green.dk Østerbro - Brugte iPhones til gode priser,"Østerbrogade 140, 2100 København, Denmark",2100,+45 51 51 15 11,ChIJt_mfZ0lTUkYRlolmrAixTck,4.8,https://www.green.dk/
+Fensmark,iPhone Reparation Østerbro - Telefone.dk,"Østerbrogade 134, 2100 København Ø, Denmark",2100,+45 50 65 46 59,ChIJCSHE2_BTUkYRhkiciQrRZRs,4.9,https://telefone.dk/
+Fensmark,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Fensmark,Phone2u Telefon Reparationer i Butik og udkørende reparationer,"Toftegårds Allé 45, 2500 København, Denmark",2500,+45 71 44 44 59,ChIJ04aUJQtTUkYRViu_ATQX60s,4.9,http://www.phone2u.dk/
+Fensmark,iPhonespecialisten.dk,"Nørrebrogade 11, 2200 København, Denmark",2200,+45 50 88 33 11,ChIJn6ihOQdTUkYR_l_j7Djx8QE,4.9,https://www.iphonespecialisten.dk/
+Fensmark,FixPhone Køge,"Torvet 18, st th, 4600 Køge, Denmark",4600,+45 70 34 56 03,ChIJWWq44EzxUkYRX4rK9kdswds,5.0,http://www.fixphone.dk/
+Fensmark,ITServices Hvidovre,"Strandmarksvej 18, 2650 Hvidovre, Denmark",2650,+45 75 53 44 80,ChIJczrVGqJVUkYREBqR3G7QKcI,4.4,https://www.itservices.nu/
+Fensmark,"Mobile & PC Repair Specialist, ITSMARTSOLUTIONS.DK","Thorsgade 2, kl, 2200 København N, Denmark",2200,+45 71 48 44 47,ChIJ_-cANa1TUkYRi7Mgz6LsI6E,4.8,http://www.itsmartsolutions.dk/
+Fensmark,RepairMe - iPhone og mobil reparation København,"Åboulevard 80, st, 2200 København, Denmark",2200,+45 71 74 11 70,ChIJbzL2L59TUkYRHV_-Yq5lh3M,5.0,https://www.repairme.dk/
+Fensmark,"iPhone reparation Frederiksberg - Telerepair | PC, Mobil og tablet reparation","Falkoner Alle 22, 2000 Frederiksberg, Denmark",2000,+45 70 60 55 90,ChIJ-42xfbtTUkYR5Un8sFoubRE,4.6,https://www.telerepair.dk/butik/iphone-reparation-frederiksberg
+Fensmark,PC Service Center,"Nordre Frihavnsgade 32, 2100 København Ø, Denmark",2100,+45 70 23 23 36,ChIJk4uaNOVSUkYRjcqS9QlhFZg,4.5,https://pcservicecenter.dk/
+Fensmark,iPhone Reparation Vesterbro - Telerepair,"Istedgade 108, 1650 København V, Denmark",1650,+45 70 60 55 90,ChIJNZz3MlBTUkYRDJLnYSCCYvk,4.9,https://www.telerepair.dk/butik/iphone-reparation-vesterbro
+Fensmark,Tele Vesterbro,"Vesterbrogade 90, 1620 Vesterbro, Denmark",1620,+45 33 25 55 55,ChIJcxo1_59TUkYRz406YaEeAp4,4.3,http://www.televesterbro.dk/
+Fensmark,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Fensmark,Phonerepublik,"Tagensvej 41, 2200 København N, Denmark",2200,+45 35 85 35 99,ChIJ1QgaYUhTUkYR1lnOyDiCsSc,4.7,https://phonerepublik.dk/
+Fensmark,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Fensmark,Super Mac Service,"Ved Klosteret 12, ST 2, 2100 Østerbro, Denmark",2100,+45 32 96 13 30,ChIJozWo10hTUkYRJSvIZcjQF1I,4.8,https://www.supermacservice.dk/
+Fensmark,Mentech Glostrup A/S,"Hovedvejen 9, 2600 Glostrup, Denmark",2600,+45 70 22 29 99,ChIJb2g2WipRUkYRR2eTnUo8694,4.5,http://www.mentech.dk/
+Fensmark,"Adam Repair iPhone, iPad, Huawei, Samsung, Oneplus & Xiaomi Reparationer","Toftegårds Allé 24, St TV, 2500 Valby, Denmark",2500,+45 93 20 00 33,ChIJX3UtP2VTUkYRAlEUnXSK_bA,4.9,http://adamrepair.dk/
+Fensmark,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Fensmark,GETITFIXED,"Holsteinsgade 6, 2100 København Ø, Denmark",2100,+45 61 51 55 45,ChIJATTHl-RSUkYROUdrieNJe-I,4.5,https://getitfixed.dk/?utm_source=GMB+&utm_medium=organisk
+Fensmark,Elektronik Verden,"Nørrebrogade 223, 2200 København, Denmark",2200,+45 81 19 06 56,ChIJw1JnXkxSUkYRTimWUUIkrhU,4.5,Not available
+Fensmark,Smartfix.dk,"Falkoner Alle 37, 2000 Frederiksberg, Denmark",2000,+45 93 98 94 88,ChIJN-cK5bpTUkYRTl4fxQVDMrM,4.8,http://smartfix.dk/
+Fensmark,PCIT Service,"Finsensvej 8, 2000 Frederiksberg, Denmark",2000,+45 32 52 07 86,ChIJ_7_3rsBTUkYRl1QRCvkcyRE,4.1,https://pcit.dk/
+Fensmark,Computersalg Online MEGA store,"Pick-up point, Tinvej 7, 4100 Ringsted, Denmark",4100,Not available,ChIJL7vKznn0UkYRMORkewDx0zo,4.5,https://www.computersalg.dk/
+Mårslet,Fixyphone,"Vestergade 33 D, 7100 Vejle, Denmark",7100,+45 30 69 10 10,ChIJTScUf06CTEYR_5KMa0iivVc,4.4,Not available
+Mårslet,FastFix - iPhone / iPad / Mac Repair,"Frederiks Allé 136, st, 8000 Aarhus, Denmark",8000,+45 42 42 07 18,ChIJdTEqU_M_TEYR-R0iLiPjLFk,4.8,https://fastfix.dk/
+Mårslet,iHero,"Ny Banegårdsgade 47, ST TV, 8000 Aarhus, Denmark",8000,+45 28 23 91 94,ChIJdSgB9JE_TEYRAwkT8V5MTCs,4.2,http://www.ihero.dk/
+Mårslet,RepPhone,"Skelagervej 5, 11, 8200 Aarhus N, Denmark",8200,+45 51 26 26 17,ChIJoxppWOU_TEYRin4JGknjPJU,4.5,https://repphone.dk/
+Mårslet,Mentech Aarhus A/S,"Banegårdspladsen 20, 8000 Aarhus Centrum, Denmark",8000,+45 70 22 29 99,ChIJ--QQwo0_TEYRN3aOhhFXhh8,4.2,http://www.mentech.dk/
+Mårslet,iDrop,"Jernbanegade 1, 8382 Hinnerup, Denmark",8382,+45 93 93 84 74,ChIJ12XnP_0_TEYRbrKAeKkxGO8,4.9,https://idrop.dk/
+Mårslet,PhoneGO,"Sankt Mortens Gade 1, 8900 Randers, Denmark",8900,+45 70 60 30 26,ChIJgTxJYG0dTEYR8ZVrsfdyWRo,2.3,https://phonego.dk/
+Mårslet,Euronics AK Computers,"Torvald Køhlsvej 3, 8300 Odder, Denmark",8300,+45 87 80 07 09,ChIJxx3PXNFCTEYRcW9DU-3pJj8,3.7,http://www.phoneworld.dk/
+Mårslet,Fix Master,"Nørre Allé 81, 8000 Aarhus, Denmark",8000,+45 50 90 00 60,ChIJY3YIm7E_TEYR9OGhE9cDFxE,0.0,Not available
+Nykøbing Sjælland,TopFone,"Egedal Centret 55, 3660 Stenløse, Denmark",3660,+45 22 66 66 69,ChIJ43pahlBdUkYRqmdh71jAy9I,4.8,https://topfone.dk/
+Nykøbing Sjælland,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Nykøbing Sjælland,"Macreparation.dk | Reparation & opgradering af MacBook, iMac & Mac mini","Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 71 74 17 37,ChIJB4kVHNJRUkYRM4M2CbWuUrs,5.0,http://macreparation.dk/
+Nykøbing Sjælland,bestrep,"Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 70 22 00 10,ChIJz0-QruVRUkYRvuZep-hS0Ms,0.0,https://bestrep.dk/
+Nykøbing Sjælland,Mentech Glostrup A/S,"Hovedvejen 9, 2600 Glostrup, Denmark",2600,+45 70 22 29 99,ChIJb2g2WipRUkYRR2eTnUo8694,4.5,http://www.mentech.dk/
+Nykøbing Sjælland,MiPhone Stenløse - iPhone og iPad reparation,"hos Fotohuset Click, Egedal Centret 46, 3660 Stenløse, Denmark",3660,+45 70 22 00 10,ChIJBbXsrzFdUkYRm6Lf-OJ4dPI,3.3,https://miphone.dk/reparation-af-iphone-og-ipad-stenlose/
+Nykøbing Sjælland,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Strøby Egede,Bredgade14,"Bredgade 14, 1260 København, Denmark",1260,+45 22 22 12 21,ChIJV0uqdBhTUkYRbatrM4hq1fo,4.9,https://centrumreparation.dk/butikker-centrumreparation/bredgade-14/
+Strøby Egede,"iPhone reparation København - Telerepair | PC, Mobil og tablet reparation","Fiolstræde 40, 1171 København, Denmark",1171,+45 70 60 55 90,ChIJP3QmuXRTUkYRRL5j1A1jyM4,4.8,https://www.telerepair.dk/butik/iphone-reparation-koebenhavn-k
+Strøby Egede,iPhone Reparation Vesterbrogade - SaveMyPhone,"Vesterbrogade 77, 1620 København, Denmark",1620,+45 25 44 55 44,ChIJY02wQllTUkYR7IsbVxEHqxY,4.9,http://www.save-my-phone.dk/
+Strøby Egede,House of solution,"Bergsgatan 6, 211 54 Malmö, Sweden",Not available,+46 40 12 10 71,ChIJ_790W1mhU0YRVcT98d9gtks,4.9,http://houseofsolution.se/
+Strøby Egede,"iPhone reparation - Telerepair København Købmagergade på Strøget | PC, Mobil og tablet reparation","Købmagergade 59, 1150 København, Denmark",1150,Not available,ChIJvU4EaOZTUkYRRx60xi_tExM,4.7,https://telerepair.dk/butik/iphone-reparation-kobmagergade/
+Strøby Egede,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Strøby Egede,Telerepair,"Amagerbrogade 28, 2300 København, Denmark",2300,+45 70 60 55 90,ChIJ64LPRX5TUkYRhNSjc2G-_7c,4.7,https://telerepair.dk/butik/iphone-reparation-amager/
+Strøby Egede,TopFone,"Egedal Centret 55, 3660 Stenløse, Denmark",3660,+45 22 66 66 69,ChIJ43pahlBdUkYRqmdh71jAy9I,4.8,https://topfone.dk/
+Strøby Egede,Green.dk Østerbro - Brugte iPhones til gode priser,"Østerbrogade 140, 2100 København, Denmark",2100,+45 51 51 15 11,ChIJt_mfZ0lTUkYRlolmrAixTck,4.8,https://www.green.dk/
+Strøby Egede,iPhone Reparation Østerbro - Telefone.dk,"Østerbrogade 134, 2100 København Ø, Denmark",2100,+45 50 65 46 59,ChIJCSHE2_BTUkYRhkiciQrRZRs,4.9,https://telefone.dk/
+Strøby Egede,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Strøby Egede,Phone2u Telefon Reparationer i Butik og udkørende reparationer,"Toftegårds Allé 45, 2500 København, Denmark",2500,+45 71 44 44 59,ChIJ04aUJQtTUkYRViu_ATQX60s,4.9,http://www.phone2u.dk/
+Strøby Egede,iPhonespecialisten.dk,"Nørrebrogade 11, 2200 København, Denmark",2200,+45 50 88 33 11,ChIJn6ihOQdTUkYR_l_j7Djx8QE,4.9,https://www.iphonespecialisten.dk/
+Strøby Egede,FixPhone Køge,"Torvet 18, st th, 4600 Køge, Denmark",4600,+45 70 34 56 03,ChIJWWq44EzxUkYRX4rK9kdswds,5.0,http://www.fixphone.dk/
+Strøby Egede,ITServices Hvidovre,"Strandmarksvej 18, 2650 Hvidovre, Denmark",2650,+45 75 53 44 80,ChIJczrVGqJVUkYREBqR3G7QKcI,4.4,https://www.itservices.nu/
+Strøby Egede,Sweden PC Phone,"Amiralsgatan 16, 211 55 Malmö, Sweden",Not available,+46 73 895 98 89,ChIJo0hQHVmhU0YRyjzhXfcDAVM,4.2,http://www.pc-phone.se/
+Strøby Egede,SaveMyPhone,"Lyngby Hovedgade 57D, 2800 Kongens Lyngby, Denmark",2800,+45 70 34 56 03,ChIJ2wy1z2xOUkYRZDCKIfTG2yE,4.9,http://www.fixphone.dk/
+Strøby Egede,"Mobile & PC Repair Specialist, ITSMARTSOLUTIONS.DK","Thorsgade 2, kl, 2200 København N, Denmark",2200,+45 71 48 44 47,ChIJ_-cANa1TUkYRi7Mgz6LsI6E,4.8,http://www.itsmartsolutions.dk/
+Strøby Egede,RepairMe - iPhone og mobil reparation København,"Åboulevard 80, st, 2200 København, Denmark",2200,+45 71 74 11 70,ChIJbzL2L59TUkYRHV_-Yq5lh3M,5.0,https://www.repairme.dk/
+Strøby Egede,Telerepair,"Lyngby Hovedgade 44A, 2800 Kongens Lyngby, Denmark",2800,+45 70 60 55 90,ChIJKTifETZPUkYRyMv2FPHjL9w,5.0,https://www.telerepair.dk/butik/iphone-reparation-lyngby
+Strøby Egede,"iPhone reparation Frederiksberg - Telerepair | PC, Mobil og tablet reparation","Falkoner Alle 22, 2000 Frederiksberg, Denmark",2000,+45 70 60 55 90,ChIJ-42xfbtTUkYR5Un8sFoubRE,4.6,https://www.telerepair.dk/butik/iphone-reparation-frederiksberg
+Strøby Egede,PC Service Center,"Nordre Frihavnsgade 32, 2100 København Ø, Denmark",2100,+45 70 23 23 36,ChIJk4uaNOVSUkYRjcqS9QlhFZg,4.5,https://pcservicecenter.dk/
+Strøby Egede,iPhone Reparation Vesterbro - Telerepair,"Istedgade 108, 1650 København V, Denmark",1650,+45 70 60 55 90,ChIJNZz3MlBTUkYRDJLnYSCCYvk,4.9,https://www.telerepair.dk/butik/iphone-reparation-vesterbro
+Strøby Egede,REPAIR N GO NORDIC,"Lilla Varvsgatan 17, 211 76 Malmö, Sweden",Not available,Not available,ChIJ6_TibRK9U0YRaBitqKeNYxc,4.8,https://repngo.se/
+Strøby Egede,MiPhone Stenløse - iPhone og iPad reparation,"hos Fotohuset Click, Egedal Centret 46, 3660 Stenløse, Denmark",3660,+45 70 22 00 10,ChIJBbXsrzFdUkYRm6Lf-OJ4dPI,3.3,https://miphone.dk/reparation-af-iphone-og-ipad-stenlose/
+Strøby Egede,Tele Vesterbro,"Vesterbrogade 90, 1620 Vesterbro, Denmark",1620,+45 33 25 55 55,ChIJcxo1_59TUkYRz406YaEeAp4,4.3,http://www.televesterbro.dk/
+Strøby Egede,iPhone og MacBook Reparation Hellerup - Telefone.dk,"Strandvejen 161, 2900 Hellerup, Denmark",2900,+45 50 65 46 59,ChIJsYB52btTUkYR64Bd2xB1OdE,5.0,https://www.telefone.dk/
+Strøby Egede,"Macreparation.dk | Reparation & opgradering af MacBook, iMac & Mac mini","Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 71 74 17 37,ChIJB4kVHNJRUkYRM4M2CbWuUrs,5.0,http://macreparation.dk/
+Strøby Egede,Pcupdate,"Amagerbrogade 109, 2300 København S, Denmark",2300,+45 35 35 36 34,ChIJEUsLAk1TUkYRXyjVZfafaZU,4.7,https://www.pcupdate.dk/
+Strøby Egede,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Strøby Egede,Phonerepublik,"Tagensvej 41, 2200 København N, Denmark",2200,+45 35 85 35 99,ChIJ1QgaYUhTUkYR1lnOyDiCsSc,4.7,https://phonerepublik.dk/
+Strøby Egede,bestrep,"Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 70 22 00 10,ChIJz0-QruVRUkYRvuZep-hS0Ms,0.0,https://bestrep.dk/
+Strøby Egede,Macmo,"Amagerbrogade 156, 2300 København, Denmark",2300,+45 50 20 40 00,ChIJ99IYcOKrU0YRVOR_l3__TpY,5.0,https://www.macmo.dk/
+Strøby Egede,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Strøby Egede,Super Mac Service,"Ved Klosteret 12, ST 2, 2100 Østerbro, Denmark",2100,+45 32 96 13 30,ChIJozWo10hTUkYRJSvIZcjQF1I,4.8,https://www.supermacservice.dk/
+Strøby Egede,PC Service Center Hellerup,"Bernstorffsvej 82, 2900 Hellerup, Denmark",2900,+45 70 23 23 36,ChIJ1SCdpXZSUkYRLmpi9rYKvvU,4.4,https://pcservicecenter.dk/
+Strøby Egede,Mentech Glostrup A/S,"Hovedvejen 9, 2600 Glostrup, Denmark",2600,+45 70 22 29 99,ChIJb2g2WipRUkYRR2eTnUo8694,4.5,http://www.mentech.dk/
+Strøby Egede,Phone Update,"Jægersborg Alle 28, 2920 Charlottenlund, Denmark",2920,+45 32 12 05 55,ChIJQ1HVIJFNUkYRVTRsIKNaRmE,4.1,Not available
+Strøby Egede,Telefonbutik Malmö - Fix iPhone - Repair mobile - used iPhone & iPad,"Fredriksbergsgatan 8, 212 11 Malmö, Sweden",Not available,+46 73 435 36 37,ChIJwQ8O5D-jU0YRSijD4c9oorQ,4.8,http://www.telefonbutik.se/
+Strøby Egede,"Adam Repair iPhone, iPad, Huawei, Samsung, Oneplus & Xiaomi Reparationer","Toftegårds Allé 24, St TV, 2500 Valby, Denmark",2500,+45 93 20 00 33,ChIJX3UtP2VTUkYRAlEUnXSK_bA,4.9,http://adamrepair.dk/
+Strøby Egede,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Strøby Egede,Phonehero,"Baltzarsgatan 37, 211 36 Malmö, Sweden",Not available,+46 40 620 72 22,ChIJy1dJBv2jU0YRTwv_g2TerMg,4.6,https://phonehero.se/malmo/baltzarsgatan?utm_source=GMBlisting&utm_medium=organic
+Strøby Egede,GETITFIXED,"Holsteinsgade 6, 2100 København Ø, Denmark",2100,+45 61 51 55 45,ChIJATTHl-RSUkYROUdrieNJe-I,4.5,https://getitfixed.dk/?utm_source=GMB+&utm_medium=organisk
+Strøby Egede,Elektronik Verden,"Nørrebrogade 223, 2200 København, Denmark",2200,+45 81 19 06 56,ChIJw1JnXkxSUkYRTimWUUIkrhU,4.5,Not available
+Strøby Egede,Smartfix.dk,"Falkoner Alle 37, 2000 Frederiksberg, Denmark",2000,+45 93 98 94 88,ChIJN-cK5bpTUkYRTl4fxQVDMrM,4.8,http://smartfix.dk/
+Strøby Egede,PCIT Service,"Finsensvej 8, 2000 Frederiksberg, Denmark",2000,+45 32 52 07 86,ChIJ_7_3rsBTUkYRl1QRCvkcyRE,4.1,https://pcit.dk/
+Strøby Egede,Computersalg Online MEGA store,"Pick-up point, Tinvej 7, 4100 Ringsted, Denmark",4100,Not available,ChIJL7vKznn0UkYRMORkewDx0zo,4.5,https://www.computersalg.dk/
+Strøby Egede,Laptop Clinic,"Själbodgatan 6, 211 35 Malmö, Sweden",Not available,+46 40 18 59 00,ChIJr-4P9fyjU0YRkxnB2VkN-PI,4.8,http://www.laptopclinic.se/
+Strøby Egede,iPhone reparationer Ringsted - MobileFixer,"Nørregade 23, 4100 Ringsted, Denmark",4100,+45 30 86 83 83,ChIJrZjk-GiRUkYRF6CZs4SZvnY,3.9,http://mobilefixer.dk/
+Strøby Egede,iXpress - Laga mobil Malmö & Laga iPhone Malmö - Begagnad iPhone & iPad,"Föreningsgatan 70, 212 14 Malmö, Sweden",Not available,+46 10 330 64 00,ChIJ__8vL2ehU0YRVKfe79bCXcQ,4.4,https://ixpress.se/
+Hadsund,PhoneGO,"Sankt Mortens Gade 1, 8900 Randers, Denmark",8900,+45 70 60 30 26,ChIJgTxJYG0dTEYR8ZVrsfdyWRo,2.3,https://phonego.dk/
+Strib,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Strib,Fixyphone,"Vestergade 33 D, 7100 Vejle, Denmark",7100,+45 30 69 10 10,ChIJTScUf06CTEYR_5KMa0iivVc,4.4,Not available
+Strib,Telefonfixer,"Torvet 8F, 6100 Haderslev, Denmark",6100,+45 71 74 74 29,ChIJ86ALJQ-vTEYRtJ3VhP7W3_s,4.0,https://telefonfixer.dk/
+Strib,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Strib,ITServices,"Albuen 2 A, 6000 Kolding, Denmark",6000,+45 75 53 44 80,ChIJJes2X3efTEYRH6jxL58fbFc,3.1,http://itservices.nu/
+Strib,Easy Phone Repair Haderslev,"Storegade 20, 6100 Haderslev, Denmark",6100,+45 31 33 31 81,ChIJu35swuOuTEYRGo7IQJZ0dzw,4.2,http://www.easyphonerepair.dk/
+Strib,Wessel IT,"Herregårdscentret 5, st, 5600 Faaborg, Denmark",5600,+45 52 24 79 92,ChIJiUVYm2rTTEYRVVdzVtrtN9w,5.0,https://wessel-it.dk/
+Strib,Euronics AK Computers,"Torvald Køhlsvej 3, 8300 Odder, Denmark",8300,+45 87 80 07 09,ChIJxx3PXNFCTEYRcW9DU-3pJj8,3.7,http://www.phoneworld.dk/
+Viby,Bredgade14,"Bredgade 14, 1260 København, Denmark",1260,+45 22 22 12 21,ChIJV0uqdBhTUkYRbatrM4hq1fo,4.9,https://centrumreparation.dk/butikker-centrumreparation/bredgade-14/
+Viby,"iPhone reparation København - Telerepair | PC, Mobil og tablet reparation","Fiolstræde 40, 1171 København, Denmark",1171,+45 70 60 55 90,ChIJP3QmuXRTUkYRRL5j1A1jyM4,4.8,https://www.telerepair.dk/butik/iphone-reparation-koebenhavn-k
+Viby,iPhone Reparation Vesterbrogade - SaveMyPhone,"Vesterbrogade 77, 1620 København, Denmark",1620,+45 25 44 55 44,ChIJY02wQllTUkYR7IsbVxEHqxY,4.9,http://www.save-my-phone.dk/
+Viby,"iPhone reparation - Telerepair København Købmagergade på Strøget | PC, Mobil og tablet reparation","Købmagergade 59, 1150 København, Denmark",1150,Not available,ChIJvU4EaOZTUkYRRx60xi_tExM,4.7,https://telerepair.dk/butik/iphone-reparation-kobmagergade/
+Viby,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Viby,Telerepair,"Amagerbrogade 28, 2300 København, Denmark",2300,+45 70 60 55 90,ChIJ64LPRX5TUkYRhNSjc2G-_7c,4.7,https://telerepair.dk/butik/iphone-reparation-amager/
+Viby,TopFone,"Egedal Centret 55, 3660 Stenløse, Denmark",3660,+45 22 66 66 69,ChIJ43pahlBdUkYRqmdh71jAy9I,4.8,https://topfone.dk/
+Viby,Green.dk Østerbro - Brugte iPhones til gode priser,"Østerbrogade 140, 2100 København, Denmark",2100,+45 51 51 15 11,ChIJt_mfZ0lTUkYRlolmrAixTck,4.8,https://www.green.dk/
+Viby,iPhone Reparation Østerbro - Telefone.dk,"Østerbrogade 134, 2100 København Ø, Denmark",2100,+45 50 65 46 59,ChIJCSHE2_BTUkYRhkiciQrRZRs,4.9,https://telefone.dk/
+Viby,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Viby,Phone2u Telefon Reparationer i Butik og udkørende reparationer,"Toftegårds Allé 45, 2500 København, Denmark",2500,+45 71 44 44 59,ChIJ04aUJQtTUkYRViu_ATQX60s,4.9,http://www.phone2u.dk/
+Viby,iPhonespecialisten.dk,"Nørrebrogade 11, 2200 København, Denmark",2200,+45 50 88 33 11,ChIJn6ihOQdTUkYR_l_j7Djx8QE,4.9,https://www.iphonespecialisten.dk/
+Viby,FixPhone Køge,"Torvet 18, st th, 4600 Køge, Denmark",4600,+45 70 34 56 03,ChIJWWq44EzxUkYRX4rK9kdswds,5.0,http://www.fixphone.dk/
+Viby,ITServices Hvidovre,"Strandmarksvej 18, 2650 Hvidovre, Denmark",2650,+45 75 53 44 80,ChIJczrVGqJVUkYREBqR3G7QKcI,4.4,https://www.itservices.nu/
+Viby,SaveMyPhone,"Lyngby Hovedgade 57D, 2800 Kongens Lyngby, Denmark",2800,+45 70 34 56 03,ChIJ2wy1z2xOUkYRZDCKIfTG2yE,4.9,http://www.fixphone.dk/
+Viby,"Mobile & PC Repair Specialist, ITSMARTSOLUTIONS.DK","Thorsgade 2, kl, 2200 København N, Denmark",2200,+45 71 48 44 47,ChIJ_-cANa1TUkYRi7Mgz6LsI6E,4.8,http://www.itsmartsolutions.dk/
+Viby,RepairMe - iPhone og mobil reparation København,"Åboulevard 80, st, 2200 København, Denmark",2200,+45 71 74 11 70,ChIJbzL2L59TUkYRHV_-Yq5lh3M,5.0,https://www.repairme.dk/
+Viby,Telerepair,"Lyngby Hovedgade 44A, 2800 Kongens Lyngby, Denmark",2800,+45 70 60 55 90,ChIJKTifETZPUkYRyMv2FPHjL9w,5.0,https://www.telerepair.dk/butik/iphone-reparation-lyngby
+Viby,"iPhone reparation Frederiksberg - Telerepair | PC, Mobil og tablet reparation","Falkoner Alle 22, 2000 Frederiksberg, Denmark",2000,+45 70 60 55 90,ChIJ-42xfbtTUkYR5Un8sFoubRE,4.6,https://www.telerepair.dk/butik/iphone-reparation-frederiksberg
+Viby,PC Service Center,"Nordre Frihavnsgade 32, 2100 København Ø, Denmark",2100,+45 70 23 23 36,ChIJk4uaNOVSUkYRjcqS9QlhFZg,4.5,https://pcservicecenter.dk/
+Viby,Phonerepublik,"Tagensvej 41, 2200 København N, Denmark",2200,+45 35 85 35 99,ChIJ1QgaYUhTUkYR1lnOyDiCsSc,4.7,https://phonerepublik.dk/
+Viby,iPhone Reparation Vesterbro - Telerepair,"Istedgade 108, 1650 København V, Denmark",1650,+45 70 60 55 90,ChIJNZz3MlBTUkYRDJLnYSCCYvk,4.9,https://www.telerepair.dk/butik/iphone-reparation-vesterbro
+Viby,"iPhone reparation Hørsholm - Telerepair | PC, Mobil og tablet reparation","Hovedgaden 37A, 2970 Hørsholm, Denmark",2970,+45 70 60 55 90,ChIJEUJJL_hIUkYRgA0CqIoJFsw,4.6,https://www.telerepair.dk/butik/iphone-reparation-horsholm
+Viby,"Adam Repair iPhone, iPad, Huawei, Samsung, Oneplus & Xiaomi Reparationer","Toftegårds Allé 24, St TV, 2500 Valby, Denmark",2500,+45 93 20 00 33,ChIJX3UtP2VTUkYRAlEUnXSK_bA,4.9,http://adamrepair.dk/
+Viby,Phone Update,"Jægersborg Alle 28, 2920 Charlottenlund, Denmark",2920,+45 32 12 05 55,ChIJQ1HVIJFNUkYRVTRsIKNaRmE,4.1,Not available
+Viby,iPhone og MacBook Reparation Hellerup - Telefone.dk,"Strandvejen 161, 2900 Hellerup, Denmark",2900,+45 50 65 46 59,ChIJsYB52btTUkYR64Bd2xB1OdE,5.0,https://www.telefone.dk/
+Viby,Mentech Glostrup A/S,"Hovedvejen 9, 2600 Glostrup, Denmark",2600,+45 70 22 29 99,ChIJb2g2WipRUkYRR2eTnUo8694,4.5,http://www.mentech.dk/
+Viby,Pcupdate,"Amagerbrogade 109, 2300 København S, Denmark",2300,+45 35 35 36 34,ChIJEUsLAk1TUkYRXyjVZfafaZU,4.7,https://www.pcupdate.dk/
+Viby,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Viby,GETITFIXED,"Holsteinsgade 6, 2100 København Ø, Denmark",2100,+45 61 51 55 45,ChIJATTHl-RSUkYROUdrieNJe-I,4.5,https://getitfixed.dk/?utm_source=GMB+&utm_medium=organisk
+Viby,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Viby,bestrep,"Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 70 22 00 10,ChIJz0-QruVRUkYRvuZep-hS0Ms,0.0,https://bestrep.dk/
+Viby,MiPhone Stenløse - iPhone og iPad reparation,"hos Fotohuset Click, Egedal Centret 46, 3660 Stenløse, Denmark",3660,+45 70 22 00 10,ChIJBbXsrzFdUkYRm6Lf-OJ4dPI,3.3,https://miphone.dk/reparation-af-iphone-og-ipad-stenlose/
+Viby,Super Mac Service,"Ved Klosteret 12, ST 2, 2100 Østerbro, Denmark",2100,+45 32 96 13 30,ChIJozWo10hTUkYRJSvIZcjQF1I,4.8,https://www.supermacservice.dk/
+Viby,Tele Vesterbro,"Vesterbrogade 90, 1620 Vesterbro, Denmark",1620,+45 33 25 55 55,ChIJcxo1_59TUkYRz406YaEeAp4,4.3,http://www.televesterbro.dk/
+Viby,PC Service Center Hellerup,"Bernstorffsvej 82, 2900 Hellerup, Denmark",2900,+45 70 23 23 36,ChIJ1SCdpXZSUkYRLmpi9rYKvvU,4.4,https://pcservicecenter.dk/
+Viby,Macmo,"Amagerbrogade 156, 2300 København, Denmark",2300,+45 50 20 40 00,ChIJ99IYcOKrU0YRVOR_l3__TpY,5.0,https://www.macmo.dk/
+Viby,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Viby,Smartfix.dk,"Falkoner Alle 37, 2000 Frederiksberg, Denmark",2000,+45 93 98 94 88,ChIJN-cK5bpTUkYRTl4fxQVDMrM,4.8,http://smartfix.dk/
+Viby,"Macreparation.dk | Reparation & opgradering af MacBook, iMac & Mac mini","Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 71 74 17 37,ChIJB4kVHNJRUkYRM4M2CbWuUrs,5.0,http://macreparation.dk/
+Viby,iPhone reparationer Ringsted - MobileFixer,"Nørregade 23, 4100 Ringsted, Denmark",4100,+45 30 86 83 83,ChIJrZjk-GiRUkYRF6CZs4SZvnY,3.9,http://mobilefixer.dk/
+Viby,Elektronik Verden,"Nørrebrogade 223, 2200 København, Denmark",2200,+45 81 19 06 56,ChIJw1JnXkxSUkYRTimWUUIkrhU,4.5,Not available
+Viby,PCIT Service,"Finsensvej 8, 2000 Frederiksberg, Denmark",2000,+45 32 52 07 86,ChIJ_7_3rsBTUkYRl1QRCvkcyRE,4.1,https://pcit.dk/
+Viby,Computersalg Online MEGA store,"Pick-up point, Tinvej 7, 4100 Ringsted, Denmark",4100,Not available,ChIJL7vKznn0UkYRMORkewDx0zo,4.5,https://www.computersalg.dk/
+Rudkøbing,PC Kabinettet,"Lundevej 1 A, 5700 Svendborg, Denmark",5700,+45 62 80 07 72,ChIJmauYdBMzTUYRQMyQtW10UWU,4.3,https://www.pc-kabinettet.dk/
+Rudkøbing,Wessel IT,"Herregårdscentret 5, st, 5600 Faaborg, Denmark",5600,+45 52 24 79 92,ChIJiUVYm2rTTEYRVVdzVtrtN9w,5.0,https://wessel-it.dk/
+Sakskøbing,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Sakskøbing,Pc Fone ApS,"Østergågade 18, St TV، 4800 Nykøbing Falster, Denmark",4800,+45 40 80 48 00,ChIJW0NTFwoxrUcRi2hCFcxz9Jw,4.8,https://www.pcfone.dk/
+Havdrup,Bredgade14,"Bredgade 14, 1260 København, Denmark",1260,+45 22 22 12 21,ChIJV0uqdBhTUkYRbatrM4hq1fo,4.9,https://centrumreparation.dk/butikker-centrumreparation/bredgade-14/
+Havdrup,"iPhone reparation København - Telerepair | PC, Mobil og tablet reparation","Fiolstræde 40, 1171 København, Denmark",1171,+45 70 60 55 90,ChIJP3QmuXRTUkYRRL5j1A1jyM4,4.8,https://www.telerepair.dk/butik/iphone-reparation-koebenhavn-k
+Havdrup,iPhone Reparation Vesterbrogade - SaveMyPhone,"Vesterbrogade 77, 1620 København, Denmark",1620,+45 25 44 55 44,ChIJY02wQllTUkYR7IsbVxEHqxY,4.9,http://www.save-my-phone.dk/
+Havdrup,"iPhone reparation - Telerepair København Købmagergade på Strøget | PC, Mobil og tablet reparation","Købmagergade 59, 1150 København, Denmark",1150,Not available,ChIJvU4EaOZTUkYRRx60xi_tExM,4.7,https://telerepair.dk/butik/iphone-reparation-kobmagergade/
+Havdrup,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Havdrup,Telerepair,"Amagerbrogade 28, 2300 København, Denmark",2300,+45 70 60 55 90,ChIJ64LPRX5TUkYRhNSjc2G-_7c,4.7,https://telerepair.dk/butik/iphone-reparation-amager/
+Havdrup,TopFone,"Egedal Centret 55, 3660 Stenløse, Denmark",3660,+45 22 66 66 69,ChIJ43pahlBdUkYRqmdh71jAy9I,4.8,https://topfone.dk/
+Havdrup,Green.dk Østerbro - Brugte iPhones til gode priser,"Østerbrogade 140, 2100 København, Denmark",2100,+45 51 51 15 11,ChIJt_mfZ0lTUkYRlolmrAixTck,4.8,https://www.green.dk/
+Havdrup,iPhone Reparation Østerbro - Telefone.dk,"Østerbrogade 134, 2100 København Ø, Denmark",2100,+45 50 65 46 59,ChIJCSHE2_BTUkYRhkiciQrRZRs,4.9,https://telefone.dk/
+Havdrup,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Havdrup,Phone2u Telefon Reparationer i Butik og udkørende reparationer,"Toftegårds Allé 45, 2500 København, Denmark",2500,+45 71 44 44 59,ChIJ04aUJQtTUkYRViu_ATQX60s,4.9,http://www.phone2u.dk/
+Havdrup,iPhonespecialisten.dk,"Nørrebrogade 11, 2200 København, Denmark",2200,+45 50 88 33 11,ChIJn6ihOQdTUkYR_l_j7Djx8QE,4.9,https://www.iphonespecialisten.dk/
+Havdrup,FixPhone Køge,"Torvet 18, st th, 4600 Køge, Denmark",4600,+45 70 34 56 03,ChIJWWq44EzxUkYRX4rK9kdswds,5.0,http://www.fixphone.dk/
+Havdrup,ITServices Hvidovre,"Strandmarksvej 18, 2650 Hvidovre, Denmark",2650,+45 75 53 44 80,ChIJczrVGqJVUkYREBqR3G7QKcI,4.4,https://www.itservices.nu/
+Havdrup,SaveMyPhone,"Lyngby Hovedgade 57D, 2800 Kongens Lyngby, Denmark",2800,+45 70 34 56 03,ChIJ2wy1z2xOUkYRZDCKIfTG2yE,4.9,http://www.fixphone.dk/
+Havdrup,"Mobile & PC Repair Specialist, ITSMARTSOLUTIONS.DK","Thorsgade 2, kl, 2200 København N, Denmark",2200,+45 71 48 44 47,ChIJ_-cANa1TUkYRi7Mgz6LsI6E,4.8,http://www.itsmartsolutions.dk/
+Havdrup,RepairMe - iPhone og mobil reparation København,"Åboulevard 80, st, 2200 København, Denmark",2200,+45 71 74 11 70,ChIJbzL2L59TUkYRHV_-Yq5lh3M,5.0,https://www.repairme.dk/
+Havdrup,Telerepair,"Lyngby Hovedgade 44A, 2800 Kongens Lyngby, Denmark",2800,+45 70 60 55 90,ChIJKTifETZPUkYRyMv2FPHjL9w,5.0,https://www.telerepair.dk/butik/iphone-reparation-lyngby
+Havdrup,"iPhone reparation Frederiksberg - Telerepair | PC, Mobil og tablet reparation","Falkoner Alle 22, 2000 Frederiksberg, Denmark",2000,+45 70 60 55 90,ChIJ-42xfbtTUkYR5Un8sFoubRE,4.6,https://www.telerepair.dk/butik/iphone-reparation-frederiksberg
+Havdrup,PC Service Center,"Nordre Frihavnsgade 32, 2100 København Ø, Denmark",2100,+45 70 23 23 36,ChIJk4uaNOVSUkYRjcqS9QlhFZg,4.5,https://pcservicecenter.dk/
+Havdrup,iPhone Reparation Vesterbro - Telerepair,"Istedgade 108, 1650 København V, Denmark",1650,+45 70 60 55 90,ChIJNZz3MlBTUkYRDJLnYSCCYvk,4.9,https://www.telerepair.dk/butik/iphone-reparation-vesterbro
+Havdrup,MiPhone Stenløse - iPhone og iPad reparation,"hos Fotohuset Click, Egedal Centret 46, 3660 Stenløse, Denmark",3660,+45 70 22 00 10,ChIJBbXsrzFdUkYRm6Lf-OJ4dPI,3.3,https://miphone.dk/reparation-af-iphone-og-ipad-stenlose/
+Havdrup,Tele Vesterbro,"Vesterbrogade 90, 1620 Vesterbro, Denmark",1620,+45 33 25 55 55,ChIJcxo1_59TUkYRz406YaEeAp4,4.3,http://www.televesterbro.dk/
+Havdrup,iPhone og MacBook Reparation Hellerup - Telefone.dk,"Strandvejen 161, 2900 Hellerup, Denmark",2900,+45 50 65 46 59,ChIJsYB52btTUkYR64Bd2xB1OdE,5.0,https://www.telefone.dk/
+Havdrup,"Macreparation.dk | Reparation & opgradering af MacBook, iMac & Mac mini","Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 71 74 17 37,ChIJB4kVHNJRUkYRM4M2CbWuUrs,5.0,http://macreparation.dk/
+Havdrup,Pcupdate,"Amagerbrogade 109, 2300 København S, Denmark",2300,+45 35 35 36 34,ChIJEUsLAk1TUkYRXyjVZfafaZU,4.7,https://www.pcupdate.dk/
+Havdrup,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Havdrup,Phonerepublik,"Tagensvej 41, 2200 København N, Denmark",2200,+45 35 85 35 99,ChIJ1QgaYUhTUkYR1lnOyDiCsSc,4.7,https://phonerepublik.dk/
+Havdrup,bestrep,"Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 70 22 00 10,ChIJz0-QruVRUkYRvuZep-hS0Ms,0.0,https://bestrep.dk/
+Havdrup,"iPhone reparation Hørsholm - Telerepair | PC, Mobil og tablet reparation","Hovedgaden 37A, 2970 Hørsholm, Denmark",2970,+45 70 60 55 90,ChIJEUJJL_hIUkYRgA0CqIoJFsw,4.6,https://www.telerepair.dk/butik/iphone-reparation-horsholm
+Havdrup,Macmo,"Amagerbrogade 156, 2300 København, Denmark",2300,+45 50 20 40 00,ChIJ99IYcOKrU0YRVOR_l3__TpY,5.0,https://www.macmo.dk/
+Havdrup,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Havdrup,Super Mac Service,"Ved Klosteret 12, ST 2, 2100 Østerbro, Denmark",2100,+45 32 96 13 30,ChIJozWo10hTUkYRJSvIZcjQF1I,4.8,https://www.supermacservice.dk/
+Havdrup,PC Service Center Hellerup,"Bernstorffsvej 82, 2900 Hellerup, Denmark",2900,+45 70 23 23 36,ChIJ1SCdpXZSUkYRLmpi9rYKvvU,4.4,https://pcservicecenter.dk/
+Havdrup,Mentech Glostrup A/S,"Hovedvejen 9, 2600 Glostrup, Denmark",2600,+45 70 22 29 99,ChIJb2g2WipRUkYRR2eTnUo8694,4.5,http://www.mentech.dk/
+Havdrup,Phone Update,"Jægersborg Alle 28, 2920 Charlottenlund, Denmark",2920,+45 32 12 05 55,ChIJQ1HVIJFNUkYRVTRsIKNaRmE,4.1,Not available
+Havdrup,"Adam Repair iPhone, iPad, Huawei, Samsung, Oneplus & Xiaomi Reparationer","Toftegårds Allé 24, St TV, 2500 Valby, Denmark",2500,+45 93 20 00 33,ChIJX3UtP2VTUkYRAlEUnXSK_bA,4.9,http://adamrepair.dk/
+Havdrup,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Havdrup,GETITFIXED,"Holsteinsgade 6, 2100 København Ø, Denmark",2100,+45 61 51 55 45,ChIJATTHl-RSUkYROUdrieNJe-I,4.5,https://getitfixed.dk/?utm_source=GMB+&utm_medium=organisk
+Havdrup,Elektronik Verden,"Nørrebrogade 223, 2200 København, Denmark",2200,+45 81 19 06 56,ChIJw1JnXkxSUkYRTimWUUIkrhU,4.5,Not available
+Havdrup,Smartfix.dk,"Falkoner Alle 37, 2000 Frederiksberg, Denmark",2000,+45 93 98 94 88,ChIJN-cK5bpTUkYRTl4fxQVDMrM,4.8,http://smartfix.dk/
+Havdrup,PCIT Service,"Finsensvej 8, 2000 Frederiksberg, Denmark",2000,+45 32 52 07 86,ChIJ_7_3rsBTUkYRl1QRCvkcyRE,4.1,https://pcit.dk/
+Havdrup,Computersalg Online MEGA store,"Pick-up point, Tinvej 7, 4100 Ringsted, Denmark",4100,Not available,ChIJL7vKznn0UkYRMORkewDx0zo,4.5,https://www.computersalg.dk/
+Havdrup,iPhone reparationer Ringsted - MobileFixer,"Nørregade 23, 4100 Ringsted, Denmark",4100,+45 30 86 83 83,ChIJrZjk-GiRUkYRF6CZs4SZvnY,3.9,http://mobilefixer.dk/
+Gråsten,Dr. Phone Flensburg - Handy Reparatur,"Holm 57-61, 24937 Flensburg, Germany",24937,+49 461 99876250,ChIJM3IncwJDs0cRre9N-XcOX10,4.3,https://www.facebook.com/Dr-Phone-Flensburg-735402270213884/?modal=admin_todo_tour
+Gråsten,Telefonfixer,"Torvet 8F, 6100 Haderslev, Denmark",6100,+45 71 74 74 29,ChIJ86ALJQ-vTEYRtJ3VhP7W3_s,4.0,https://telefonfixer.dk/
+Gråsten,FoneFix Smartphone und Tablet Reparatur,"Stadtweg 9, 24837 Schleswig, Germany",24837,+49 4621 4277401,ChIJu_xpGLYMs0cR8AXMkzmn7cI,4.4,https://www.fonefix.de/
+Gråsten,Fonefix - Handy Reparatur,"Großstraße 15, 25813 Husum, Germany",25813,+49 4841 6691903,ChIJ3fjB0-2BtEcRYF6YZffT8i8,4.7,Not available
+Gråsten,Easy Phone Repair Haderslev,"Storegade 20, 6100 Haderslev, Denmark",6100,+45 31 33 31 81,ChIJu35swuOuTEYRGo7IQJZ0dzw,4.2,http://www.easyphonerepair.dk/
+Gråsten,Easy Phone Repair Åbenrå,"Storegade 8, 6200 Aabenraa, Denmark",6200,+45 31 49 25 56,ChIJI8-VNtdTs0cRiUdjsbn9ako,4.0,http://www.easyphonerepair.dk/
+Gråsten,Wessel IT,"Herregårdscentret 5, st, 5600 Faaborg, Denmark",5600,+45 52 24 79 92,ChIJiUVYm2rTTEYRVVdzVtrtN9w,5.0,https://wessel-it.dk/
+Gråsten,BAUHAUS,"Augustenborg Landevej 15, 6400 Sønderborg, Denmark",6400,+45 86 26 06 06,ChIJ8_zXjt83s0cR_AkJYV6inB4,4.2,https://www.bauhaus.dk/varehus/soenderborg?utm_medium=organic&utm_source=google&utm_campaign=googlemybusiness-tilst&utm_content=website
+Gråsten,dat repair - Ingram Micro Services GmbH,"Am Sophienhof 8-10, 24941 Flensburg, Germany",24941,+49 461 957750,ChIJCYfhrhFos0cR4gfUAxRVp08,2.3,https://www.ims-flensburg.com/
+Høng,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Høng,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Høng,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Høng,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Høng,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Høng,PC Kabinettet,"Lundevej 1 A, 5700 Svendborg, Denmark",5700,+45 62 80 07 72,ChIJmauYdBMzTUYRQMyQtW10UWU,4.3,https://www.pc-kabinettet.dk/
+Kirke Hvalsø,Bredgade14,"Bredgade 14, 1260 København, Denmark",1260,+45 22 22 12 21,ChIJV0uqdBhTUkYRbatrM4hq1fo,4.9,https://centrumreparation.dk/butikker-centrumreparation/bredgade-14/
+Kirke Hvalsø,"iPhone reparation København - Telerepair | PC, Mobil og tablet reparation","Fiolstræde 40, 1171 København, Denmark",1171,+45 70 60 55 90,ChIJP3QmuXRTUkYRRL5j1A1jyM4,4.8,https://www.telerepair.dk/butik/iphone-reparation-koebenhavn-k
+Kirke Hvalsø,iPhone Reparation Vesterbrogade - SaveMyPhone,"Vesterbrogade 77, 1620 København, Denmark",1620,+45 25 44 55 44,ChIJY02wQllTUkYR7IsbVxEHqxY,4.9,http://www.save-my-phone.dk/
+Kirke Hvalsø,"iPhone reparation - Telerepair København Købmagergade på Strøget | PC, Mobil og tablet reparation","Købmagergade 59, 1150 København, Denmark",1150,Not available,ChIJvU4EaOZTUkYRRx60xi_tExM,4.7,https://telerepair.dk/butik/iphone-reparation-kobmagergade/
+Kirke Hvalsø,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Kirke Hvalsø,Telerepair,"Amagerbrogade 28, 2300 København, Denmark",2300,+45 70 60 55 90,ChIJ64LPRX5TUkYRhNSjc2G-_7c,4.7,https://telerepair.dk/butik/iphone-reparation-amager/
+Kirke Hvalsø,TopFone,"Egedal Centret 55, 3660 Stenløse, Denmark",3660,+45 22 66 66 69,ChIJ43pahlBdUkYRqmdh71jAy9I,4.8,https://topfone.dk/
+Kirke Hvalsø,Green.dk Østerbro - Brugte iPhones til gode priser,"Østerbrogade 140, 2100 København, Denmark",2100,+45 51 51 15 11,ChIJt_mfZ0lTUkYRlolmrAixTck,4.8,https://www.green.dk/
+Kirke Hvalsø,iPhone Reparation Østerbro - Telefone.dk,"Østerbrogade 134, 2100 København Ø, Denmark",2100,+45 50 65 46 59,ChIJCSHE2_BTUkYRhkiciQrRZRs,4.9,https://telefone.dk/
+Kirke Hvalsø,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Kirke Hvalsø,Phone2u Telefon Reparationer i Butik og udkørende reparationer,"Toftegårds Allé 45, 2500 København, Denmark",2500,+45 71 44 44 59,ChIJ04aUJQtTUkYRViu_ATQX60s,4.9,http://www.phone2u.dk/
+Kirke Hvalsø,iPhonespecialisten.dk,"Nørrebrogade 11, 2200 København, Denmark",2200,+45 50 88 33 11,ChIJn6ihOQdTUkYR_l_j7Djx8QE,4.9,https://www.iphonespecialisten.dk/
+Kirke Hvalsø,FixPhone Køge,"Torvet 18, st th, 4600 Køge, Denmark",4600,+45 70 34 56 03,ChIJWWq44EzxUkYRX4rK9kdswds,5.0,http://www.fixphone.dk/
+Kirke Hvalsø,ITServices Hvidovre,"Strandmarksvej 18, 2650 Hvidovre, Denmark",2650,+45 75 53 44 80,ChIJczrVGqJVUkYREBqR3G7QKcI,4.4,https://www.itservices.nu/
+Kirke Hvalsø,SaveMyPhone,"Lyngby Hovedgade 57D, 2800 Kongens Lyngby, Denmark",2800,+45 70 34 56 03,ChIJ2wy1z2xOUkYRZDCKIfTG2yE,4.9,http://www.fixphone.dk/
+Kirke Hvalsø,"Mobile & PC Repair Specialist, ITSMARTSOLUTIONS.DK","Thorsgade 2, kl, 2200 København N, Denmark",2200,+45 71 48 44 47,ChIJ_-cANa1TUkYRi7Mgz6LsI6E,4.8,http://www.itsmartsolutions.dk/
+Kirke Hvalsø,RepairMe - iPhone og mobil reparation København,"Åboulevard 80, st, 2200 København, Denmark",2200,+45 71 74 11 70,ChIJbzL2L59TUkYRHV_-Yq5lh3M,5.0,https://www.repairme.dk/
+Kirke Hvalsø,Telerepair,"Lyngby Hovedgade 44A, 2800 Kongens Lyngby, Denmark",2800,+45 70 60 55 90,ChIJKTifETZPUkYRyMv2FPHjL9w,5.0,https://www.telerepair.dk/butik/iphone-reparation-lyngby
+Kirke Hvalsø,"iPhone reparation Frederiksberg - Telerepair | PC, Mobil og tablet reparation","Falkoner Alle 22, 2000 Frederiksberg, Denmark",2000,+45 70 60 55 90,ChIJ-42xfbtTUkYR5Un8sFoubRE,4.6,https://www.telerepair.dk/butik/iphone-reparation-frederiksberg
+Kirke Hvalsø,PC Service Center,"Nordre Frihavnsgade 32, 2100 København Ø, Denmark",2100,+45 70 23 23 36,ChIJk4uaNOVSUkYRjcqS9QlhFZg,4.5,https://pcservicecenter.dk/
+Kirke Hvalsø,Mobilrepair Aps,"Stengade 7, 3000 Helsingør, Denmark",3000,+45 60 95 51 91,ChIJRdbdGhcxUkYRrNnIyOeHCh0,4.1,https://www.mobilrepair.dk/
+Kirke Hvalsø,iPhone og MacBook Reparation Hellerup - Telefone.dk,"Strandvejen 161, 2900 Hellerup, Denmark",2900,+45 50 65 46 59,ChIJsYB52btTUkYR64Bd2xB1OdE,5.0,https://www.telefone.dk/
+Kirke Hvalsø,Phone Update,"Jægersborg Alle 28, 2920 Charlottenlund, Denmark",2920,+45 32 12 05 55,ChIJQ1HVIJFNUkYRVTRsIKNaRmE,4.1,Not available
+Kirke Hvalsø,Phonerepublik,"Tagensvej 41, 2200 København N, Denmark",2200,+45 35 85 35 99,ChIJ1QgaYUhTUkYR1lnOyDiCsSc,4.7,https://phonerepublik.dk/
+Kirke Hvalsø,iPhone Reparation Vesterbro - Telerepair,"Istedgade 108, 1650 København V, Denmark",1650,+45 70 60 55 90,ChIJNZz3MlBTUkYRDJLnYSCCYvk,4.9,https://www.telerepair.dk/butik/iphone-reparation-vesterbro
+Kirke Hvalsø,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Kirke Hvalsø,Mentech Glostrup A/S,"Hovedvejen 9, 2600 Glostrup, Denmark",2600,+45 70 22 29 99,ChIJb2g2WipRUkYRR2eTnUo8694,4.5,http://www.mentech.dk/
+Kirke Hvalsø,GETITFIXED,"Holsteinsgade 6, 2100 København Ø, Denmark",2100,+45 61 51 55 45,ChIJATTHl-RSUkYROUdrieNJe-I,4.5,https://getitfixed.dk/?utm_source=GMB+&utm_medium=organisk
+Kirke Hvalsø,Pcupdate,"Amagerbrogade 109, 2300 København S, Denmark",2300,+45 35 35 36 34,ChIJEUsLAk1TUkYRXyjVZfafaZU,4.7,https://www.pcupdate.dk/
+Kirke Hvalsø,Tele Vesterbro,"Vesterbrogade 90, 1620 Vesterbro, Denmark",1620,+45 33 25 55 55,ChIJcxo1_59TUkYRz406YaEeAp4,4.3,http://www.televesterbro.dk/
+Kirke Hvalsø,"iPhone reparation Hørsholm - Telerepair | PC, Mobil og tablet reparation","Hovedgaden 37A, 2970 Hørsholm, Denmark",2970,+45 70 60 55 90,ChIJEUJJL_hIUkYRgA0CqIoJFsw,4.6,https://www.telerepair.dk/butik/iphone-reparation-horsholm
+Kirke Hvalsø,bestrep,"Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 70 22 00 10,ChIJz0-QruVRUkYRvuZep-hS0Ms,0.0,https://bestrep.dk/
+Kirke Hvalsø,MiPhone Stenløse - iPhone og iPad reparation,"hos Fotohuset Click, Egedal Centret 46, 3660 Stenløse, Denmark",3660,+45 70 22 00 10,ChIJBbXsrzFdUkYRm6Lf-OJ4dPI,3.3,https://miphone.dk/reparation-af-iphone-og-ipad-stenlose/
+Kirke Hvalsø,"Macreparation.dk | Reparation & opgradering af MacBook, iMac & Mac mini","Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 71 74 17 37,ChIJB4kVHNJRUkYRM4M2CbWuUrs,5.0,http://macreparation.dk/
+Kirke Hvalsø,"Adam Repair iPhone, iPad, Huawei, Samsung, Oneplus & Xiaomi Reparationer","Toftegårds Allé 24, St TV, 2500 Valby, Denmark",2500,+45 93 20 00 33,ChIJX3UtP2VTUkYRAlEUnXSK_bA,4.9,http://adamrepair.dk/
+Kirke Hvalsø,Super Mac Service,"Ved Klosteret 12, ST 2, 2100 Østerbro, Denmark",2100,+45 32 96 13 30,ChIJozWo10hTUkYRJSvIZcjQF1I,4.8,https://www.supermacservice.dk/
+Kirke Hvalsø,PC Service Center Hellerup,"Bernstorffsvej 82, 2900 Hellerup, Denmark",2900,+45 70 23 23 36,ChIJ1SCdpXZSUkYRLmpi9rYKvvU,4.4,https://pcservicecenter.dk/
+Kirke Hvalsø,Macmo,"Amagerbrogade 156, 2300 København, Denmark",2300,+45 50 20 40 00,ChIJ99IYcOKrU0YRVOR_l3__TpY,5.0,https://www.macmo.dk/
+Kirke Hvalsø,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Kirke Hvalsø,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Kirke Hvalsø,Elektronik Verden,"Nørrebrogade 223, 2200 København, Denmark",2200,+45 81 19 06 56,ChIJw1JnXkxSUkYRTimWUUIkrhU,4.5,Not available
+Kirke Hvalsø,Smartfix.dk,"Falkoner Alle 37, 2000 Frederiksberg, Denmark",2000,+45 93 98 94 88,ChIJN-cK5bpTUkYRTl4fxQVDMrM,4.8,http://smartfix.dk/
+Kirke Hvalsø,PCIT Service,"Finsensvej 8, 2000 Frederiksberg, Denmark",2000,+45 32 52 07 86,ChIJ_7_3rsBTUkYRl1QRCvkcyRE,4.1,https://pcit.dk/
+Kirke Hvalsø,Computersalg Online MEGA store,"Pick-up point, Tinvej 7, 4100 Ringsted, Denmark",4100,Not available,ChIJL7vKznn0UkYRMORkewDx0zo,4.5,https://www.computersalg.dk/
+Kirke Hvalsø,iPhone reparationer Ringsted - MobileFixer,"Nørregade 23, 4100 Ringsted, Denmark",4100,+45 30 86 83 83,ChIJrZjk-GiRUkYRF6CZs4SZvnY,3.9,http://mobilefixer.dk/
+Jyderup,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Jyderup,TopFone,"Egedal Centret 55, 3660 Stenløse, Denmark",3660,+45 22 66 66 69,ChIJ43pahlBdUkYRqmdh71jAy9I,4.8,https://topfone.dk/
+Jyderup,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Jyderup,FixPhone Køge,"Torvet 18, st th, 4600 Køge, Denmark",4600,+45 70 34 56 03,ChIJWWq44EzxUkYRX4rK9kdswds,5.0,http://www.fixphone.dk/
+Jyderup,MiPhone Stenløse - iPhone og iPad reparation,"hos Fotohuset Click, Egedal Centret 46, 3660 Stenløse, Denmark",3660,+45 70 22 00 10,ChIJBbXsrzFdUkYRm6Lf-OJ4dPI,3.3,https://miphone.dk/reparation-af-iphone-og-ipad-stenlose/
+Jyderup,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Jyderup,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Jyderup,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Svogerslev,Bredgade14,"Bredgade 14, 1260 København, Denmark",1260,+45 22 22 12 21,ChIJV0uqdBhTUkYRbatrM4hq1fo,4.9,https://centrumreparation.dk/butikker-centrumreparation/bredgade-14/
+Svogerslev,"iPhone reparation København - Telerepair | PC, Mobil og tablet reparation","Fiolstræde 40, 1171 København, Denmark",1171,+45 70 60 55 90,ChIJP3QmuXRTUkYRRL5j1A1jyM4,4.8,https://www.telerepair.dk/butik/iphone-reparation-koebenhavn-k
+Svogerslev,iPhone Reparation Vesterbrogade - SaveMyPhone,"Vesterbrogade 77, 1620 København, Denmark",1620,+45 25 44 55 44,ChIJY02wQllTUkYR7IsbVxEHqxY,4.9,http://www.save-my-phone.dk/
+Svogerslev,"iPhone reparation - Telerepair København Købmagergade på Strøget | PC, Mobil og tablet reparation","Købmagergade 59, 1150 København, Denmark",1150,Not available,ChIJvU4EaOZTUkYRRx60xi_tExM,4.7,https://telerepair.dk/butik/iphone-reparation-kobmagergade/
+Svogerslev,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Svogerslev,Telerepair,"Amagerbrogade 28, 2300 København, Denmark",2300,+45 70 60 55 90,ChIJ64LPRX5TUkYRhNSjc2G-_7c,4.7,https://telerepair.dk/butik/iphone-reparation-amager/
+Svogerslev,TopFone,"Egedal Centret 55, 3660 Stenløse, Denmark",3660,+45 22 66 66 69,ChIJ43pahlBdUkYRqmdh71jAy9I,4.8,https://topfone.dk/
+Svogerslev,Green.dk Østerbro - Brugte iPhones til gode priser,"Østerbrogade 140, 2100 København, Denmark",2100,+45 51 51 15 11,ChIJt_mfZ0lTUkYRlolmrAixTck,4.8,https://www.green.dk/
+Svogerslev,iPhone Reparation Østerbro - Telefone.dk,"Østerbrogade 134, 2100 København Ø, Denmark",2100,+45 50 65 46 59,ChIJCSHE2_BTUkYRhkiciQrRZRs,4.9,https://telefone.dk/
+Svogerslev,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Svogerslev,Phone2u Telefon Reparationer i Butik og udkørende reparationer,"Toftegårds Allé 45, 2500 København, Denmark",2500,+45 71 44 44 59,ChIJ04aUJQtTUkYRViu_ATQX60s,4.9,http://www.phone2u.dk/
+Svogerslev,iPhonespecialisten.dk,"Nørrebrogade 11, 2200 København, Denmark",2200,+45 50 88 33 11,ChIJn6ihOQdTUkYR_l_j7Djx8QE,4.9,https://www.iphonespecialisten.dk/
+Svogerslev,FixPhone Køge,"Torvet 18, st th, 4600 Køge, Denmark",4600,+45 70 34 56 03,ChIJWWq44EzxUkYRX4rK9kdswds,5.0,http://www.fixphone.dk/
+Svogerslev,ITServices Hvidovre,"Strandmarksvej 18, 2650 Hvidovre, Denmark",2650,+45 75 53 44 80,ChIJczrVGqJVUkYREBqR3G7QKcI,4.4,https://www.itservices.nu/
+Svogerslev,SaveMyPhone,"Lyngby Hovedgade 57D, 2800 Kongens Lyngby, Denmark",2800,+45 70 34 56 03,ChIJ2wy1z2xOUkYRZDCKIfTG2yE,4.9,http://www.fixphone.dk/
+Svogerslev,"Mobile & PC Repair Specialist, ITSMARTSOLUTIONS.DK","Thorsgade 2, kl, 2200 København N, Denmark",2200,+45 71 48 44 47,ChIJ_-cANa1TUkYRi7Mgz6LsI6E,4.8,http://www.itsmartsolutions.dk/
+Svogerslev,RepairMe - iPhone og mobil reparation København,"Åboulevard 80, st, 2200 København, Denmark",2200,+45 71 74 11 70,ChIJbzL2L59TUkYRHV_-Yq5lh3M,5.0,https://www.repairme.dk/
+Svogerslev,Telerepair,"Lyngby Hovedgade 44A, 2800 Kongens Lyngby, Denmark",2800,+45 70 60 55 90,ChIJKTifETZPUkYRyMv2FPHjL9w,5.0,https://www.telerepair.dk/butik/iphone-reparation-lyngby
+Svogerslev,"iPhone reparation Frederiksberg - Telerepair | PC, Mobil og tablet reparation","Falkoner Alle 22, 2000 Frederiksberg, Denmark",2000,+45 70 60 55 90,ChIJ-42xfbtTUkYR5Un8sFoubRE,4.6,https://www.telerepair.dk/butik/iphone-reparation-frederiksberg
+Svogerslev,PC Service Center,"Nordre Frihavnsgade 32, 2100 København Ø, Denmark",2100,+45 70 23 23 36,ChIJk4uaNOVSUkYRjcqS9QlhFZg,4.5,https://pcservicecenter.dk/
+Svogerslev,Pcupdate,"Amagerbrogade 109, 2300 København S, Denmark",2300,+45 35 35 36 34,ChIJEUsLAk1TUkYRXyjVZfafaZU,4.7,https://www.pcupdate.dk/
+Svogerslev,iPhone og MacBook Reparation Hellerup - Telefone.dk,"Strandvejen 161, 2900 Hellerup, Denmark",2900,+45 50 65 46 59,ChIJsYB52btTUkYR64Bd2xB1OdE,5.0,https://www.telefone.dk/
+Svogerslev,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Svogerslev,Mobilrepair Aps,"Stengade 7, 3000 Helsingør, Denmark",3000,+45 60 95 51 91,ChIJRdbdGhcxUkYRrNnIyOeHCh0,4.1,https://www.mobilrepair.dk/
+Svogerslev,Smartfix.dk,"Falkoner Alle 37, 2000 Frederiksberg, Denmark",2000,+45 93 98 94 88,ChIJN-cK5bpTUkYRTl4fxQVDMrM,4.8,http://smartfix.dk/
+Svogerslev,Phonerepublik,"Tagensvej 41, 2200 København N, Denmark",2200,+45 35 85 35 99,ChIJ1QgaYUhTUkYR1lnOyDiCsSc,4.7,https://phonerepublik.dk/
+Svogerslev,GETITFIXED,"Holsteinsgade 6, 2100 København Ø, Denmark",2100,+45 61 51 55 45,ChIJATTHl-RSUkYROUdrieNJe-I,4.5,https://getitfixed.dk/?utm_source=GMB+&utm_medium=organisk
+Svogerslev,Phone Update,"Jægersborg Alle 28, 2920 Charlottenlund, Denmark",2920,+45 32 12 05 55,ChIJQ1HVIJFNUkYRVTRsIKNaRmE,4.1,Not available
+Svogerslev,"Macreparation.dk | Reparation & opgradering af MacBook, iMac & Mac mini","Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 71 74 17 37,ChIJB4kVHNJRUkYRM4M2CbWuUrs,5.0,http://macreparation.dk/
+Svogerslev,bestrep,"Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 70 22 00 10,ChIJz0-QruVRUkYRvuZep-hS0Ms,0.0,https://bestrep.dk/
+Svogerslev,Mentech Glostrup A/S,"Hovedvejen 9, 2600 Glostrup, Denmark",2600,+45 70 22 29 99,ChIJb2g2WipRUkYRR2eTnUo8694,4.5,http://www.mentech.dk/
+Svogerslev,iPhone Reparation Vesterbro - Telerepair,"Istedgade 108, 1650 København V, Denmark",1650,+45 70 60 55 90,ChIJNZz3MlBTUkYRDJLnYSCCYvk,4.9,https://www.telerepair.dk/butik/iphone-reparation-vesterbro
+Svogerslev,MiPhone Stenløse - iPhone og iPad reparation,"hos Fotohuset Click, Egedal Centret 46, 3660 Stenløse, Denmark",3660,+45 70 22 00 10,ChIJBbXsrzFdUkYRm6Lf-OJ4dPI,3.3,https://miphone.dk/reparation-af-iphone-og-ipad-stenlose/
+Svogerslev,Tele Vesterbro,"Vesterbrogade 90, 1620 Vesterbro, Denmark",1620,+45 33 25 55 55,ChIJcxo1_59TUkYRz406YaEeAp4,4.3,http://www.televesterbro.dk/
+Svogerslev,Super Mac Service,"Ved Klosteret 12, ST 2, 2100 Østerbro, Denmark",2100,+45 32 96 13 30,ChIJozWo10hTUkYRJSvIZcjQF1I,4.8,https://www.supermacservice.dk/
+Svogerslev,PC Service Center Hellerup,"Bernstorffsvej 82, 2900 Hellerup, Denmark",2900,+45 70 23 23 36,ChIJ1SCdpXZSUkYRLmpi9rYKvvU,4.4,https://pcservicecenter.dk/
+Svogerslev,Macmo,"Amagerbrogade 156, 2300 København, Denmark",2300,+45 50 20 40 00,ChIJ99IYcOKrU0YRVOR_l3__TpY,5.0,https://www.macmo.dk/
+Svogerslev,"iPhone reparation Hørsholm - Telerepair | PC, Mobil og tablet reparation","Hovedgaden 37A, 2970 Hørsholm, Denmark",2970,+45 70 60 55 90,ChIJEUJJL_hIUkYRgA0CqIoJFsw,4.6,https://www.telerepair.dk/butik/iphone-reparation-horsholm
+Svogerslev,"Adam Repair iPhone, iPad, Huawei, Samsung, Oneplus & Xiaomi Reparationer","Toftegårds Allé 24, St TV, 2500 Valby, Denmark",2500,+45 93 20 00 33,ChIJX3UtP2VTUkYRAlEUnXSK_bA,4.9,http://adamrepair.dk/
+Svogerslev,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Svogerslev,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Svogerslev,Elektronik Verden,"Nørrebrogade 223, 2200 København, Denmark",2200,+45 81 19 06 56,ChIJw1JnXkxSUkYRTimWUUIkrhU,4.5,Not available
+Svogerslev,PCIT Service,"Finsensvej 8, 2000 Frederiksberg, Denmark",2000,+45 32 52 07 86,ChIJ_7_3rsBTUkYRl1QRCvkcyRE,4.1,https://pcit.dk/
+Svogerslev,Computersalg Online MEGA store,"Pick-up point, Tinvej 7, 4100 Ringsted, Denmark",4100,Not available,ChIJL7vKznn0UkYRMORkewDx0zo,4.5,https://www.computersalg.dk/
+Svogerslev,iPhone reparationer Ringsted - MobileFixer,"Nørregade 23, 4100 Ringsted, Denmark",4100,+45 30 86 83 83,ChIJrZjk-GiRUkYRF6CZs4SZvnY,3.9,http://mobilefixer.dk/
+Langeskov,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Langeskov,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Langeskov,PC Kabinettet,"Lundevej 1 A, 5700 Svendborg, Denmark",5700,+45 62 80 07 72,ChIJmauYdBMzTUYRQMyQtW10UWU,4.3,https://www.pc-kabinettet.dk/
+Langeskov,Wessel IT,"Herregårdscentret 5, st, 5600 Faaborg, Denmark",5600,+45 52 24 79 92,ChIJiUVYm2rTTEYRVVdzVtrtN9w,5.0,https://wessel-it.dk/
+Langeskov,BAUHAUS,"Augustenborg Landevej 15, 6400 Sønderborg, Denmark",6400,+45 86 26 06 06,ChIJ8_zXjt83s0cR_AkJYV6inB4,4.2,https://www.bauhaus.dk/varehus/soenderborg?utm_medium=organic&utm_source=google&utm_campaign=googlemybusiness-tilst&utm_content=website
+Videbæk,Mobilfixeren,"Hindbærhegnet 6, 7600 Struer, Denmark",7600,+45 51 90 80 01,ChIJH8vFYngvSkYR7uv0YbELrOE,5.0,http://mobilfixeren.dk/
+Videbæk,TelefonXperten,"Bredgade 28, 7400 Herning, Denmark",7400,+45 25 52 74 00,ChIJk18_cgC7S0YRGJ43Ae3qknc,5.0,https://telefonxperten.dk/
+Videbæk,"iHero Herning - iPad, iPhone, Android, PC og Mac Reparation","Bredgade 45, 7400 Herning, Denmark",7400,+45 28 23 91 94,ChIJRyoSsvq7S0YRitgHsIec6JQ,4.0,http://www.ihero.dk/
+Videbæk,"FixByDrive - iPhone, iPad, MacBook og Android reparationer","Bredgade 41, 7400 Herning, Denmark",7400,+45 93 10 98 99,ChIJJaOC1pm5S0YR2JFZNuG4RqQ,4.7,http://www.fixbydrive.dk/
+Videbæk,Phone Expert Ikast,"Strøget 25, 7430 Ikast, Denmark",7430,+45 50 23 74 30,ChIJV2rzGLCVS0YRGUat1Gj9fs8,3.6,https://www.phoneexpert.dk/
+Videbæk,MrFixer.dk Struer,"Østergade 24, B, 7600 Struer, Denmark",7600,+45 52 52 83 83,ChIJPYUQsBxSUkYRCP3qd0Xh4l4,4.8,Not available
+Tarm,Repmobil Esbjerg,"Strandbygade 33, 6700 Esbjerg, Denmark",6700,+45 97 42 12 05,ChIJAfVxMtUgS0YRo1nI57oubuo,4.7,http://www.repmobil.dk/
+Tarm,"iHero Herning - iPad, iPhone, Android, PC og Mac Reparation","Bredgade 45, 7400 Herning, Denmark",7400,+45 28 23 91 94,ChIJRyoSsvq7S0YRitgHsIec6JQ,4.0,http://www.ihero.dk/
+Tarm,"FixByDrive - iPhone, iPad, MacBook og Android reparationer","Bredgade 41, 7400 Herning, Denmark",7400,+45 93 10 98 99,ChIJJaOC1pm5S0YR2JFZNuG4RqQ,4.7,http://www.fixbydrive.dk/
+Tarm,TelefonXperten,"Bredgade 28, 7400 Herning, Denmark",7400,+45 25 52 74 00,ChIJk18_cgC7S0YRGJ43Ae3qknc,5.0,https://telefonxperten.dk/
+Tarm,Phone Expert Ikast,"Strøget 25, 7430 Ikast, Denmark",7430,+45 50 23 74 30,ChIJV2rzGLCVS0YRGUat1Gj9fs8,3.6,https://www.phoneexpert.dk/
+Tarm,Myphonerepair VARDE,"Kræmmergade 10D, 6800 Varde, Denmark",6800,+45 27 45 81 35,ChIJ75UDB10eS0YRALFC6aelcSA,4.3,http://myphonerepair.dk/
+Bogense,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Bogense,Fixyphone,"Vestergade 33 D, 7100 Vejle, Denmark",7100,+45 30 69 10 10,ChIJTScUf06CTEYR_5KMa0iivVc,4.4,Not available
+Bogense,Telefonfixer,"Torvet 8F, 6100 Haderslev, Denmark",6100,+45 71 74 74 29,ChIJ86ALJQ-vTEYRtJ3VhP7W3_s,4.0,https://telefonfixer.dk/
+Bogense,Easy Phone Repair Haderslev,"Storegade 20, 6100 Haderslev, Denmark",6100,+45 31 33 31 81,ChIJu35swuOuTEYRGo7IQJZ0dzw,4.2,http://www.easyphonerepair.dk/
+Bogense,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Bogense,ITServices,"Albuen 2 A, 6000 Kolding, Denmark",6000,+45 75 53 44 80,ChIJJes2X3efTEYRH6jxL58fbFc,3.1,http://itservices.nu/
+Bogense,Euronics AK Computers,"Torvald Køhlsvej 3, 8300 Odder, Denmark",8300,+45 87 80 07 09,ChIJxx3PXNFCTEYRcW9DU-3pJj8,3.7,http://www.phoneworld.dk/
+Dianalund,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Dianalund,TopFone,"Egedal Centret 55, 3660 Stenløse, Denmark",3660,+45 22 66 66 69,ChIJ43pahlBdUkYRqmdh71jAy9I,4.8,https://topfone.dk/
+Dianalund,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Dianalund,FixPhone Køge,"Torvet 18, st th, 4600 Køge, Denmark",4600,+45 70 34 56 03,ChIJWWq44EzxUkYRX4rK9kdswds,5.0,http://www.fixphone.dk/
+Dianalund,MiPhone Stenløse - iPhone og iPad reparation,"hos Fotohuset Click, Egedal Centret 46, 3660 Stenløse, Denmark",3660,+45 70 22 00 10,ChIJBbXsrzFdUkYRm6Lf-OJ4dPI,3.3,https://miphone.dk/reparation-af-iphone-og-ipad-stenlose/
+Dianalund,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Dianalund,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Dianalund,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Juelsminde,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Juelsminde,Fixyphone,"Vestergade 33 D, 7100 Vejle, Denmark",7100,+45 30 69 10 10,ChIJTScUf06CTEYR_5KMa0iivVc,4.4,Not available
+Juelsminde,FastFix - iPhone / iPad / Mac Repair,"Frederiks Allé 136, st, 8000 Aarhus, Denmark",8000,+45 42 42 07 18,ChIJdTEqU_M_TEYR-R0iLiPjLFk,4.8,https://fastfix.dk/
+Juelsminde,iHero,"Ny Banegårdsgade 47, ST TV, 8000 Aarhus, Denmark",8000,+45 28 23 91 94,ChIJdSgB9JE_TEYRAwkT8V5MTCs,4.2,http://www.ihero.dk/
+Juelsminde,Mentech Aarhus A/S,"Banegårdspladsen 20, 8000 Aarhus Centrum, Denmark",8000,+45 70 22 29 99,ChIJ--QQwo0_TEYRN3aOhhFXhh8,4.2,http://www.mentech.dk/
+Juelsminde,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Juelsminde,ITServices,"Albuen 2 A, 6000 Kolding, Denmark",6000,+45 75 53 44 80,ChIJJes2X3efTEYRH6jxL58fbFc,3.1,http://itservices.nu/
+Juelsminde,Euronics AK Computers,"Torvald Køhlsvej 3, 8300 Odder, Denmark",8300,+45 87 80 07 09,ChIJxx3PXNFCTEYRcW9DU-3pJj8,3.7,http://www.phoneworld.dk/
+Juelsminde,Fix Master,"Nørre Allé 81, 8000 Aarhus, Denmark",8000,+45 50 90 00 60,ChIJY3YIm7E_TEYR9OGhE9cDFxE,0.0,Not available
+Brædstrup,TelefonXperten,"Bredgade 28, 7400 Herning, Denmark",7400,+45 25 52 74 00,ChIJk18_cgC7S0YRGJ43Ae3qknc,5.0,https://telefonxperten.dk/
+Brædstrup,"iHero Herning - iPad, iPhone, Android, PC og Mac Reparation","Bredgade 45, 7400 Herning, Denmark",7400,+45 28 23 91 94,ChIJRyoSsvq7S0YRitgHsIec6JQ,4.0,http://www.ihero.dk/
+Brædstrup,"FixByDrive - iPhone, iPad, MacBook og Android reparationer","Bredgade 41, 7400 Herning, Denmark",7400,+45 93 10 98 99,ChIJJaOC1pm5S0YR2JFZNuG4RqQ,4.7,http://www.fixbydrive.dk/
+Brædstrup,Fixyphone,"Vestergade 33 D, 7100 Vejle, Denmark",7100,+45 30 69 10 10,ChIJTScUf06CTEYR_5KMa0iivVc,4.4,Not available
+Brædstrup,FastFix - iPhone / iPad / Mac Repair,"Frederiks Allé 136, st, 8000 Aarhus, Denmark",8000,+45 42 42 07 18,ChIJdTEqU_M_TEYR-R0iLiPjLFk,4.8,https://fastfix.dk/
+Brædstrup,iHero,"Ny Banegårdsgade 47, ST TV, 8000 Aarhus, Denmark",8000,+45 28 23 91 94,ChIJdSgB9JE_TEYRAwkT8V5MTCs,4.2,http://www.ihero.dk/
+Brædstrup,RepPhone,"Skelagervej 5, 11, 8200 Aarhus N, Denmark",8200,+45 51 26 26 17,ChIJoxppWOU_TEYRin4JGknjPJU,4.5,https://repphone.dk/
+Brædstrup,Mentech Aarhus A/S,"Banegårdspladsen 20, 8000 Aarhus Centrum, Denmark",8000,+45 70 22 29 99,ChIJ--QQwo0_TEYRN3aOhhFXhh8,4.2,http://www.mentech.dk/
+Brædstrup,Phone Expert Ikast,"Strøget 25, 7430 Ikast, Denmark",7430,+45 50 23 74 30,ChIJV2rzGLCVS0YRGUat1Gj9fs8,3.6,https://www.phoneexpert.dk/
+Brædstrup,iDrop,"Jernbanegade 1, 8382 Hinnerup, Denmark",8382,+45 93 93 84 74,ChIJ12XnP_0_TEYRbrKAeKkxGO8,4.9,https://idrop.dk/
+Brædstrup,Euronics AK Computers,"Torvald Køhlsvej 3, 8300 Odder, Denmark",8300,+45 87 80 07 09,ChIJxx3PXNFCTEYRcW9DU-3pJj8,3.7,http://www.phoneworld.dk/
+Brædstrup,Fix Master,"Nørre Allé 81, 8000 Aarhus, Denmark",8000,+45 50 90 00 60,ChIJY3YIm7E_TEYR9OGhE9cDFxE,0.0,Not available
+Løgstør,iPhonedoc.dk - iPhone Reparation Nykøbing Mors,"Raadhustorvet 2, 7900 Nykøbing Mors, Denmark",7900,+45 81 90 55 00,ChIJwWT_ryZ4SUYRRHd5XfyP3eI,4.7,https://www.iphonedoc.dk/
+Præstø,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Præstø,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Præstø,FixPhone Køge,"Torvet 18, st th, 4600 Køge, Denmark",4600,+45 70 34 56 03,ChIJWWq44EzxUkYRX4rK9kdswds,5.0,http://www.fixphone.dk/
+Præstø,Pc Fone ApS,"Østergågade 18, St TV، 4800 Nykøbing Falster, Denmark",4800,+45 40 80 48 00,ChIJW0NTFwoxrUcRi2hCFcxz9Jw,4.8,https://www.pcfone.dk/
+Præstø,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Assentoft,FastFix - iPhone / iPad / Mac Repair,"Frederiks Allé 136, st, 8000 Aarhus, Denmark",8000,+45 42 42 07 18,ChIJdTEqU_M_TEYR-R0iLiPjLFk,4.8,https://fastfix.dk/
+Assentoft,iDrop,"Jernbanegade 1, 8382 Hinnerup, Denmark",8382,+45 93 93 84 74,ChIJ12XnP_0_TEYRbrKAeKkxGO8,4.9,https://idrop.dk/
+Assentoft,Mentech Aarhus A/S,"Banegårdspladsen 20, 8000 Aarhus Centrum, Denmark",8000,+45 70 22 29 99,ChIJ--QQwo0_TEYRN3aOhhFXhh8,4.2,http://www.mentech.dk/
+Assentoft,RepPhone,"Skelagervej 5, 11, 8200 Aarhus N, Denmark",8200,+45 51 26 26 17,ChIJoxppWOU_TEYRin4JGknjPJU,4.5,https://repphone.dk/
+Assentoft,iHero,"Ny Banegårdsgade 47, ST TV, 8000 Aarhus, Denmark",8000,+45 28 23 91 94,ChIJdSgB9JE_TEYRAwkT8V5MTCs,4.2,http://www.ihero.dk/
+Assentoft,PhoneGO,"Sankt Mortens Gade 1, 8900 Randers, Denmark",8900,+45 70 60 30 26,ChIJgTxJYG0dTEYR8ZVrsfdyWRo,2.3,https://phonego.dk/
+Assentoft,Fix Master,"Nørre Allé 81, 8000 Aarhus, Denmark",8000,+45 50 90 00 60,ChIJY3YIm7E_TEYR9OGhE9cDFxE,0.0,Not available
+Virklund,TelefonXperten,"Bredgade 28, 7400 Herning, Denmark",7400,+45 25 52 74 00,ChIJk18_cgC7S0YRGJ43Ae3qknc,5.0,https://telefonxperten.dk/
+Virklund,"iHero Herning - iPad, iPhone, Android, PC og Mac Reparation","Bredgade 45, 7400 Herning, Denmark",7400,+45 28 23 91 94,ChIJRyoSsvq7S0YRitgHsIec6JQ,4.0,http://www.ihero.dk/
+Virklund,"FixByDrive - iPhone, iPad, MacBook og Android reparationer","Bredgade 41, 7400 Herning, Denmark",7400,+45 93 10 98 99,ChIJJaOC1pm5S0YR2JFZNuG4RqQ,4.7,http://www.fixbydrive.dk/
+Virklund,Fixyphone,"Vestergade 33 D, 7100 Vejle, Denmark",7100,+45 30 69 10 10,ChIJTScUf06CTEYR_5KMa0iivVc,4.4,Not available
+Virklund,FastFix - iPhone / iPad / Mac Repair,"Frederiks Allé 136, st, 8000 Aarhus, Denmark",8000,+45 42 42 07 18,ChIJdTEqU_M_TEYR-R0iLiPjLFk,4.8,https://fastfix.dk/
+Virklund,iHero,"Ny Banegårdsgade 47, ST TV, 8000 Aarhus, Denmark",8000,+45 28 23 91 94,ChIJdSgB9JE_TEYRAwkT8V5MTCs,4.2,http://www.ihero.dk/
+Virklund,RepPhone,"Skelagervej 5, 11, 8200 Aarhus N, Denmark",8200,+45 51 26 26 17,ChIJoxppWOU_TEYRin4JGknjPJU,4.5,https://repphone.dk/
+Virklund,Mentech Aarhus A/S,"Banegårdspladsen 20, 8000 Aarhus Centrum, Denmark",8000,+45 70 22 29 99,ChIJ--QQwo0_TEYRN3aOhhFXhh8,4.2,http://www.mentech.dk/
+Virklund,Phone Expert Ikast,"Strøget 25, 7430 Ikast, Denmark",7430,+45 50 23 74 30,ChIJV2rzGLCVS0YRGUat1Gj9fs8,3.6,https://www.phoneexpert.dk/
+Virklund,iDrop,"Jernbanegade 1, 8382 Hinnerup, Denmark",8382,+45 93 93 84 74,ChIJ12XnP_0_TEYRbrKAeKkxGO8,4.9,https://idrop.dk/
+Virklund,PhoneGO,"Sankt Mortens Gade 1, 8900 Randers, Denmark",8900,+45 70 60 30 26,ChIJgTxJYG0dTEYR8ZVrsfdyWRo,2.3,https://phonego.dk/
+Virklund,Euronics AK Computers,"Torvald Køhlsvej 3, 8300 Odder, Denmark",8300,+45 87 80 07 09,ChIJxx3PXNFCTEYRcW9DU-3pJj8,3.7,http://www.phoneworld.dk/
+Virklund,Fix Master,"Nørre Allé 81, 8000 Aarhus, Denmark",8000,+45 50 90 00 60,ChIJY3YIm7E_TEYR9OGhE9cDFxE,0.0,Not available
+Store Heddinge,Bredgade14,"Bredgade 14, 1260 København, Denmark",1260,+45 22 22 12 21,ChIJV0uqdBhTUkYRbatrM4hq1fo,4.9,https://centrumreparation.dk/butikker-centrumreparation/bredgade-14/
+Store Heddinge,"iPhone reparation København - Telerepair | PC, Mobil og tablet reparation","Fiolstræde 40, 1171 København, Denmark",1171,+45 70 60 55 90,ChIJP3QmuXRTUkYRRL5j1A1jyM4,4.8,https://www.telerepair.dk/butik/iphone-reparation-koebenhavn-k
+Store Heddinge,iPhone Reparation Vesterbrogade - SaveMyPhone,"Vesterbrogade 77, 1620 København, Denmark",1620,+45 25 44 55 44,ChIJY02wQllTUkYR7IsbVxEHqxY,4.9,http://www.save-my-phone.dk/
+Store Heddinge,House of solution,"Bergsgatan 6, 211 54 Malmö, Sweden",Not available,+46 40 12 10 71,ChIJ_790W1mhU0YRVcT98d9gtks,4.9,http://houseofsolution.se/
+Store Heddinge,"iPhone reparation - Telerepair København Købmagergade på Strøget | PC, Mobil og tablet reparation","Købmagergade 59, 1150 København, Denmark",1150,Not available,ChIJvU4EaOZTUkYRRx60xi_tExM,4.7,https://telerepair.dk/butik/iphone-reparation-kobmagergade/
+Store Heddinge,JB Helpdesk,"Figenvej 46C, 4700 Næstved, Denmark",4700,+45 44 18 37 29,ChIJKTgMnrO_UkYRy0s1kIAQJ1c,5.0,https://jbhelpdesk.dk/
+Store Heddinge,Telerepair,"Amagerbrogade 28, 2300 København, Denmark",2300,+45 70 60 55 90,ChIJ64LPRX5TUkYRhNSjc2G-_7c,4.7,https://telerepair.dk/butik/iphone-reparation-amager/
+Store Heddinge,Green.dk Østerbro - Brugte iPhones til gode priser,"Østerbrogade 140, 2100 København, Denmark",2100,+45 51 51 15 11,ChIJt_mfZ0lTUkYRlolmrAixTck,4.8,https://www.green.dk/
+Store Heddinge,iPhone Reparation Østerbro - Telefone.dk,"Østerbrogade 134, 2100 København Ø, Denmark",2100,+45 50 65 46 59,ChIJCSHE2_BTUkYRhkiciQrRZRs,4.9,https://telefone.dk/
+Store Heddinge,MobilDoc ApS,"Vestergade 2B, 4690 Haslev, Denmark",4690,+45 42 45 69 69,ChIJwYqt5OTrUkYR7vN-xaJ0yJ4,4.9,http://www.mobildoc.dk/
+Store Heddinge,Phone2u Telefon Reparationer i Butik og udkørende reparationer,"Toftegårds Allé 45, 2500 København, Denmark",2500,+45 71 44 44 59,ChIJ04aUJQtTUkYRViu_ATQX60s,4.9,http://www.phone2u.dk/
+Store Heddinge,iPhonespecialisten.dk,"Nørrebrogade 11, 2200 København, Denmark",2200,+45 50 88 33 11,ChIJn6ihOQdTUkYR_l_j7Djx8QE,4.9,https://www.iphonespecialisten.dk/
+Store Heddinge,FixPhone Køge,"Torvet 18, st th, 4600 Køge, Denmark",4600,+45 70 34 56 03,ChIJWWq44EzxUkYRX4rK9kdswds,5.0,http://www.fixphone.dk/
+Store Heddinge,ITServices Hvidovre,"Strandmarksvej 18, 2650 Hvidovre, Denmark",2650,+45 75 53 44 80,ChIJczrVGqJVUkYREBqR3G7QKcI,4.4,https://www.itservices.nu/
+Store Heddinge,Sweden PC Phone,"Amiralsgatan 16, 211 55 Malmö, Sweden",Not available,+46 73 895 98 89,ChIJo0hQHVmhU0YRyjzhXfcDAVM,4.2,http://www.pc-phone.se/
+Store Heddinge,"Mobile & PC Repair Specialist, ITSMARTSOLUTIONS.DK","Thorsgade 2, kl, 2200 København N, Denmark",2200,+45 71 48 44 47,ChIJ_-cANa1TUkYRi7Mgz6LsI6E,4.8,http://www.itsmartsolutions.dk/
+Store Heddinge,RepairMe - iPhone og mobil reparation København,"Åboulevard 80, st, 2200 København, Denmark",2200,+45 71 74 11 70,ChIJbzL2L59TUkYRHV_-Yq5lh3M,5.0,https://www.repairme.dk/
+Store Heddinge,"iPhone reparation Frederiksberg - Telerepair | PC, Mobil og tablet reparation","Falkoner Alle 22, 2000 Frederiksberg, Denmark",2000,+45 70 60 55 90,ChIJ-42xfbtTUkYR5Un8sFoubRE,4.6,https://www.telerepair.dk/butik/iphone-reparation-frederiksberg
+Store Heddinge,PC Service Center,"Nordre Frihavnsgade 32, 2100 København Ø, Denmark",2100,+45 70 23 23 36,ChIJk4uaNOVSUkYRjcqS9QlhFZg,4.5,https://pcservicecenter.dk/
+Store Heddinge,iPhone Reparation Vesterbro - Telerepair,"Istedgade 108, 1650 København V, Denmark",1650,+45 70 60 55 90,ChIJNZz3MlBTUkYRDJLnYSCCYvk,4.9,https://www.telerepair.dk/butik/iphone-reparation-vesterbro
+Store Heddinge,REPAIR N GO NORDIC,"Lilla Varvsgatan 17, 211 76 Malmö, Sweden",Not available,Not available,ChIJ6_TibRK9U0YRaBitqKeNYxc,4.8,https://repngo.se/
+Store Heddinge,Tele Vesterbro,"Vesterbrogade 90, 1620 Vesterbro, Denmark",1620,+45 33 25 55 55,ChIJcxo1_59TUkYRz406YaEeAp4,4.3,http://www.televesterbro.dk/
+Store Heddinge,iPhone og MacBook Reparation Hellerup - Telefone.dk,"Strandvejen 161, 2900 Hellerup, Denmark",2900,+45 50 65 46 59,ChIJsYB52btTUkYR64Bd2xB1OdE,5.0,https://www.telefone.dk/
+Store Heddinge,"Macreparation.dk | Reparation & opgradering af MacBook, iMac & Mac mini","Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 71 74 17 37,ChIJB4kVHNJRUkYRM4M2CbWuUrs,5.0,http://macreparation.dk/
+Store Heddinge,Pcupdate,"Amagerbrogade 109, 2300 København S, Denmark",2300,+45 35 35 36 34,ChIJEUsLAk1TUkYRXyjVZfafaZU,4.7,https://www.pcupdate.dk/
+Store Heddinge,Torp IT Service,"Fredensvej 1, 4100 Ringsted, Denmark",4100,+45 59 16 18 02,ChIJI5aPgymOUkYRa5vVUBsk3GI,4.7,https://www.torpit.dk/
+Store Heddinge,Phonerepublik,"Tagensvej 41, 2200 København N, Denmark",2200,+45 35 85 35 99,ChIJ1QgaYUhTUkYR1lnOyDiCsSc,4.7,https://phonerepublik.dk/
+Store Heddinge,bestrep,"Skinderskovvej 10, 2730 Herlev, Denmark",2730,+45 70 22 00 10,ChIJz0-QruVRUkYRvuZep-hS0Ms,0.0,https://bestrep.dk/
+Store Heddinge,Macmo,"Amagerbrogade 156, 2300 København, Denmark",2300,+45 50 20 40 00,ChIJ99IYcOKrU0YRVOR_l3__TpY,5.0,https://www.macmo.dk/
+Store Heddinge,Blå Diamant,"Ahlgade 72, 4300 Holbæk, Denmark",4300,+45 23 44 77 55,ChIJQ25HQLl9UkYR6XSYegKX6JY,4.7,https://blaadiamant.dk/
+Store Heddinge,Super Mac Service,"Ved Klosteret 12, ST 2, 2100 Østerbro, Denmark",2100,+45 32 96 13 30,ChIJozWo10hTUkYRJSvIZcjQF1I,4.8,https://www.supermacservice.dk/
+Store Heddinge,PC Service Center Hellerup,"Bernstorffsvej 82, 2900 Hellerup, Denmark",2900,+45 70 23 23 36,ChIJ1SCdpXZSUkYRLmpi9rYKvvU,4.4,https://pcservicecenter.dk/
+Store Heddinge,Mentech Glostrup A/S,"Hovedvejen 9, 2600 Glostrup, Denmark",2600,+45 70 22 29 99,ChIJb2g2WipRUkYRR2eTnUo8694,4.5,http://www.mentech.dk/
+Store Heddinge,Speedy Phone Fix – Mobilreparation i Lund.,"Företagsvägen 10, 227 61 Lund, Sweden",Not available,+46 70 012 23 33,ChIJo3JH6HC9U0YRHen_M2Tf_Uw,4.1,http://www.speedyphonefix.net/
+Store Heddinge,Phone Update,"Jægersborg Alle 28, 2920 Charlottenlund, Denmark",2920,+45 32 12 05 55,ChIJQ1HVIJFNUkYRVTRsIKNaRmE,4.1,Not available
+Store Heddinge,Telefonbutik Malmö - Fix iPhone - Repair mobile - used iPhone & iPad,"Fredriksbergsgatan 8, 212 11 Malmö, Sweden",Not available,+46 73 435 36 37,ChIJwQ8O5D-jU0YRSijD4c9oorQ,4.8,http://www.telefonbutik.se/
+Store Heddinge,"Adam Repair iPhone, iPad, Huawei, Samsung, Oneplus & Xiaomi Reparationer","Toftegårds Allé 24, St TV, 2500 Valby, Denmark",2500,+45 93 20 00 33,ChIJX3UtP2VTUkYRAlEUnXSK_bA,4.9,http://adamrepair.dk/
+Store Heddinge,Telerepair,"Skomagergade 46, 4000 Roskilde, Denmark",4000,+45 50 11 70 29,ChIJU10RZRVfUkYR9GvcF0vbrX4,4.8,http://telerepair.dk/butik/iphone-reparation-roskilde
+Store Heddinge,Phonehero,"Baltzarsgatan 37, 211 36 Malmö, Sweden",Not available,+46 40 620 72 22,ChIJy1dJBv2jU0YRTwv_g2TerMg,4.6,https://phonehero.se/malmo/baltzarsgatan?utm_source=GMBlisting&utm_medium=organic
+Store Heddinge,GETITFIXED,"Holsteinsgade 6, 2100 København Ø, Denmark",2100,+45 61 51 55 45,ChIJATTHl-RSUkYROUdrieNJe-I,4.5,https://getitfixed.dk/?utm_source=GMB+&utm_medium=organisk
+Store Heddinge,Elektronik Verden,"Nørrebrogade 223, 2200 København, Denmark",2200,+45 81 19 06 56,ChIJw1JnXkxSUkYRTimWUUIkrhU,4.5,Not available
+Store Heddinge,Smartfix.dk,"Falkoner Alle 37, 2000 Frederiksberg, Denmark",2000,+45 93 98 94 88,ChIJN-cK5bpTUkYRTl4fxQVDMrM,4.8,http://smartfix.dk/
+Store Heddinge,PCIT Service,"Finsensvej 8, 2000 Frederiksberg, Denmark",2000,+45 32 52 07 86,ChIJ_7_3rsBTUkYRl1QRCvkcyRE,4.1,https://pcit.dk/
+Store Heddinge,Computersalg Online MEGA store,"Pick-up point, Tinvej 7, 4100 Ringsted, Denmark",4100,Not available,ChIJL7vKznn0UkYRMORkewDx0zo,4.5,https://www.computersalg.dk/
+Store Heddinge,Laptop Clinic,"Själbodgatan 6, 211 35 Malmö, Sweden",Not available,+46 40 18 59 00,ChIJr-4P9fyjU0YRkxnB2VkN-PI,4.8,http://www.laptopclinic.se/
+Store Heddinge,iPhone reparationer Ringsted - MobileFixer,"Nørregade 23, 4100 Ringsted, Denmark",4100,+45 30 86 83 83,ChIJrZjk-GiRUkYRF6CZs4SZvnY,3.9,http://mobilefixer.dk/
+Store Heddinge,iXpress - Laga mobil Malmö & Laga iPhone Malmö - Begagnad iPhone & iPad,"Föreningsgatan 70, 212 14 Malmö, Sweden",Not available,+46 10 330 64 00,ChIJ__8vL2ehU0YRVKfe79bCXcQ,4.4,https://ixpress.se/
+Hjortshøj,iDrop,"Jernbanegade 1, 8382 Hinnerup, Denmark",8382,+45 93 93 84 74,ChIJ12XnP_0_TEYRbrKAeKkxGO8,4.9,https://idrop.dk/
+Hjortshøj,RepPhone,"Skelagervej 5, 11, 8200 Aarhus N, Denmark",8200,+45 51 26 26 17,ChIJoxppWOU_TEYRin4JGknjPJU,4.5,https://repphone.dk/
+Hjortshøj,PhoneGO,"Sankt Mortens Gade 1, 8900 Randers, Denmark",8900,+45 70 60 30 26,ChIJgTxJYG0dTEYR8ZVrsfdyWRo,2.3,https://phonego.dk/
+Hjortshøj,Mentech Aarhus A/S,"Banegårdspladsen 20, 8000 Aarhus Centrum, Denmark",8000,+45 70 22 29 99,ChIJ--QQwo0_TEYRN3aOhhFXhh8,4.2,http://www.mentech.dk/
+Hjortshøj,iHero,"Ny Banegårdsgade 47, ST TV, 8000 Aarhus, Denmark",8000,+45 28 23 91 94,ChIJdSgB9JE_TEYRAwkT8V5MTCs,4.2,http://www.ihero.dk/
+Hjortshøj,FastFix - iPhone / iPad / Mac Repair,"Frederiks Allé 136, st, 8000 Aarhus, Denmark",8000,+45 42 42 07 18,ChIJdTEqU_M_TEYR-R0iLiPjLFk,4.8,https://fastfix.dk/
+Hjortshøj,Fix Master,"Nørre Allé 81, 8000 Aarhus, Denmark",8000,+45 50 90 00 60,ChIJY3YIm7E_TEYR9OGhE9cDFxE,0.0,Not available
+Taulov,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Taulov,Fixyphone,"Vestergade 33 D, 7100 Vejle, Denmark",7100,+45 30 69 10 10,ChIJTScUf06CTEYR_5KMa0iivVc,4.4,Not available
+Taulov,Telefonfixer,"Torvet 8F, 6100 Haderslev, Denmark",6100,+45 71 74 74 29,ChIJ86ALJQ-vTEYRtJ3VhP7W3_s,4.0,https://telefonfixer.dk/
+Taulov,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Taulov,ITServices,"Albuen 2 A, 6000 Kolding, Denmark",6000,+45 75 53 44 80,ChIJJes2X3efTEYRH6jxL58fbFc,3.1,http://itservices.nu/
+Taulov,Easy Phone Repair Haderslev,"Storegade 20, 6100 Haderslev, Denmark",6100,+45 31 33 31 81,ChIJu35swuOuTEYRGo7IQJZ0dzw,4.2,http://www.easyphonerepair.dk/
+Taulov,Wessel IT,"Herregårdscentret 5, st, 5600 Faaborg, Denmark",5600,+45 52 24 79 92,ChIJiUVYm2rTTEYRVVdzVtrtN9w,5.0,https://wessel-it.dk/
+Taulov,Euronics AK Computers,"Torvald Køhlsvej 3, 8300 Odder, Denmark",8300,+45 87 80 07 09,ChIJxx3PXNFCTEYRcW9DU-3pJj8,3.7,http://www.phoneworld.dk/
+Sabro,FastFix - iPhone / iPad / Mac Repair,"Frederiks Allé 136, st, 8000 Aarhus, Denmark",8000,+45 42 42 07 18,ChIJdTEqU_M_TEYR-R0iLiPjLFk,4.8,https://fastfix.dk/
+Sabro,iHero,"Ny Banegårdsgade 47, ST TV, 8000 Aarhus, Denmark",8000,+45 28 23 91 94,ChIJdSgB9JE_TEYRAwkT8V5MTCs,4.2,http://www.ihero.dk/
+Sabro,RepPhone,"Skelagervej 5, 11, 8200 Aarhus N, Denmark",8200,+45 51 26 26 17,ChIJoxppWOU_TEYRin4JGknjPJU,4.5,https://repphone.dk/
+Sabro,Mentech Aarhus A/S,"Banegårdspladsen 20, 8000 Aarhus Centrum, Denmark",8000,+45 70 22 29 99,ChIJ--QQwo0_TEYRN3aOhhFXhh8,4.2,http://www.mentech.dk/
+Sabro,iDrop,"Jernbanegade 1, 8382 Hinnerup, Denmark",8382,+45 93 93 84 74,ChIJ12XnP_0_TEYRbrKAeKkxGO8,4.9,https://idrop.dk/
+Sabro,PhoneGO,"Sankt Mortens Gade 1, 8900 Randers, Denmark",8900,+45 70 60 30 26,ChIJgTxJYG0dTEYR8ZVrsfdyWRo,2.3,https://phonego.dk/
+Sabro,Euronics AK Computers,"Torvald Køhlsvej 3, 8300 Odder, Denmark",8300,+45 87 80 07 09,ChIJxx3PXNFCTEYRcW9DU-3pJj8,3.7,http://www.phoneworld.dk/
+Sabro,Fix Master,"Nørre Allé 81, 8000 Aarhus, Denmark",8000,+45 50 90 00 60,ChIJY3YIm7E_TEYR9OGhE9cDFxE,0.0,Not available
+Rønde,FastFix - iPhone / iPad / Mac Repair,"Frederiks Allé 136, st, 8000 Aarhus, Denmark",8000,+45 42 42 07 18,ChIJdTEqU_M_TEYR-R0iLiPjLFk,4.8,https://fastfix.dk/
+Rønde,iHero,"Ny Banegårdsgade 47, ST TV, 8000 Aarhus, Denmark",8000,+45 28 23 91 94,ChIJdSgB9JE_TEYRAwkT8V5MTCs,4.2,http://www.ihero.dk/
+Rønde,RepPhone,"Skelagervej 5, 11, 8200 Aarhus N, Denmark",8200,+45 51 26 26 17,ChIJoxppWOU_TEYRin4JGknjPJU,4.5,https://repphone.dk/
+Rønde,Mentech Aarhus A/S,"Banegårdspladsen 20, 8000 Aarhus Centrum, Denmark",8000,+45 70 22 29 99,ChIJ--QQwo0_TEYRN3aOhhFXhh8,4.2,http://www.mentech.dk/
+Rønde,iDrop,"Jernbanegade 1, 8382 Hinnerup, Denmark",8382,+45 93 93 84 74,ChIJ12XnP_0_TEYRbrKAeKkxGO8,4.9,https://idrop.dk/
+Rønde,PhoneGO,"Sankt Mortens Gade 1, 8900 Randers, Denmark",8900,+45 70 60 30 26,ChIJgTxJYG0dTEYR8ZVrsfdyWRo,2.3,https://phonego.dk/
+Rønde,Fix Master,"Nørre Allé 81, 8000 Aarhus, Denmark",8000,+45 50 90 00 60,ChIJY3YIm7E_TEYR9OGhE9cDFxE,0.0,Not available
+Rønde,Euronics AK Computers,"Torvald Køhlsvej 3, 8300 Odder, Denmark",8300,+45 87 80 07 09,ChIJxx3PXNFCTEYRcW9DU-3pJj8,3.7,http://www.phoneworld.dk/
+Thurø By,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Thurø By,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Thurø By,PC Kabinettet,"Lundevej 1 A, 5700 Svendborg, Denmark",5700,+45 62 80 07 72,ChIJmauYdBMzTUYRQMyQtW10UWU,4.3,https://www.pc-kabinettet.dk/
+Thurø By,Wessel IT,"Herregårdscentret 5, st, 5600 Faaborg, Denmark",5600,+45 52 24 79 92,ChIJiUVYm2rTTEYRVVdzVtrtN9w,5.0,https://wessel-it.dk/
+Nørre Åby,UBREAK WEFIX,"Skibhusvej 109, 5000 Odense, Denmark",5000,+45 42 34 87 23,ChIJ0-RgFNzhTEYRUpRkb8ACkdI,4.9,https://ubreakwefix.dk/
+Nørre Åby,Fixyphone,"Vestergade 33 D, 7100 Vejle, Denmark",7100,+45 30 69 10 10,ChIJTScUf06CTEYR_5KMa0iivVc,4.4,Not available
+Nørre Åby,Telefonfixer,"Torvet 8F, 6100 Haderslev, Denmark",6100,+45 71 74 74 29,ChIJ86ALJQ-vTEYRtJ3VhP7W3_s,4.0,https://telefonfixer.dk/
+Nørre Åby,ITech-Rep,"Hunderupvej 23, 5000 Odense C, Denmark",5000,+45 52 70 70 28,ChIJbxpf2wkgTUYR4tbBjuUUfJc,4.5,https://www.itech-rep.dk/
+Nørre Åby,ITServices,"Albuen 2 A, 6000 Kolding, Denmark",6000,+45 75 53 44 80,ChIJJes2X3efTEYRH6jxL58fbFc,3.1,http://itservices.nu/
+Nørre Åby,PC Kabinettet,"Lundevej 1 A, 5700 Svendborg, Denmark",5700,+45 62 80 07 72,ChIJmauYdBMzTUYRQMyQtW10UWU,4.3,https://www.pc-kabinettet.dk/
+Nørre Åby,Easy Phone Repair Haderslev,"Storegade 20, 6100 Haderslev, Denmark",6100,+45 31 33 31 81,ChIJu35swuOuTEYRGo7IQJZ0dzw,4.2,http://www.easyphonerepair.dk/
+Nørre Åby,Easy Phone Repair Åbenrå,"Storegade 8, 6200 Aabenraa, Denmark",6200,+45 31 49 25 56,ChIJI8-VNtdTs0cRiUdjsbn9ako,4.0,http://www.easyphonerepair.dk/
+Nørre Åby,Wessel IT,"Herregårdscentret 5, st, 5600 Faaborg, Denmark",5600,+45 52 24 79 92,ChIJiUVYm2rTTEYRVVdzVtrtN9w,5.0,https://wessel-it.dk/
+Trige,FastFix - iPhone / iPad / Mac Repair,"Frederiks Allé 136, st, 8000 Aarhus, Denmark",8000,+45 42 42 07 18,ChIJdTEqU_M_TEYR-R0iLiPjLFk,4.8,https://fastfix.dk/
+Trige,iHero,"Ny Banegårdsgade 47, ST TV, 8000 Aarhus, Denmark",8000,+45 28 23 91 94,ChIJdSgB9JE_TEYRAwkT8V5MTCs,4.2,http://www.ihero.dk/
+Trige,RepPhone,"Skelagervej 5, 11, 8200 Aarhus N, Denmark",8200,+45 51 26 26 17,ChIJoxppWOU_TEYRin4JGknjPJU,4.5,https://repphone.dk/
+Trige,Mentech Aarhus A/S,"Banegårdspladsen 20, 8000 Aarhus Centrum, Denmark",8000,+45 70 22 29 99,ChIJ--QQwo0_TEYRN3aOhhFXhh8,4.2,http://www.mentech.dk/
+Trige,iDrop,"Jernbanegade 1, 8382 Hinnerup, Denmark",8382,+45 93 93 84 74,ChIJ12XnP_0_TEYRbrKAeKkxGO8,4.9,https://idrop.dk/
+Trige,PhoneGO,"Sankt Mortens Gade 1, 8900 Randers, Denmark",8900,+45 70 60 30 26,ChIJgTxJYG0dTEYR8ZVrsfdyWRo,2.3,https://phonego.dk/
+Trige,Euronics AK Computers,"Torvald Køhlsvej 3, 8300 Odder, Denmark",8300,+45 87 80 07 09,ChIJxx3PXNFCTEYRcW9DU-3pJj8,3.7,http://www.phoneworld.dk/
+Trige,Fix Master,"Nørre Allé 81, 8000 Aarhus, Denmark",8000,+45 50 90 00 60,ChIJY3YIm7E_TEYR9OGhE9cDFxE,0.0,Not available
